@@ -118,6 +118,8 @@ class RawEvent(BaseModel):
     url: str | None = None
     location: str | None = None
     source_uid: str | None = None
+    #: per-entry series name, for listings that mix several series (e.g. "KICP Seminar")
+    label: str | None = None
     cancelled: bool = False
 
     @field_validator("start", "end")

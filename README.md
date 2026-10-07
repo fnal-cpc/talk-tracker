@@ -4,7 +4,8 @@ Finds talks given by members of a research group at physics and astronomy colloq
 seminars, by reading the public calendars of seminar series, and produces a monthly
 "Invited Talks" list. See [PLAN.md](PLAN.md) for the design and milestones.
 
-Status: **M1 complete (pilot survey)**. The registry lists 35 series at 10 institutions:
+Status: **M2 in progress (adapters)**: fetcher and adapters done; `html` selectors and live
+fixtures pending. **M1 complete (pilot survey)**: The registry lists 35 series at 10 institutions:
 30 with sources confirmed against the live sites, 5 unsupported (see
 [docs/survey.md](docs/survey.md)). `validate`, `domains`, `list` and `probe`
 work; `scrape`, `report`, `check`, `backfill` and `evaluate` are stubs that exit with
@@ -27,6 +28,8 @@ talk-tracker validate --roster group.txt       # ...and a roster (prints counts 
 talk-tracker domains [--active-only]           # hosts the scraper will contact
 talk-tracker list                              # registry as a markdown table
 talk-tracker probe [--series ID] [--unverified] [--json out.json]  # detect platform/feeds (network)
+talk-tracker scrape [--series ID] [--from D --to D] [--events out.jsonl]  # fetch; run log in data/runs
+talk-tracker capture [--series ID] [--from D --to D]   # record fixtures to tests/fixtures/live
 ```
 
 `probe` fetches each series page and the feeds it finds, sequentially, at most one request

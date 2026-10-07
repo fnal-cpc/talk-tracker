@@ -36,7 +36,7 @@ def test_fetcher_skips_robots_for_public_feeds(monkeypatch):
     def no_network(*a, **k):
         raise AssertionError("robots.txt must not be fetched for exempt feeds")
 
-    monkeypatch.setattr(f, "_get", no_network)
+    monkeypatch.setattr(f, "_send", no_network)
     url = (
         "https://calendar.google.com/calendar/ical/abc%40group.calendar.google.com/public/basic.ics"
     )

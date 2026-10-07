@@ -21,24 +21,14 @@ from __future__ import annotations
 
 import json
 import re
-import time
 import urllib.error
-import urllib.request
-import urllib.robotparser
 from dataclasses import asdict, dataclass, field
 from html.parser import HTMLParser
 from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit
 
-from . import __version__
-from .policy import is_public_calendar_feed
+from .fetch import Fetcher as _BaseFetcher
+from .fetch import FetchError
 
-USER_AGENT = f"talk-tracker/{__version__} (+https://github.com/fnal-cpc/talk-tracker; survey probe)"
-REQUEST_HEADERS = {
-    "User-Agent": USER_AGENT,
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,"
-    "text/calendar;q=0.9,application/json;q=0.9,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.8",
-}
 MIN_DELAY_S = 2.0
 TIMEOUT_S = 20.0
 MAX_BYTES = 3_000_000
@@ -308,53 +298,24 @@ def suggest_adapter(det: Detection) -> str:
 # --------------------------------------------------------------------------- network
 
 
-class Fetcher:
-    """Sequential stdlib fetcher with robots.txt and a per-host delay."""
+class Fetcher(_BaseFetcher):
+    """Probe fetcher: no host allowlist (series pages are evidence links on any host),
+    no retries, and a ``(status, body, content_type)`` interface."""
 
     def __init__(self, delay: float = MIN_DELAY_S, timeout: float = TIMEOUT_S):
-        self.delay = delay
-        self.timeout = timeout
-        self._last: dict[str, float] = {}
-        self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
-
-    def _wait(self, host: str) -> None:
-        last = self._last.get(host)
-        if last is not None:
-            dt = time.monotonic() - last
-            if dt < self.delay:
-                time.sleep(self.delay - dt)
-        self._last[host] = time.monotonic()
+        super().__init__(allowed_domains=None, delay=delay, timeout=timeout, retries=0)
 
     def allowed(self, url: str) -> bool:
-        if is_public_calendar_feed(url):
-            return True  # documented exception, see talk_tracker.policy
-        parts = urlsplit(url)
-        key = f"{parts.scheme}://{parts.netloc}"
-        if key not in self._robots:
-            rp = urllib.robotparser.RobotFileParser()
-            try:
-                status, body, _ = self._get(f"{key}/robots.txt", check_robots=False)
-                rp.parse(body.decode("utf-8", "replace").splitlines() if status == 200 else [])
-            except (OSError, urllib.error.URLError):
-                rp = None  # robots.txt unreachable: be permissive, as browsers are
-            self._robots[key] = rp
-        rp = self._robots[key]
-        return True if rp is None else rp.can_fetch(USER_AGENT, url)
+        return self.allowed_by_robots(url)
 
-    def _get(self, url: str, check_robots: bool = True) -> tuple[int, bytes, str]:
-        if check_robots and not self.allowed(url):
-            raise PermissionError(f"robots.txt disallows {url}")
-        self._wait(urlsplit(url).netloc)
-        req = urllib.request.Request(url, headers=REQUEST_HEADERS)
+    def get(self, url: str) -> tuple[int, bytes, str]:  # type: ignore[override]
         try:
-            with urllib.request.urlopen(req, timeout=self.timeout) as resp:
-                ctype = resp.headers.get("Content-Type", "")
-                return resp.status, resp.read(MAX_BYTES), ctype
-        except urllib.error.HTTPError as exc:
-            return exc.code, exc.read(MAX_BYTES) if exc.fp else b"", ""
-
-    def get(self, url: str) -> tuple[int, bytes, str]:
-        return self._get(url)
+            r = self.request(url)
+        except FetchError as exc:
+            if isinstance(exc, PermissionError):
+                raise
+            raise OSError(str(exc)) from exc
+        return r.status, r.body[:MAX_BYTES], r.content_type
 
 
 def classify_body(body: bytes, ctype: str) -> str:

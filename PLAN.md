@@ -1,6 +1,6 @@
 # talk-tracker — Build Plan
 
-Status: v1.6 (2026-10-07) — decisions in §0 (incl. 403 handling and the robots.txt exception for public calendar feeds); M0 and M1 complete (35 series: 30 with confirmed sources, 5 unsupported); next: M2 adapters (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
+Status: v1.7 (2026-10-07) — decisions in §0; M0 and M1 complete; M2 code done (fetcher, 6 adapters, scrape/capture), awaiting live capture to write html selectors and replay fixtures (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
 
 ## 0. Resolved decisions (2026-10-06)
 
@@ -168,10 +168,10 @@ Typical use from the Claude project: export the "Group Members" doc to a tempora
 ## 5. Components
 
 ### 5.1 Fetcher (`fetch.py`)
-- `httpx` client with per-domain rate limit (default 1 request / 2 s), timeouts, 3 retries with backoff.
+- Standard-library HTTP client (`urllib`; httpx was not needed) with per-domain rate limit (default 1 request / 2 s), timeouts, 3 retries with backoff on network errors, 429 and 5xx.
 - Respects `robots.txt`, except for public calendar feeds (§0.8, `talk_tracker.policy`); identifies itself with a user agent that names the project and repo URL.
 - Refuses domains not listed in the registry (its own allowlist).
-- Optional on-disk cache for development (`--cache`), which also lets tests run on saved responses.
+- Response stores: `--cache` (development cache in `.cache/http`), `capture` (records fixtures to `tests/fixtures/live/<series>/`), and `ReplayFetcher` (offline tests; fails on unknown URLs).
 
 ### 5.2 Adapters
 Each adapter implements `fetch(series, start, end) -> list[RawEvent]` and raises a typed error on failure (recorded in the run log; never silently returns nothing).
@@ -224,7 +224,8 @@ talk-tracker validate [--roster PATH]      # schema-check registry (and a roster
 talk-tracker domains                       # print allowlist domains
 talk-tracker list                          # registry as a markdown table
 talk-tracker probe [--series ID] [--json PATH]   # survey: detect platform/feeds of series pages
-talk-tracker scrape [--series ID] [--from DATE --to DATE] [--cache]
+talk-tracker scrape [--series ID] [--from DATE --to DATE] [--cache] [--events PATH]   # M2: fetch + run log; archive in M3
+talk-tracker capture [--series ID] [--from DATE --to DATE] [--out DIR]   # record live fixtures
 talk-tracker report --month YYYY-MM --roster PATH [--min-confidence medium]
 talk-tracker check                         # feed health
 talk-tracker backfill --from DATE          # one-off: pull archives where available
@@ -354,4 +355,24 @@ Notes for M2:
 - Adapters needed by the registry: `html` (20 series, the bulk of the work), `ical` (4), `indico` (2), `planitpurple` (2), `tribe` (1), `localist` (1). `rss` and `browser` are not needed for the pilot.
 - `html` listings that mix several named series (UChicago A&A/KICP, IAS calendar, Caltech physics calendar, MKI) need a per-entry series-label filter.
 - Fetching must use `talk_tracker.policy` (robots exception for public calendar feeds).
+
+### M2 — adapters (2026-10-07; code complete, live capture pending)
+Delivered:
+- `fetch.py`: allowlist, robots.txt with the §0.8 exception, rate limit, retries, cache/record/replay stores. The probe now reuses it.
+- Adapters: `ical` (icalendar + recurring-ical-events), `indico`, `localist` (department slug resolved to a filter id), `tribe`, `planitpurple`, and `html` (CSS selectors in `params`).
+- Shared `include_pattern` / `exclude_pattern` filters for sources that mix series.
+- `RawEvent.label` for per-entry series names.
+- `scrape`, which writes a run log to `data/runs/` and can dump raw events as JSON Lines. Exit status 1 if any series errors.
+- `capture`, which records fixtures; for `html` series without selectors it saves the listing pages.
+- Tests: 128, on synthetic fictional fixtures, plus `tests/test_live_fixtures.py`, which replays captured fixtures.
+
+Not done yet (needs the live capture):
+- CSS selectors for the 20 `html` series (until then they report `not_configured`).
+- Live fixtures for the 10 feed series. That is the M2 exit criterion ("all pilot series with feeds fetch successfully against fixtures").
+
+Decisions/deviations:
+- New dependencies: icalendar, recurring-ical-events, beautifulsoup4, python-dateutil. No httpx.
+- `rss` and `browser` adapters are not implemented, because no pilot series needs them.
+- Unconfigured and unsupported series are reported, not treated as errors.
+- Fixtures under `tests/fixtures/live/` are public event listings (§0.4); they may contain group members' names as speakers, which is public information.
 
