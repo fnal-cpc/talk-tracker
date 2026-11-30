@@ -12,7 +12,14 @@ from zoneinfo import ZoneInfo
 import pytest
 
 from talk_tracker.adapters import AdapterError, get_adapter
-from talk_tracker.adapters.html import parse_date, parse_time, select
+from talk_tracker.adapters.html import (
+    expand_months,
+    extract,
+    parse_date,
+    parse_iso,
+    parse_time,
+    select,
+)
 from talk_tracker.adapters.localist import slug
 from talk_tracker.fetch import FetchError, Response, build_url
 from talk_tracker.models import Series
@@ -434,3 +441,58 @@ def test_select_specs():
     assert select(item, ".") == "Link text"
     assert select(item, "@class") == "x"
     assert select(item, ".missing") is None
+
+
+def test_html_patterns_iso_and_default_time():
+    page = b"""<html><body>
+    <div class="e"><time datetime="2026-10-05T11:00:00-07:00">Mon</time>
+      <h3>KICP Seminar - Jane Example</h3></div>
+    <div class="e"><p>Visit 10/12/2026 - 10/13/2026</p>
+      <h3>A&amp;A Colloquium - Tom Placeholder</h3></div>
+    </body></html>"""
+    params = {
+        "list_url": "https://www.example.org/l",
+        "item": "div.e",
+        "fields": {"date": "time@datetime", "label": "h3", "speaker": "h3"},
+        "patterns": {"label": r"^(.+?)\s+-\s", "speaker": r"\s-\s+(.+)$"},
+        "default_time": "15:30",
+    }
+    evs, _ = run("html", params, {"https://www.example.org/l": page}, tz=CHI)
+    (a,) = evs  # second entry has no <time>
+    assert a.start == datetime(2026, 10, 5, 13, 0, tzinfo=CHI)  # converted to series zone
+    assert a.label == "KICP Seminar" and a.speaker_raw == "Jane Example"
+    params["fields"]["date"] = "p"
+    params["patterns"]["date"] = r"\d+/\d+/\d{4}\s*-\s*(\d+/\d+/\d{4})"
+    evs, _ = run("html", params, {"https://www.example.org/l": page}, tz=CHI)
+    (b,) = evs
+    assert b.start == datetime(2026, 10, 13, 15, 30, tzinfo=CHI) and b.label == "A&A Colloquium"
+
+
+def test_html_month_template():
+    tmpl = "https://www.example.org/month/{year}-{month:02d}"
+    page = b'<div class="e"><span>Oct 6 4pm</span></div>'
+    pages = {tmpl.format(year=2026, month=m): page for m in (9, 10, 11, 12)}
+    params = {"list_url": tmpl, "item": "div.e", "fields": {"date": "span"}}
+    evs, f = run(
+        "html",
+        params,
+        pages,
+        start=datetime(2026, 9, 15, tzinfo=NY),
+        end=datetime(2026, 12, 1, tzinfo=NY),
+    )
+    assert len(f.calls) == 3 and f.calls[-1].endswith("2026-11")
+    assert {e.start for e in evs} == {datetime(2026, 10, 6, 16, tzinfo=NY)}
+
+
+def test_html_helpers():
+    assert extract("Sep 1, Tuesday 1:10 pm (BCCP)", r"^(\w+ \d+)") == "Sep 1"
+    assert extract("abc", r"x") is None and extract("abc", None) == "abc"
+    assert parse_iso("2026-11-30T11:00:00-08:00").utcoffset().total_seconds() == -8 * 3600
+    assert parse_iso("Nov 30") is None
+    w = (datetime(2026, 9, 1, tzinfo=NY), datetime(2026, 12, 1, tzinfo=NY))
+    assert parse_date("Monday, November 30, 2026 · 4:00 p.m.–5:00 p.m. PT", w) == date(2026, 11, 30)
+    assert parse_date("Dec. 2, 2026, US/Central", w) == date(2026, 12, 2)
+    months = expand_months(
+        "u/{year}/{month}", datetime(2026, 11, 20, tzinfo=NY), datetime(2027, 1, 1, tzinfo=NY), NY
+    )
+    assert months == ["u/2026/11", "u/2026/12"]

@@ -2,7 +2,8 @@
 
 params: ``base_url`` (required); optional ``type`` (filter id or list of ids),
 ``group_id``, ``keyword``, and ``department`` - a department slug as in the human URL
-``/department/<slug>``. A department slug is resolved to its filter id through
+``/department/<slug>``; optional ``department_id`` (sent as ``group_id``). Without
+``department_id`` a department slug is resolved to its filter id through
 ``/api/2/events/filters`` so the server filters; if that fails, all events in the window
 are fetched and filtered client-side.
 
@@ -48,11 +49,13 @@ class LocalistAdapter(Adapter):
             "end": day_before(end).isoformat(),
             "pp": 100,
             "type": p.get("type"),
-            "group_id": p.get("group_id"),
+            # department ids are passed as group_id; the department filter below is
+            # still applied, so results stay correct if the server ignores it
+            "group_id": p.get("group_id") or p.get("department_id"),
             "keyword": p.get("keyword"),
         }
         dept = p.get("department")
-        if dept and not p.get("type"):
+        if dept and not p.get("type") and not p.get("department_id"):
             type_id = self._resolve_department(p["base_url"], dept)
             if type_id is not None:
                 query["type"] = type_id

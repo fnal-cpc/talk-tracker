@@ -30,19 +30,32 @@ series:
       cal: 4336
     domains: [planitpurple.northwestern.edu]
     keeps_past_events: true
+    active: false
     verified: true
     notes: >-
       Probe 2026-10-07: program page is WordPress with no PlanIt Purple calendar link; the
       configured calendar was not tested by this probe version (re-run).
       Re-probe 2026-10-07: calendar 4336 xmlfeed answers but has 0 upcoming events. In M2
       query with archive=1; if it is still empty, mark the series inactive.
+      M2 2026-11-30: calendar 4336 had no events in Sep-Nov 2026; set inactive (superseded
+      by CIERA Colloquia).
   - id: northwestern-ciera-astrophysics-seminar
-    name: CIERA Astrophysics Seminar
-    type: seminar
+    name: CIERA Colloquia (replaced the CIERA Astrophysics Seminar in Fall 2024)
+    type: colloquium
     url: https://ciera.northwestern.edu/programs/astrophysics-seminars
     adapter: html
     params:
       list_url: https://ciera.northwestern.edu/programs/astrophysics-seminars
+      item: article.people-card
+      fields:
+        date: .people-content
+        speaker: h4
+        affiliation: p em
+        label: p a
+        link: h4 a@href
+      patterns:
+        date: \d{1,2}/\d{1,2}/\d{4}\s*-\s*(\d{1,2}/\d{1,2}/\d{4})
+      default_time: '11:00'
     domains: [ciera.northwestern.edu]
     keeps_past_events: true
     verified: true
@@ -55,3 +68,6 @@ series:
       Re-probe 2026-10-07: no PlanIt Purple calendar linked; the program page itself lists
       upcoming seminars (date, speaker, title) and loads, so it is the source (html). Switch
       to planitpurple if the calendar id turns up.
+      M2 2026-11-30: the program page says "In Fall 2024, CIERA Colloquia replaced
+      Astrophysics Seminar"; it lists visiting speakers with visit dates. The talk date is
+      taken as the last day of the visit (colloquia are Tuesdays 11:00).

@@ -12,6 +12,7 @@ series:
     params:
       base_url: https://events.stanford.edu
       department: applied_physicsphysics_colloquium
+      department_id: 37955139533382
     domains: [events.stanford.edu]
     keeps_past_events: true
     verified: true
@@ -19,6 +20,9 @@ series:
       events.stanford.edu is Localist (localist meta tags; per-event .ics). Department
       filter id to be resolved via /api/2/events/filters.
       Probe 2026-10-07: Localist API OK at events.stanford.edu/api/2/events.
+      M2 2026-11-30: Stanford's filter list has no departments, so the slug cannot be
+      resolved; the colloquium's department id 37955139533382 is sent as group_id.
+      Unverified whether Localist honours it; events are still filtered client-side.
   - id: stanford-kipac-astrophysics-colloquium
     name: KIPAC Astrophysics Colloquium
     type: colloquium
@@ -26,6 +30,13 @@ series:
     adapter: html
     params:
       list_url: https://kipac.stanford.edu/events/astrophysics-colloquium-0
+      item: article.su-event-list-item
+      fields:
+        date: time@datetime
+        label: .event-list-item__type
+        title: h3
+        speaker: .event-list-item__subheadline
+        link: h3 a@href
     domains: [kipac.stanford.edu]
     keeps_past_events: true
     verified: true
@@ -41,6 +52,13 @@ series:
     adapter: html
     params:
       list_url: https://kipac.stanford.edu/events/kipac-seminar-0
+      item: article.su-event-list-item
+      fields:
+        date: time@datetime
+        label: .event-list-item__type
+        title: h3
+        speaker: .event-list-item__subheadline
+        link: h3 a@href
     domains: [kipac.stanford.edu]
     keeps_past_events: true
     verified: true
@@ -55,6 +73,13 @@ series:
     adapter: html
     params:
       list_url: https://kipac.stanford.edu/events/kipac-tea-talk-0
+      item: article.su-event-list-item
+      fields:
+        date: time@datetime
+        label: .event-list-item__type
+        title: h3
+        speaker: .event-list-item__subheadline
+        link: h3 a@href
     domains: [kipac.stanford.edu]
     keeps_past_events: true
     verified: true
@@ -70,7 +95,14 @@ series:
     adapter: html
     params:
       list_url: https://colloquium.slac.stanford.edu/upcoming-events
-      past_url: https://colloquium.slac.stanford.edu/past-events
+      item: div.c-view__row
+      fields:
+        date: .c-card__date
+        title: .c-card__title
+        speaker: .speaker-name
+        affiliation: .speaker-affiliation
+        abstract: .c-card__content
+        link: a.c-card__link@href
     domains: [colloquium.slac.stanford.edu]
     keeps_past_events: true
     verified: true

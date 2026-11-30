@@ -25,7 +25,17 @@ series:
     url: https://www.space.mit.edu/events/event-type/astrophysics-colloquium/
     adapter: html
     params:
-      list_url: https://www.space.mit.edu/events/event-type/astrophysics-colloquium/
+      list_url: https://www.space.mit.edu/events/
+      item: ul.items li.item
+      fields:
+        date: .excerpt__date
+        title: .excerpt__title
+        speaker: .excerpt__title
+        label: .excerpt__category
+        abstract: .excerpt__the-excerpt
+        link: a.excerpt@href
+      include_pattern: ^Astrophysics Colloquium
+      default_time: '16:00'
     domains: [www.space.mit.edu]
     keeps_past_events: true
     verified: true
@@ -40,6 +50,16 @@ series:
     adapter: html
     params:
       list_url: https://www.space.mit.edu/events/
+      item: ul.items li.item
+      fields:
+        date: .excerpt__date
+        title: .excerpt__title
+        speaker: .excerpt__title
+        label: .excerpt__category
+        abstract: .excerpt__the-excerpt
+        link: a.excerpt@href
+      include_pattern: ^Monday Afternoon Science Talks
+      default_time: '16:00'
     domains: [www.space.mit.edu]
     keeps_past_events: true
     verified: true

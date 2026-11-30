@@ -30,6 +30,12 @@ series:
     adapter: html
     params:
       list_url: https://www.cfa.harvard.edu/node/9159
+      item: table.cols-3 tbody tr
+      fields:
+        date: .views-field-field-unical-date
+        speaker: .views-field-field-unical-speaker-name
+        title: .views-field-title
+        link: .views-field-title a@href
     domains: [www.cfa.harvard.edu]
     keeps_past_events: unknown
     verified: true

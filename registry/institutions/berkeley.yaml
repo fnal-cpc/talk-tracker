@@ -8,17 +8,21 @@ series:
     name: Physics Colloquium
     type: colloquium
     url: https://events.berkeley.edu/physics/all/search/Colloquia
-    adapter: html
+    adapter: ical
     params:
-      list_url: https://events.berkeley.edu/physics/all/search/Colloquia
+      ics_url: https://events.berkeley.edu/live/ical/events/group/Physics
+      include_pattern: colloqui
     domains: [events.berkeley.edu]
     keeps_past_events: unknown
-    verified: true
+    verified: false
     notes: >-
       Linked from physics.berkeley.edu (Open Berkeley). events.berkeley.edu platform not
       identified (LiveWhale or Localist); probe for its feed before writing selectors.
       Probe 2026-10-07: generator LiveWhale Calendar (confirmed). No feed linked from the
       page; LiveWhale serves /live/ical/... and /live/json/... feeds, to be tried in M2.
+      M2 2026-11-30: the listing is rendered by JavaScript (no events in the HTML). Switched
+      to the LiveWhale iCal feed of the Physics group, filtered to colloquia (URL not yet
+      fetched; verify with probe).
   - id: berkeley-astronomy-colloquium
     name: Astronomy Colloquium
     type: colloquium
@@ -26,6 +30,12 @@ series:
     adapter: html
     params:
       list_url: https://astro.berkeley.edu/astronomy-colloquium
+      item: table tbody tr
+      fields:
+        date: td.col_0
+        speaker: td.col_1
+        title: td.col_2
+      default_time: '15:30'
     domains: [astro.berkeley.edu]
     keeps_past_events: true
     verified: true
@@ -37,6 +47,14 @@ series:
     adapter: html
     params:
       list_url: https://cosmology.lbl.gov/sem_bcg_future.html
+      item: blockquote
+      fields:
+        date: .
+        speaker: b:nth-of-type(2)
+        title: i
+        link: i a@href
+      patterns:
+        date: ^\s*([A-Z][a-z]{2,8}\.? \d{1,2},?\s+[A-Za-z]+(?:\s+\d{1,2}(?::\d\d)?\s*[ap]\.?m)?)
     domains: [cosmology.lbl.gov]
     keeps_past_events: true
     verified: true

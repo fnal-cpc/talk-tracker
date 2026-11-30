@@ -31,3 +31,11 @@ def test_replay(store):
     assert len(events) == window["events"]
     for e in events:
         assert start <= e.start < end and e.title
+    if str(series.adapter) != "html":
+        return  # feed queries depend on the window, so only the captured window replays
+    # pages that list only upcoming talks may have none in the capture window: the parser
+    # must still find entries over a wide window
+    wide = get_adapter(str(series.adapter), ReplayFetcher(store)).fetch(
+        series, start.replace(year=start.year - 1), end.replace(year=end.year + 1), tz
+    )
+    assert len(wide) >= max(1, len(events))

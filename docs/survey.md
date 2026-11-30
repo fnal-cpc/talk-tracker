@@ -76,19 +76,25 @@ talk-tracker probe --unverified --json probe-results.json > probe-results.md
 | MIT MKI Science Talks | Event-type slug TBD. |
 | Harvard Astronomy department colloquium | Not identified separately from the CfA Colloquium. |
 
+## M2 changes (2026-11-30)
+
+See PLAN.md §12 (M2 live capture): CIERA Colloquia replaced the Astrophysics Seminar in
+Fall 2024; CIERA Interdisciplinary is inactive; MKI series read `/events/`; Caltech Physics,
+TAPIR and Berkeley Physics moved to iCal feeds that still need to be verified.
+
 ## Registry
 
 Generated with `talk-tracker list`:
 
 | series | institution | type | adapter | verified | keeps past | url |
 |---|---|---|---|---|---|---|
-| berkeley-physics-colloquium | UC Berkeley / Lawrence Berkeley National Laboratory | colloquium | html | yes | unknown | https://events.berkeley.edu/physics/all/search/Colloquia |
+| berkeley-physics-colloquium | UC Berkeley / Lawrence Berkeley National Laboratory | colloquium | ical | no | unknown | https://events.berkeley.edu/physics/all/search/Colloquia |
 | berkeley-astronomy-colloquium | UC Berkeley / Lawrence Berkeley National Laboratory | colloquium | html | yes | true | https://astro.berkeley.edu/astronomy-colloquium |
 | berkeley-cosmology-seminar | UC Berkeley / Lawrence Berkeley National Laboratory | seminar | html | yes | true | https://cosmology.lbl.gov/sem_bcg_future.html |
 | berkeley-lbnl-rpm | UC Berkeley / Lawrence Berkeley National Laboratory | seminar | tribe | yes | true | https://rpm.physics.lbl.gov/ |
-| caltech-physics-colloquium | California Institute of Technology | colloquium | html | yes | true | https://physics.caltech.edu/events/seminar-calendar |
+| caltech-physics-colloquium | California Institute of Technology | colloquium | ical | no | true | https://physics.caltech.edu/events/seminar-calendar |
 | caltech-astronomy-colloquium | California Institute of Technology | colloquium | ical | yes | true | https://www.astro.caltech.edu/calendar/filter?date_start=&date_end=&type=all&search=&past=0&mc=1&series=22 |
-| caltech-tapir-seminar | California Institute of Technology | seminar | html | yes | true | https://physics.caltech.edu/events/seminar-calendar |
+| caltech-tapir-seminar | California Institute of Technology | seminar | ical | no | true | https://physics.caltech.edu/events/seminar-calendar |
 | fnal-colloquium | Fermi National Accelerator Laboratory | colloquium | html | yes | true | https://events.fnal.gov/colloquium/ |
 | fnal-jetp-seminar | Fermi National Accelerator Laboratory | seminar | indico | yes | true | https://theory.fnal.gov/jetp/ |
 | fnal-cpc-seminar | Fermi National Accelerator Laboratory | seminar | indico | yes | true | https://astro.fnal.gov/events/seminars/ |
@@ -100,7 +106,7 @@ Generated with `talk-tracker list`:
 | mit-mki-science-talks | Massachusetts Institute of Technology | seminar | html | yes | true | https://www.space.mit.edu/events/ |
 | northwestern-physics-astronomy-colloquium | Northwestern University | colloquium | planitpurple | yes | true | https://planitpurple.northwestern.edu/calendar/3758 |
 | northwestern-ciera-interdisciplinary-colloquium | Northwestern University | colloquium | planitpurple | yes | true | https://ciera.northwestern.edu/programs/interdisciplinary-colloquia/ |
-| northwestern-ciera-astrophysics-seminar | Northwestern University | seminar | html | yes | true | https://ciera.northwestern.edu/programs/astrophysics-seminars |
+| northwestern-ciera-astrophysics-seminar | Northwestern University | colloquium | html | yes | true | https://ciera.northwestern.edu/programs/astrophysics-seminars |
 | princeton-ias-joint-astrophysics-colloquium | Princeton University / Institute for Advanced Study | colloquium | html | yes | true | https://web.astro.princeton.edu/events/colloquia |
 | princeton-ias-astrophysics-seminars | Princeton University / Institute for Advanced Study | seminar | html | yes | true | https://www.ias.edu/sns/events/astrophysics |
 | princeton-physics-colloquium | Princeton University / Institute for Advanced Study | colloquium | unsupported | yes | true | https://phy.princeton.edu/events/donald-r-hamilton-colloquium-series |

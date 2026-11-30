@@ -11,6 +11,14 @@ series:
     adapter: html
     params:
       list_url: https://physics.uchicago.edu/events/category/colloquia-and-lectures/
+      item: div.event
+      fields:
+        date: div.date
+        time: span.time
+        label: h3
+        speaker: div.title > p:nth-of-type(2)
+        title: div.title > p:nth-of-type(2)
+        link: h3 a@href
     domains: [physics.uchicago.edu]
     keeps_past_events: true
     verified: true
@@ -25,7 +33,17 @@ series:
     adapter: html
     params:
       list_url: https://astrophysics.uchicago.edu/events/category/colloquia/
-      past_url: https://astrophysics.uchicago.edu/events/past-events/
+      item: div.event
+      fields:
+        date: div.date
+        time: span.time
+        label: h3
+        speaker: h3
+        abstract: div.title > p:nth-of-type(2)
+        link: h3 a@href
+      patterns:
+        label: ^(.+?)\s+[-–]\s+
+        speaker: \s[-–]\s+(.+)$
     domains: [astrophysics.uchicago.edu]
     keeps_past_events: true
     verified: true
@@ -40,6 +58,17 @@ series:
     adapter: html
     params:
       list_url: https://astrophysics.uchicago.edu/events/category/seminars
+      item: div.event
+      fields:
+        date: div.date
+        time: span.time
+        label: h3
+        speaker: h3
+        abstract: div.title > p:nth-of-type(2)
+        link: h3 a@href
+      patterns:
+        label: ^(.+?)\s+[-–]\s+
+        speaker: \s[-–]\s+(.+)$
     domains: [astrophysics.uchicago.edu]
     keeps_past_events: true
     verified: true

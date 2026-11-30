@@ -1,6 +1,6 @@
 # talk-tracker — Build Plan
 
-Status: v1.7 (2026-10-07) — decisions in §0; M0 and M1 complete; M2 code done (fetcher, 6 adapters, scrape/capture), awaiting live capture to write html selectors and replay fixtures (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
+Status: v1.8 (2026-11-30) — decisions in §0; M0 and M1 complete; M2: selectors written and live fixtures committed for 20 series; 7 series await a re-capture (4 HTTP 403 on feeds, Stanford, 3 new iCal sources) (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
 
 ## 0. Resolved decisions (2026-10-06)
 
@@ -375,4 +375,17 @@ Decisions/deviations:
 - `rss` and `browser` adapters are not implemented, because no pilot series needs them.
 - Unconfigured and unsupported series are reported, not treated as errors.
 - Fixtures under `tests/fixtures/live/` are public event listings (§0.4); they may contain group members' names as speakers, which is public information.
+
+M2 live capture (run 2026-11-30 by a group member, window 2026-09-01..12-01):
+- Feed series OK and committed as replay fixtures (5): LBNL RPM (8 events), Caltech Astronomy (7), Harvard Physics (14), Northwestern P&A (9) and Stanford Physics (8). The Stanford fixture was dropped because it is 16 MB (see below); re-capture it.
+- **HTTP 403 during capture** on Indico export (Fermilab JETP, CPC) and events.umich.edu iCal (Michigan Physics, Astronomy). The same hosts answered the M1 probe. Cause not yet known (query parameters, client reputation or rate rules); to be diagnosed with curl from the capturing machine.
+- Selectors written from the saved pages for 14 `html` series, with fixtures and replay tests. Pages that list only upcoming talks (UChicago ×3, Fermilab, KIPAC colloquium and tea talk) have no events in the capture window; the replay test also checks a wide window. 403 on the page itself: IAS/Princeton ×2 and Michigan cosmology (still `html` without selectors, so `not_configured`).
+- Registry changes:
+  - CIERA: the program page says "In Fall 2024, CIERA Colloquia replaced Astrophysics Seminar". The series `northwestern-ciera-astrophysics-seminar` is now the CIERA Colloquia (type colloquium; date = last day of the speaker's visit). `northwestern-ciera-interdisciplinary-colloquium` is inactive (empty calendar).
+  - MIT MKI: the event-type page shows post dates, not event dates. Both MKI series now read `/events/`, filtered by category.
+  - Stanford Physics: Localist's filter list has no departments, so the department id (37955139533382) is sent as `group_id`. That is unverified; events are still filtered client-side.
+  - Caltech Physics/TAPIR: the listing defaults to a day view without event markup. Both moved to the calendar's iCal feed (by analogy with the astro site), unverified.
+  - Berkeley Physics: the LiveWhale listing is rendered by JavaScript. Moved to the LiveWhale iCal feed of the Physics group, unverified.
+- html adapter additions: per-field regex `patterns`, ISO date-time fields (`time@datetime`), `{year}`/`{month}` URL templates, `default_time`; timezone words (PT, US/Central) are ignored when parsing dates.
+- Remaining for the M2 exit criterion: re-capture Fermilab ×2, Michigan ×2, Stanford, Caltech ×2 and Berkeley Physics after the 403 diagnosis.
 

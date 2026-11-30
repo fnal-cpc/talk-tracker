@@ -1,0 +1,1092 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//astro70.divisions.caltech.edu//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Caltech events: https://www.astro.caltech.edu/calendar/ical?s
+ eries=22
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+LAST-MODIFIED:20230407T050750Z
+TZURL:https://www.tzurl.org/zoneinfo-outlook/America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZNAME:PDT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZNAME:PST
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Nick Scoville: Cosmic Evolution of Star Formation\, Gas\, and Dust
+  in Galaxies
+DTSTART;TZID=America/Los_Angeles:20251001T160000
+DTEND;TZID=America/Los_Angeles:20251001T170000
+DTSTAMP:20261129T220706Z
+UID:ASTRONOMY COLLOQUIUM@Wed Oct  1 16:00:00 2025@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Nick Scoville\, Francis L. Moseley Professor of Astronomy\, Em
+ eritus\, Astronomy Department\, Caltech\nAndreas Faisst\, Staff Scientist
+ \, IPAC\, Caltech\nOver the past decade\, major advances have deepened our
+  understanding of how interstellar gas and dust evolve into stars and plan
+ etary systems. Observations of nearby galaxies reveal detailed star format
+ ion processes\, while JWST and ALMA now allow us to probe the gas and dust
+  properties of galaxies as far back as the Epoch of Reionization (z ~ 6).D
+ espite this progress\, there is a diversity of understanding. We will high
+ light those issues where recognizing a few paradoxes can lead to surprisin
+ g but fundamental understanding – e.g. the role of spiral structure\, th
+ e trigger of star cluster formation\, the lifetimes of molecular clouds an
+ d the role of atomic gas.We also introduce a new JWST-ALMA survey that cre
+ ates spatial maps of the chemical evolution of galaxies out to z ~ 5\, she
+ dding light on early supermassive black hole growth\, enrichment of the ci
+ rcum-galactic medium\, and the emergence of metals and dust in typical gal
+ axies in the early universe.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-567
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daniel Lecoanet: Multidimensional Physics of Stars & other Astroph
+ ysical Bodies
+DTSTART;TZID=America/Los_Angeles:20251008T160000
+DTEND;TZID=America/Los_Angeles:20251008T170000
+DTSTAMP:20261129T220706Z
+UID:ASTRONOMY COLLOQUIUM@Wed Oct  8 16:00:00 2025@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Daniel Lecoanet\, Assistant Professor\, CIERA\, Northwestern U
+ niversity\n\nStars play an important role in astrophysics as exoplanet hos
+ ts\, progenitors of supernova &amp\; compact objects\, and as a source of 
+ chemical enrichment. The advent of high-precision photometric observations
+  of stars has enabled asteroseismology to probe the interiors of stars bet
+ ter than ever before. Although stellar structure and evolution are typical
+ ly studied using one-dimensional models\, new asteroseismic observations h
+ ave yielded new mysteries\, indicating the presence of poorly-understood m
+ ultidimensional processes. Many of these processes also occur on the Earth
+  &amp\; other planets. In this talk\, I will use laboratory experiments an
+ d numerical simulations with the open-source Dedalus code to better unders
+ tand multidimensional processes important in stars and planets. Combining 
+ insights from different fields is key to making predictive and accurate mo
+ dels of stars that are so important across astrophysics.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-568
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smadar Naoz: The Triple Connection: Black Hole Mergers\, EM Counte
+ rparts\, and Galactic Black Holes
+DTSTART;TZID=America/Los_Angeles:20251015T160000
+DTEND;TZID=America/Los_Angeles:20251015T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Oct 15 16:00:00 2025@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Smadar Naoz\, Professor\, Department of Physics & Astronomy\, 
+ UCLA\nBlack holes are now detected through a variety of methods\, each rev
+ ealing a different facet of their nature. These include gravitational-wave
+  detectors that observe the mergers of compact binaries\, the Gaia mission
+ \, which uncovers detached black holes quietly orbiting stellar companions
+ \, and X-ray telescopes that capture the dramatic accretion episodes of bl
+ ack hole binaries. However\, despite the significant progress of the past 
+ decade\, we still lack a unified framework that connects these seemingly d
+ isparate populations. In this talk\, I will explore how stellar triples ma
+ y provide such a connection. I will discuss the role of tertiary companion
+ s in driving black hole mergers detectable by LIGO–Virgo–KAGRA\, in sh
+ aping the formation of accreting X-ray binaries\, and in leaving behind wi
+ de black hole–stellar systems like those now revealed by Gaia. I will sh
+ ow how the aftermath of a merger in a triple can produce rare but detectab
+ le electromagnetic counterparts\, and how this channel may account for a s
+ ignificant fraction of observed black hole binaries. In short\, triples ma
+ y open the door to linking gravitational-wave events with electromagnetic 
+ counterparts and galactic black holes\, offering a new way to piece togeth
+ er the life stories of black holes.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-569
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Meredith Hughes: The Missing Link: Planet Formation from Millions 
+ to Billions of Years
+DTSTART;TZID=America/Los_Angeles:20251022T160000
+DTEND;TZID=America/Los_Angeles:20251022T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Oct 22 16:00:00 2025@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Meredith Hughes\, Chair\, Astronomy Department\; Associate Pro
+ fessor of Astronomy\, Wesleyan University\nDebris disks are scaled-up anal
+ ogs of our own Solar System's Kuiper Belt. While protoplanetary disks prob
+ e planet-forming conditions around pre-main sequence stars\, and exoplanet
+  surveys largely probe mature planetary systems\, debris disks give us ins
+ ight into the liminal\, adolescent stage of planetary system evolution. I 
+ will present an overview of first results from the ALMA large program ARKS
+ : the ALMA survey to Resolve exoKuiper belt Substructures\, which provides
+  the highest-resolution views to date of a substantial sample of 24 debris
+  disks around nearby young stars.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-570
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brett McGuire: Discoveries of Interstellar PAHs from Cold Clouds t
+ o the Solar System
+DTSTART;TZID=America/Los_Angeles:20251029T160000
+DTEND;TZID=America/Los_Angeles:20251029T170000
+DTSTAMP:20261129T220706Z
+UID:ASTRONOMY COLLOQUIUM@Wed Oct 29 16:00:00 2025@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Brett McGuire\, Associate Professor\, Department of Chemistry
+ \, Massachusetts Institute of Technology\nPolycyclic Aromatic Hydrocarbons
+  (PAHs) are thought to sequester a large fraction (10-25%) of all carbon i
+ n the Universe. While strong evidence for their presence in space has exis
+ ted since the 1980s\, it is only in the last few years that the first indi
+ vidual PAH species have been definitively detected. In this talk\, I'll de
+ scribe the laboratory and observational efforts which have led to these di
+ scoveries\, discuss our current understanding of the formation and molecul
+ ar evolution of PAHs in space\, and describe the growing body of evidence 
+ that these species\, in no small part\, survive the process of star- and p
+ lanet-formation to influence the inventory of raw organic material deliver
+ ed to early planets. I'll conclude by taking a critical look at open quest
+ ions related to PAH chemistry in space and the prospects for the field goi
+ ng forward.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-571
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brendan Bowler: Formation and Evolution of Planetary Systems from 
+ the Outside In
+DTSTART;TZID=America/Los_Angeles:20251105T160000
+DTEND;TZID=America/Los_Angeles:20251105T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Nov  5 16:00:00 2025@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Brendan Bowler\, Associate Professor\, Department of Physics\,
+  University of California\, Santa Barbara\nPlanets show a remarkable diver
+ sity of physical and orbital traits spanning over four orders of magnitude
+  in mass\, separation\, and age. &nbsp\; Making sense of these discoveries
+  is challenging\, as observational incompleteness and orbital migration co
+ mplicate the broader picture of when and where planets form and how they d
+ ynamically evolve across space (orbital separation) and time (from Myrs to
+  Gyrs).&nbsp\; This story is far from complete but is beginning to come in
+ to focus for some populations—particularly giant planets.&nbsp\; High-co
+ ntrast imaging has opened up much of this landscape from the outside in\, 
+ enabling a powerful probe of the orbits\, atmospheres\, rotation periods\,
+  dynamical masses\, obliquities\, and circumplanetary accretion disks of l
+ ong-period gas giants.&nbsp\; I will share progress from my group surveyin
+ g giant planets across space and time with an emphasis on recent ground- a
+ nd space-based results to establish how planets transition from the earlie
+ st phases of growth through gas accretion to their longer-term\, dynamical
+ ly rich outcomes.&nbsp\; I will end with my hopes (and fears) for filling 
+ in these details with astrometry from Gaia—which is poised to uncover th
+ ousands of planets—new instruments on existing facilities\, and the fort
+ hcoming era of Extremely Large Telescopes.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-572
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tom Greene: Characterizing exoplanet atmospheres and protostellar 
+ mass flows with JWST
+DTSTART;TZID=America/Los_Angeles:20251112T160000
+DTEND;TZID=America/Los_Angeles:20251112T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Nov 12 16:00:00 2025@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Tom Greene\, Research Professor of Astronomy\; Executive Direc
+ tor IPAC\, Caltech\nAbstract:JWST spectra are revealing much about the che
+ mical compositions\, disequilibrium chemistry\, thermal structures\, cloud
+  properties\, and energy transport in exoplanet atmospheres. I will illust
+ rate some progress with results from the JWST MANATEE guaranteed time obse
+ rvations of warm (less than 1000 K) transiting planets ranging from Earth-
+ to-Saturn masses. These include searching for atmospheres of Earth-sized p
+ lanets orbiting the TRAPPIST-1 M dwarf\, using molecular features to const
+ rain the core and internal heat of a Neptune-mass planet\, the composition
+ s of mini-Neptune planets (unlike any in our Solar System)\, spatial inhom
+ ogeneities on planets' day and night sides\, and investigating planet form
+ ation pathways. I will also present some recent results showing how the yo
+ ungest protostars (Class 0) accrete and eject mass as they progress toward
+  accumulating their final masses.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-573
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Adam Leroy: New Views of Gas\, Stellar Feedback\, and the Interste
+ llar Medium
+DTSTART;TZID=America/Los_Angeles:20251119T160000
+DTEND;TZID=America/Los_Angeles:20251119T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Nov 19 16:00:00 2025@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Adam Leroy\, Professor\, Department of Astronomy\, Ohio State 
+ University\nGalaxies grow and stars form from a complex interplay of gravi
+ ty\, stellar feedback\, and dynamical processes in the interstellar medium
+  (ISM). I will present results from recent surveys that aim to resolve gal
+ axies into the individual units of this gas-star formation-feedback cycle.
+  I will highlight results from PHANGS\, which has observed nearby galaxies
+  using ALMA\, JWST\, Hubble\, and the VLT. These include measurements show
+ ing how the properties of star-forming molecular clouds depend on the larg
+ e scale environment where they are found. I will also show new measurement
+ s of the mass\, structure\, and dominant feedback mechanisms in HII region
+ s\, the immediate products of massive star formation. Finally I will discu
+ ss next directions in this field\, including using the VLA to resolve the 
+ volume-filling atomic gas at unprecedented &lt\; 30 pc resolution and usin
+ g JWST and ALMA to push our studies of molecular gas in galaxies to even h
+ igher 10-20 pc resolution. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-574
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lightning Talks for All New Postdocs and Research Staff
+DTSTART;TZID=America/Los_Angeles:20251203T160000
+DTEND;TZID=America/Los_Angeles:20251203T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Lightning Talks@Wed Dec  3 16:00:00 2025@astro70.divisions.c
+ altech.edu
+CATEGORIES:
+DESCRIPTION:
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-575
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:M. Claudia Scarlata: The Euclid space mission
+DTSTART;TZID=America/Los_Angeles:20251210T160000
+DTEND;TZID=America/Los_Angeles:20251210T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Dec 10 16:00:00 2025@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:M. Claudia Scarlata\, Distinguished McKnight University Profes
+ sor (Director of MIfA)\, Minnesota Institute for Astrophysics\, University
+  of Minnesota\nLaunched in July 2023\, the Euclid space mission aims to ma
+ p the geometry and growth of cosmic structures with unprecedented precisio
+ n through weak-lensing shape measurements and galaxy clustering/BAO. Its u
+ niform\, high-resolution optical and infrared imaging\, together with slit
+ less spectroscopy\, will provide a space-based view of millions of galaxie
+ s across more than a third of the sky. This dataset will enable transforma
+ tional tests of dark matter\, dark energy\, and gravity\, while also creat
+ ing a rich legacy resource for galaxy and transient astrophysics.In this t
+ alk\, I will first introduce Euclid's survey strategy\, instrument capabil
+ ities\, and core observables\, then turn to the mission's first major publ
+ ic dataset: Quick Data Release 1 (Q1)\, issued in March 2025. I will prese
+ nt an overview of Q1 "non-cosmology" science results\, including strong-le
+ nsing discoveries\, AGN and rare objects\, ultra-bright galaxies beyond z
+ ≈8\, and expanded samples of local dwarf galaxies. I'll close by summari
+ zing how to access Q1 data and previewing the path to the much larger DR1 
+ release expected at the end of 2026.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-576
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jason Wang: New Frontiers in Exoplanet Imaging and Pathways to Hab
+ itable Worlds
+DTSTART;TZID=America/Los_Angeles:20260107T160000
+DTEND;TZID=America/Los_Angeles:20260107T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Jan  7 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Jason Wang\, Assistant Professor\, Department of Physics & Ast
+ ronomy\, Northwestern\n By spatially resolving faint planets from their br
+ ight host stars\, we can directly image exoplanets and characterize them a
+ s individual worlds. Exoplanet imaging is limited by our ability to separa
+ te the signal of the planet from the bright glare of the star. I will disc
+ uss novel techniques that allow us to better detect and characterize Jovia
+ n exoplanets with existing telescopes\, and if placed on the next generati
+ on of observatories\, have the potential for us to study habitable worlds.
+  First\, I will present significant improvements to the sensitivity of JWS
+ T coronagraphs thanks to new data analysis algorithms that utilize techniq
+ ues from computational imaging that better leverage our knowledge of physi
+ cs. Next\, I will present two techniques that are now enabling new exoplan
+ et properties to be precisely measured at the population level: 1) combini
+ ng high spatial and spectral resolution to spectrally resolve molecular ab
+ sorption lines in the atmospheres of directly imaged planets using the Kec
+ k Planet Imager and Characterizer (KPIC) and 2) long-baseline optical inte
+ rferometry with VLTI/GRAVITY to enable an order of magnitude better orbita
+ l determination. I will highlight recent science results from these instru
+ ments showcasing new ways to study giant plant formation. Finally\, I will
+  present the status of the Roman Space Telescope Coronagraph Instrument\, 
+ which will demonstrate high-order wavefront control in space\, potentially
+  image a planet in reflected light for the first time\, and mature the tec
+ hnology needed for Habitable Worlds Observatory. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-577
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Amelie Saintonge: From cosmic web to molecular clouds: the multipl
+ e scales of galaxy evolution
+DTSTART;TZID=America/Los_Angeles:20260114T160000
+DTEND;TZID=America/Los_Angeles:20260114T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Jan 14 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Amelie Saintonge\, Director\, Max Planck Institute for Radio A
+ stronomy\n The interstellar medium plays a central role in the galaxy evol
+ ution process\; it is the reservoir that fuels galaxy growth via star form
+ ation\, the repository of material formed by these stars\, and a sensitive
+  tracer of internal and external processes that affect entire galaxies (e.
+ g. accretion and feedback). This overview talk will discuss how observatio
+ ns of the interstellar medium are shedding light on the vast range of phys
+ ics and scales at play in the star formation and galaxy evolution processe
+ s\, using results from recent observing campaigns with (sub)mm/radio facil
+ ities (IRAM\, ALMA\, JCMT\, APEX) as well as large optical spectroscopic s
+ urveys (DESI). By connecting these observations with theory and simulation
+ s\, a picture emerges where galaxy evolution is driven by gas availability
+  on galactic- and molecular cloud-scales and the efficiency of the star fo
+ rmation process out of this gas\, depending on local conditions in the int
+ erstellar medium.  These results highlight the multi-scale nature of star 
+ formation and galaxy evolution\, and help draw a path forward to understan
+ d mass assembly in the Universe. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-578
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Adam Burrows: Core-Collapse Supernovae in 3D: New Theoretical Insi
+ ghts
+DTSTART;TZID=America/Los_Angeles:20260121T160000
+DTEND;TZID=America/Los_Angeles:20260121T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Jan 21 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Adam Burrows\, Professor\, Department of Astrophysical Science
+ s\, Princeton University\n The theory of compact-object birth and supernov
+ ae is now entering a newand productive phase of rapid insight into the mec
+ hanism and systematicsof explosion. The panoramic perspective provided by 
+ the recent access totens of state-of-the-art 3D core-collapse simulations 
+ taken to late timeshas revealed potential correlations between supernova o
+ bservables andphysical trends with progenitors. A productive dialogue is s
+ lowly emergingbetween theorists and observers that promises to transform t
+ he study ofcore-collapse supernova explosions and to inaugurate an new era
+  ofphysical characterization missing from the past. Models now explodewith
+ out artiface and theory is on the cusp of being able to makepredictions th
+ at seemed out of reach only a few years ago. We havediscovered correlation
+ s between explosion energy\, neutron stargravitational birth masses\, the 
+ yields of the chemical elements\, debrismorphologies\, pulsar kicks\, and 
+ neutrino and gravitational-wave emissions.However\, while I contend the co
+ re-collapse supernova problem is in broadoutline and qualitatively now sol
+ ved\, there is much yet to do in supernovatheory before it can robustly an
+ d quantitatively explain the variety ofsupernova observations. I will clos
+ e with suggested paths forward toachieve this ultimate goal. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-579
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daniel Weisz: Galaxy Evolution in the Resolved Universe
+DTSTART;TZID=America/Los_Angeles:20260128T160000
+DTEND;TZID=America/Los_Angeles:20260128T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Jan 28 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Daniel Weisz\, Associate Professor of Astronomy\; Head Graduat
+ e Advisor\, Astronomy Department\, UC Berkeley\nObservations of resolved s
+ tars in nearby galaxies anchor our knowledge of the distant Universe (e.g.
+ \, stellar evolution\, the distance scale\, initial mass function) and enc
+ ode the formation history of the local Universe. In this talk\, I will hig
+ hlight some of the broad science enabled by resolved star studies\, with a
+  particular emphasis on new insights into the formation histories of the l
+ owest-mass\, lowest-metallicity galaxies in the Universe. I will present r
+ esults from my 1000+ orbit Hubble Space Telescope Treasury survey of M31 s
+ atellite galaxies\, which has revealed a previously unknown channel for lo
+ w-mass galaxy growth. I will describe my team's work on expanding resolved
+  star "galaxy archaeology" science from dozens of galaxies in the Local Gr
+ oup (D~1 Mpc) to thousands of galaxies at much larger distances (D~50 Mpc)
+  using facilities such as the James Webb Space Telescope (JWST)\, Euclid\,
+  and Roman. Finally\, I will preview "J-Virgo"\, my team's new JWST Treasu
+ ry program that is undertaking the first systematic study of galaxy evolut
+ ion in a massive galaxy cluster\, Virgo\, using resolved stellar populatio
+ ns.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-580
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pradip Gatkine: Astronomical instruments on a chip — Getting rea
+ dy for the next-generation of telescopes
+DTSTART;TZID=America/Los_Angeles:20260204T160000
+DTEND;TZID=America/Los_Angeles:20260204T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Feb  4 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Pradip Gatkine\, Assistant Professor of Physics and Astronomy
+ \, UCLA\n Astrophotonics is the application of versatile photonic technolo
+ gies to channel\, manipulate\, and disperse guided light from one or more 
+ telescopes to achieve scientific objectives in astronomy in an efficient a
+ nd cost-effective way. The photonic platform of guided light in fibers and
+  waveguides has opened the doors to next-generation instrumentation for bo
+ th ground- and space-based telescopes. Utilizing the photonic advantage is
+  a promising approach to massively miniaturize the next generation of spec
+ trographs for ground- and space-based telescopes. I will discuss some of t
+ he results from our efforts to design and fabricate high- throughput on-ch
+ ip astrophotonic spectrographs and other instruments. These devices are id
+ eally suited for enabling exciting science cases\, such as measuring exopl
+ anet masses and characterizing exoplanet atmospheres. I will also discuss 
+ specific approaches to make this technology science-ready and qualified fo
+ r the next generation of space missions and potentially\, planetary missio
+ ns. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-581
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emily Rauscher: The Next Revolution: Exoplanet Atmospheric Charact
+ erization at High-Resolution
+DTSTART;TZID=America/Los_Angeles:20260211T160000
+DTEND;TZID=America/Los_Angeles:20260211T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Feb 11 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Emily Rauscher\, Associate Professor\, Department of Astronomy
+ \, University of Michigan\nAs we all know\, JWST is revolutionizing exopla
+ net atmospheric characterization. But the next revolution is already brewi
+ ng\, in the cauldrons of large ground-based telescopes and distilled throu
+ gh high-resolution spectrographs. Using a technique called high-resolution
+  cross-correlation spectroscopy (HRCCS)\, we can extract an exoplanet's si
+ gnal from the otherwise overwhelming stellar and telluric components. By c
+ ross-correlating with a template planet spectrum\, we can identify a signa
+ l whose Doppler shift during the observation matches the orbital motion of
+  the planet. While we do not directly measure a planet's spectrum with thi
+ s technique\, the data do contain information about the detailed shapes of
+  the planetary spectral lines. For hot Jupiters—those high signal-to-noi
+ se targets with extreme atmospheric physics—HRCCS provides unique constr
+ aints on their rotation rates and wind speeds\, as well as more subtle sig
+ natures of their three-dimensional atmospheric structures. In this talk\, 
+ I will begin with an overview of the complex physics that shapes hot Jupit
+ er atmospheres and why this remains such a challenging topic. I will then 
+ describe the work that my group has done to link the 3-D temperature and w
+ ind structures of hot Jupiters to signatures observable with HRCCS. I will
+  showcase some pioneering observational results from HRCCS\, while also hi
+ ghlighting some important subtleties that demand a nuanced approach to dat
+ a interpretation. Finally\, I will end with a vision for the ELT revolutio
+ n\, whose incredible advances we are not yet prepared to face. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-582
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Susan Clark: Magnetism and morphology in the interstellar medium
+DTSTART;TZID=America/Los_Angeles:20260218T160000
+DTEND;TZID=America/Los_Angeles:20260218T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Feb 18 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Susan Clark\, Assistant Professor of Physics\, Stanford Univer
+ sity\nThe interstellar medium (ISM) is a turbulent\, multi-phase\, magneti
+ c environment. It is home to vastly different gas phases\, from cold\, den
+ se clouds to hot\, tenuous plasma. Magnetic fields thread this interstella
+ r environment\, helping to sculpt galaxies through their influence on a di
+ verse range of physics\, from cosmic ray propagation to star formation. Th
+ e magnetic ISM is also a formidable foreground for experimental cosmology
+ \, especially for studies of the polarized cosmic microwave background. I 
+ will discuss new ways to probe interstellar magnetism\, the phase structur
+ e of interstellar gas\, and the link between the two\, with a particular f
+ ocus on morphology: how the spatial structure of gas and dust encodes info
+ rmation about the physics of the ISM. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-584
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Xiaohui Fan: Supermassive Black Holes in the Early Universe: from 
+ Luminous Quasars to the Little Red Dots
+DTSTART;TZID=America/Los_Angeles:20260225T160000
+DTEND;TZID=America/Los_Angeles:20260225T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Feb 25 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Xiaohui Fan\, Regents Professor of Astronomy\, Astronomer\, St
+ eward Observatory\, University of Arizona\nI will first review the progres
+ s in surveys of the most distant quasars\, including the latest record-bre
+ aking quasars discovered by Euclid at z&gt\;7.5. They are powered by billi
+ on solar mass black holes\, possible only by a combination of massive earl
+ y black hole seeds with highly efficient and sustained accretion. I will p
+ resent results of surveys of early quasars and their environments using JW
+ ST. While rapid early black hole growth is accompanied by intense star for
+ mation and feedback in their host galaxies\, the diverse quasar environmen
+ t unveiled by these observations suggests a complex interplay between blac
+ k hole accretion\, galaxy assembly\, the physics of reionization and the e
+ mergence of early large scale structure. JWST observations have revealed a
+  new population of active galactic nuclei (AGN)\, the "Little Red Dots" (L
+ RDs)\, with high abundance and multiwavelength properties different from t
+ hose of typical AGN and quasars. I will discuss the observations of LRDs a
+ nd constraints on their physical nature in relation to early black hole gr
+ owth. A subset of LRDs\, both those discovered at high-redshift with JWST
+ \, and detected in the local universe\, strongly suggest the presence of o
+ ptically-thick gas envelops surrounding the central energy source\, consis
+ tent with scenarios of super-Eddington accretion\, and could be the missin
+ g link between black hole seeds and luminous early quasars.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-583
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Josh Simon: Dwarf Galaxies at the Dawn of the Rubin Era
+DTSTART;TZID=America/Los_Angeles:20260304T160000
+DTEND;TZID=America/Los_Angeles:20260304T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Mar  4 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Josh Simon\, Staff Scientist\, Carnegie Science\nOver the past
+  two decades\, we have discovered and characterized thelowest luminosity\,
+  most dark matter dominated\, and least chemicallyevolved galaxies known.&
+ nbsp\; These ultra-faint Milky Way satellites haveprovided new insight int
+ o the nature of dark matter and earlynucleosynthesis and chemical evolutio
+ n.&nbsp\; With this era of discoverypoised to continue via Rubin\, Roman\,
+  Euclid\, and several spectroscopicsurveys\, I will take stock of the curr
+ ent limits on our understandingof ultra-faint dwarfs.&nbsp\; I will also p
+ resent new results on theirbinary star populations and the possible connec
+ tion betweenultra-faint dwarfs and a largely ignored set of similarly fain
+ t butmore compact stellar systems. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-587
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kenzie Nimmo: Unraveling the origins of fast radio bursts and usin
+ g them as probes of extreme plasmas
+DTSTART;TZID=America/Los_Angeles:20260311T160000
+DTEND;TZID=America/Los_Angeles:20260311T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Mar 11 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Kenzie Nimmo\, NHFP Einstein Fellow\, Northwestern\nFast radio
+  bursts (FRBs) are millisecond-duration flashes of coherent radio emission
+  originating from extragalactic distances\, offering a unique view into th
+ e physics of compact objects and their surrounding environments. Despite t
+ heir brief and unpredictable nature\, precise localizations of a small num
+ ber of FRBs have already revealed a striking diversity in host galaxies\, 
+ local environments\, and burst properties - suggesting multiple progenitor
+  channels linked to extreme compact objects. However\, the nature of FRB s
+ ources remains one of the most exciting mysteries in astrophysics.In this 
+ talk\, I will show how combining high-precision localizations with detaile
+ d studies of FRB radio properties can disentangle their origins and probe 
+ the extreme plasma environments in which they reside. I will present new r
+ esults from the now science-operational CHIME/FRB Outriggers project\, whi
+ ch is transforming the world's most prolific FRB discovery instrument into
+  a very long baseline interferometric array. The Outriggers have already a
+ pproximately doubled the number of FRB host galaxies\, with many more expe
+ cted in the near future. Beyond localizations\, the radio properties thems
+ elves encode key physical insights: scintillation measurements constrain t
+ he emission region to magnetospheric scales\, directly informing the emiss
+ ion mechanism\, while a declining electron column density over time observ
+ ed in a repeating FRB points to an origin within an expanding supernova re
+ mnant. We are now entering a regime where large samples of FRBs have both 
+ detailed radio diagnostics and secure host-galaxy identifications\, enabli
+ ng a far more complete understanding of the extreme astrophysical systems 
+ that power FRBs.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-586
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Laurent Pueyo: (Spatially) resolved clues about giant planets with
+  JWST and friends
+DTSTART;TZID=America/Los_Angeles:20260401T160000
+DTEND;TZID=America/Los_Angeles:20260401T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Apr  1 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Laurent Pueyo\, Associate Astronomer\, Space Telescope Science
+  Institute\nIn this talk I will present recent progress in direct observat
+ ions of giant exoplanets with JWST. I will review a handful of results obt
+ ained over the past couple of years and discuss how they will eventually b
+ e tied to our solar system and broader exoplanet demographics obtained usi
+ ng indirect methods. I will first show how the JWST coronagraph enables a 
+ unique reconnaissance of the outskirts of exo-solar systems\, in a mass-se
+ paration regime inaccessible before\, and discuss the emergence of a simpl
+ e yet powerful color classification system. I will then focus on broader e
+ xoplanet architectures\, emphasizing the importance of detailed observatio
+ ns of systems harboring at least two giant exoplanets. I will describe how
+ \, using a combination of techniques\, we now have a clear picture of ecce
+ ntricities across a wide range of semi-major axes and discuss a few format
+ ion and evolution scenarios consistent with this empirical picture. Finall
+ y\, I will argue that important clues about these scenarios can be garnere
+ d from detailed spectroscopic observations of those same giant planets. I 
+ will illustrate this point by highlighting recent insights obtained using 
+ JWST NIRSpec and show how the longer wavelengths of JWST MIRI open a new a
+ venue for such work. I will close by sharing my optimism regarding the nea
+ r future of giant exoplanet observations: never before have our observatio
+ nal capabilities spanned such a broad range of observables (wavelength in 
+ particular) and astrophysics (semi-major axis in particular).
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-588
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Martijn Oei: Giant black hole jets and baryon feedback to the Cosm
+ ic Web
+DTSTART;TZID=America/Los_Angeles:20260408T160000
+DTEND;TZID=America/Los_Angeles:20260408T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Apr  8 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Martijn Oei\, Troesh Postdoctoral Scholar Research Associate\,
+  Department of Astronomy\, CalTech\nWhen the launching of powerful SMBH je
+ ts persists over millions of years\, megaparsec-long flows of thermal\, ma
+ gnetic\, and cosmic ray energy emerge. These giant feedback systems to the
+  Cosmic Web are the largest galaxy-made&nbsp\;structures&nbsp\;in the Univ
+ erse. Over the last years\, thanks to sensitivity gains of large-scale rad
+ io surveys\, such as LOFAR's\, it has become clear that megajets —&nbsp
+ \;generally thought to be rare and cosmologically insignificant only years
+  ago&nbsp\;—&nbsp\;are not only common\, but possibly the dominant sourc
+ e of black hole feedback to the Cosmic Web. A renewed interest in megajets
+  coincides with the realisation that leading cosmological simulations feat
+ ure insufficient large-scale baryon feedback\, affecting cosmologists' abi
+ lity to infer cosmological parameters from the newest surveys\, such as DE
+ SI's\,&nbsp\;Euclid's\, and the LSST.To improve simulations and realise pr
+ ecision late-time cosmology with these flagship surveys\, it is a priority
+  to understand the origin and cosmological impact of megajets. This talk p
+ resents recent results on the host galaxies of megajets\, their feedback p
+ otential\, and the low–surface brightness relativistic electron populati
+ ons indicative of feedback that new radio surveys are starting to pick up.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-900
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Michael Blanton: Do active galactic nuclei behave the way galaxy f
+ ormation theorists need them to?
+DTSTART;TZID=America/Los_Angeles:20260415T160000
+DTEND;TZID=America/Los_Angeles:20260415T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Apr 15 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Michael Blanton\, Observatories Director and Crawford M. Green
+ ewalt Chair\, Carnegie Science\nI describe what can be learned about galax
+ y formation theories from studying how active galactic nuclei (AGN) occupy
+  galaxies. In simulations\, AGN play the role of quenching and preventing 
+ further star formation in the most massive galaxies\, preventing them from
+  becoming even higher stellar mass than they are. The cosmological simulat
+ ions require subgrid physics to describe both star formation processes as 
+ well as black hole growth and feedback\, both of which are complicated\, n
+ onlinear processes occurring at AU scales\, within simulations with at bes
+ t about 10 to 100 pc resolution. Among the major cosmological simulation c
+ odes\, there are many different implementations of this subgrid physics th
+ at all lead to predictions of the stellar mass function and star formation
+  rates of galaxies that agree with observations\, and this agreement is ta
+ ken very seriously as validation of the basic picture. These different imp
+ lementations nevertheless lead to quite different predictions for how AGN 
+ populate galaxies as a function of mass and star formation rate\, predicti
+ ons which\, in contrast to those regarding stellar properties of galaxies
+ \, are almost never compared against observations. I describe a research p
+ rogram to perform these tests\, which requires a major revision of the sta
+ tistics of AGN demographics in local galaxies\, measurements which in many
+  cases have been performed previously without regard to the selection effe
+ cts of AGN in galaxies\, which have dramatic effects. Although there are m
+ any methodological difficulties in interpreting the AGN predictions from g
+ alaxy formation simulations\, we are finding that these simulations basica
+ lly never show agreement with observations in this respect. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-593
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ellen Zweibel: Resetting Cosmic Ray Propagation Theory
+DTSTART;TZID=America/Los_Angeles:20260422T160000
+DTEND;TZID=America/Los_Angeles:20260422T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Apr 22 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Ellen Zweibel\, W. L. Kraushaar Professor of Astronomy and Phy
+ sics\, Department of Physics & Astronomy\, University of Wisconsin-Madison
+ \nCosmic ray propagation describes how cosmic rays travel through space\, 
+ exchanging energy and momentum with the ambient medium as they go. Underst
+ anding how cosmic rays propagate is fundamental to using them for astrophy
+ sical probes\, and for elucidating their role in star formation and AGN fe
+ edback\, and in galaxy evolution. Advances in observation\, computation\, 
+ and theory are creating opportunities to develop and test our understandin
+ g of cosmic ray propagation theory as never before\, and revealing that th
+ e success of existing theory is mixed. I will describe some recent work on
+  resetting and testing cosmic ray propagation theory\, show why it matters
+ \, and indicate where new development may be needed. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-594
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ken Shen: A paradigm shift in the landscape of Type Ia supernova p
+ rogenitors
+DTSTART;TZID=America/Los_Angeles:20260429T160000
+DTEND;TZID=America/Los_Angeles:20260429T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Apr 29 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Ken Shen\, Research Specialist\, Department of Astronomy\, UC 
+ Berkeley\nType Ia supernovae have been the subject of intense study for de
+ cades\, spurred in part by their important contribution to our understandi
+ ng of dark energy\, but the identity of their progenitors has remained a m
+ ystery. However\, a coherent and satisfying explanation may finally be wit
+ hin reach. In this talk\, I will present the mounting evidence that most T
+ ype Ia supernovae are explosions of sub-Chandrasekhar-mass white dwarfs (W
+ Ds) in double WD binaries\, in stark contrast to the textbook story of a C
+ handrasekhar-mass WD accreting from a non-electron-degenerate companion. T
+ his evidence includes progenitor modeling\, explosion simulations\, and ra
+ diative transfer calculations that match observations with higher and high
+ er fidelity\; the prediction and discovery of an increasing number of hype
+ rvelocity surviving companion stars\; and recent theoretical work showing 
+ that nearly all WDs can support detonations if impacted with sufficient st
+ rength. I will also describe recent work suggesting that most Type Ia supe
+ rnovae actually arise from the detonations of not just one\, but both\, of
+  the sub-Chandrasekhar-mass WDs in double WD binaries.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-591
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brad Cenko: The Swiftly Mission: Swift Lift in a Year
+DTSTART;TZID=America/Los_Angeles:20260506T160000
+DTEND;TZID=America/Los_Angeles:20260506T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium: Biard Lecture@Wed May  6 16:00:00 2026@astro70.d
+ ivisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Brad Cenko\, Research Astrophysicist\, Department of Astronomy
+ \, NASA\nThe Neil Gehrels Swift Observatory has been NASA's premier facili
+ ty for rapid-response observations of transient and multi-messenger source
+ s for over two decades. With powerful new wide-field facilities such as Ru
+ bin\, Roman\, and DSA coming online in the coming years\, demand for this 
+ capability will only grow. However\, due to increased atmospheric drag fro
+ m enhanced solar activity in the last 18 months\, Swift's orbital altitude
+  has dropped to the point where atmospheric re-entry is anticipated later 
+ this year. Here I'll describe NASA-funded efforts to capture and boost Swi
+ ft to a higher orbit\, extending its scientific lifetime while also demons
+ trating a critical capability - robotic satellite servicing - for the US s
+ pace industry.  
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-902
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Maura McLaughin: The Dawn of Low-Frequency Gravitational-Wave Astr
+ onomy
+DTSTART;TZID=America/Los_Angeles:20260513T160000
+DTEND;TZID=America/Los_Angeles:20260513T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed May 13 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Maura McLaughin\, Department Chair\, Department of Physics and
+  Astronomy\, West Virginia University\n The North American Nanohertz Obser
+ vatory for Gravitational Waves (NANOGrav) aims to detect and characterize 
+ low-frequency gravitational waves by timing an array of millisecond pulsar
+ s. In 2023\, together with international colleagues in the International P
+ ulsar Timing Array (IPTA)\, we reported the first evidence for a stochasti
+ c gravitational-wave background. This signal is consistent with arising fr
+ om a population of supermassive black hole binaries\, but longer\, more se
+ nsitive datasets are needed to determine its origin and use it to constrai
+ n the astrophysics of galaxy mergers and evolution. I will describe our ne
+ xt "20-yr" dataset\, which contains multi-frequency observations of 80 mil
+ lisecond pulsars with four radio telescopes. I will describe the propertie
+ s of the dataset\, the expected constraints it will provide on the stochas
+ tic gravitational-wave background\, and the prospects for detecting an ind
+ ividual supermassive black-hole binary source. Finally\, I will outline ou
+ r strategy for future NANOGrav and IPTA data analyses\, with particular at
+ tention to the transformational impact of the upcoming DSA radio telescope
+ . By increasing both array sensitivity and the number of precisely timed p
+ ulsars\, the DSA will accelerate progress toward robust detections of indi
+ vidual nanohertz gravitational-wave sources and enable detailed characteri
+ zation of the gravitational-wave universe. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-590
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zeljko Ivezic: Rubin's LSST: the greatest movie of all time is abo
+ ut to begin!
+DTSTART;TZID=America/Los_Angeles:20260520T160000
+DTEND;TZID=America/Los_Angeles:20260520T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed May 20 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Zeljko Ivezic\, Professor\, Department of Astronomy\, Universi
+ ty of Washington\nThe Vera C. Rubin Observatory's Legacy Survey of Space a
+ nd Time (LSST)\, the most comprehensive optical astronomical sky survey ev
+ er undertaken\, will obtain panoramic images of the night sky every clear 
+ night for ten&nbsp\; years\, starting this year. The resulting 60 petabyte
+ s of imaging data\, essentially a digital color movie of the night sky\,&n
+ bsp\;will include about 20 billion galaxies and a similar number of stars
+ \, and will be used for investigations ranging from&nbsp\;cataloging poten
+ tially dangerous near-Earth asteroids to fundamental physics such as chara
+ cterization of dark matter&nbsp\;and dark energy. I will review scientific
+  goals behind this project\, showcase its early data\, and discuss remaini
+ ng fine&nbsp\;tuning of the Observatory before we formally start LSST.&nbs
+ p\;
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-904
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chung-Pei Ma: Supermassive Black Holes in M87 and Beyond
+DTSTART;TZID=America/Los_Angeles:20260527T160000
+DTEND;TZID=America/Los_Angeles:20260527T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium: Greenstein Lecture@Wed May 27 16:00:00 2026@astr
+ o70.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Chung-Pei Ma\, Professor of Astronomy and Physics\, UC Berkele
+ y\nSupermassive black holes have been found dynamically at the centers of 
+ more than 150 local galaxies\, but the local census is highly incomplete\,
+  particularly in the high mass regime beyond a few billion solar masses. A
+  robust determination of a black hole's mass requires both superb datasets
+  and extensive theoretical modeling. I will describe recent progress in st
+ udying black holes in M87 and other massive galaxies enabled by integral-f
+ ield spectrographs such as Keck KCWI and triaxial stellar orbit modeling. 
+ I will discuss the implications of these results for the local scaling rel
+ ations between black holes and galaxies\, their respective mass functions
+ \, and the expected low-frequency gravitational waves from merging black h
+ ole binaries targeted by ongoing pulsar timing array experiments.  
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-906
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chas Beichman: Revolutions Great in Small in Astrophysics:  Buildi
+ ng on the Legacy of Gerry Neugbauer
+DTSTART;TZID=America/Los_Angeles:20260603T160000
+DTEND;TZID=America/Los_Angeles:20260603T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium: Neugebauer Lecture@Wed Jun  3 16:00:00 2026@astr
+ o70.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Chas Beichman\, Executive Director of the NASA Exoplanet Scien
+ ce Institute\, Caltech\nIn over 40 years at JPL and Caltech I have been fo
+ rtunate to participate in two great scientific revolutions\, the shift of 
+ IR astronomy into space and the discovery and characterization of exoplane
+ ts. The first of these owed much to Gerry's development of ground-based as
+ tronomy at Mt. Wilson and Palomar which set the stage for the dramatic lea
+ p to space with IRAS\, followed by Spitzer\, WISE and ultimately JWST. The
+  second is the ongoing explosion in exoplanet science which happened mostl
+ y after Gerry retired\, but as I pursue my own research\, I continually he
+ ar him urging me to think about the key questions and to make sure I get t
+ he data right.My scientific arc has been defined by increasing capabilitie
+ s\, from searching for massive protostars in giant molecular clouds with a
+  24" telescope on Mauna Kea\, to identifying solar-type protostars with IR
+ AS\, to finding signposts of planet formation with IRAS and Spitzer\, to d
+ etecting Jovian-mass brown dwarfs with 2MASS and WISE\, and now searching 
+ for and characterizing planets from gas giants to super-Earths. Gerry shar
+ ed a vision that interferometry would be important for finding other Earth
+ s using both astrometry and direct detection. But apart from getting a sec
+ ond Keck telescope built with NASA's partnership\, that proved to be a roa
+ d not taken—at least in the US. But many valuable capabilities came from
+  those initial efforts which are enabling new instruments including single
+  mode fiber spectrometers like Parvi and HISPEC and even the picometer con
+ trol of optical structures for HWO.I will describe some waypoints along th
+ is voyage of discovery and describe ways\, direct and indirect\, where I\,
+  along with the astronomical community\, owe Gerry a great debt.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-908
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Astronomy Lightning Talks
+DTSTART;TZID=America/Los_Angeles:20261007T160000
+DTEND;TZID=America/Los_Angeles:20261007T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Lightning Talks@Wed Oct  7 16:00:00 2026@astro70.divisions.c
+ altech.edu
+CATEGORIES:
+DESCRIPTION:
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-lightning-talks-1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wynn Jacobson-Galan: A Panchromatic Picture of the Red Supergiant 
+ Liminality
+DTSTART;TZID=America/Los_Angeles:20261014T160000
+DTEND;TZID=America/Los_Angeles:20261014T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Oct 14 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Wynn Jacobson-Galan\, Postdoc\, Department of Astronomy\, Calt
+ ech\nThere is now an amalgam of observational evidence that massive stars 
+ undergo enhanced and/or eruptive mass-loss in their final years before exp
+ losion. In this talk\, I will discuss how multi-wavelength observations of
+  type II supernovae both before and after explosion can be utilized to pro
+ be the late-stage evolution of massive stars from months-to-millennia befo
+ re core collapse. I will highlight ongoing observational efforts within th
+ e Zwicky Transient Facility (ZTF) to autonomously identify and trigger mul
+ ti-wavelength follow-up within days of explosion as well as discuss the ne
+ w synthesis between ZTF and LSST that is being used for young supernova di
+ scovery. Additionally\, I will describe recent results from panchromatic s
+ tudies of type II supernovae at years-to-decades post-explosion and how su
+ ch observing campaigns\, coupled with state-of-the-art radiative transfer 
+ modeling\, can quantify shock physics and the unknown late-stage mass-loss
+  rates of red supergiant stars.&nbsp\;
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-592
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brandon Hensley: Rethinking the Lifecycle of Interstellar Dust
+DTSTART;TZID=America/Los_Angeles:20261021T160000
+DTEND;TZID=America/Los_Angeles:20261021T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Oct 21 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Brandon Hensley\, Scientist\, JPL\n\nDust is sculpted by the p
+ rocesses of galaxy evolution. In this talk\, I will present two arguments 
+ for the astrophysical importance of dust processing in the interstellar me
+ dium (ISM) and implications for interpretation of dust observables in gala
+ xies across cosmic time. First\, I will draw on recent data from JWST\, SP
+ HEREx\, and other facilities to paint the emerging picture of polycyclic a
+ romatic hydrocarbon (PAH) growth in galaxies via gas-phase processes. Impl
+ ications for the rise of PAHs in galaxies at high redshift (z~7) will be e
+ xplored. Second\, I will argue against the "silicate" and "carbonaceous" d
+ ichotomy of interstellar dust grains and present the "astrodust" model in 
+ which pristine stardust becomes rapidly homogenized in the ISM. Finally\, 
+ I will highlight how PRIMA\, the recently selected far-infrared Probe miss
+ ion\, will employ spectroscopic observations of PAH and metal line emissio
+ n and imaging polarimetry of the dust continuum to understand how dust and
+  metals evolve in galaxies over cosmic time.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-595
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tuan Do: Star Formation at the Galactic Center
+DTSTART;TZID=America/Los_Angeles:20261028T160000
+DTEND;TZID=America/Los_Angeles:20261028T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Oct 28 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Tuan Do\, Associate Professor\, Department of Astronomy\, UCLA
+ \nThe proximity of the Galactic center offers us a unique opportunity to s
+ tudy how stars form and dynamically evolve in the vicinity of a supermassi
+ ve black hole. A long-standing mystery at the Galactic center is the prese
+ nce of young and massive stars within 0.5 pc of the black hole. I will dis
+ cuss what we have learned about star formation in this extreme environment
+  from over 20 years of high-angular-resolution imaging and spectroscopy of
+  stars at the Galactic center. These observations enable measurements of t
+ he stellar kinematic and orbital structures\, stellar properties\, and bin
+ ary star fractions. Together\, they allow us to determine the star formati
+ on history\, initial mass function\, and dynamical evolution of the young 
+ nuclear cluster.&nbsp\;
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-596
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Peter Senchyna: Towards a Full Picture of Massive Stars in the Fir
+ st Gigayear
+DTSTART;TZID=America/Los_Angeles:20261104T160000
+DTEND;TZID=America/Los_Angeles:20261104T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Nov  4 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Peter Senchyna\, Astronomer\, Carnegie Science\n JWST is provi
+ ding an unprecedented direct glimpse of the first galaxies in formation. T
+ his promises answers to longstanding questions in astrophysics\, from the 
+ details of reionization to early metal enrichment and black hole growth. H
+ owever\, the answers to these questions are inextricably tied to models of
+  the earliest massive star populations. There are many reasons to suspect 
+ that these first generations of massive stars were substantially different
+  from their present-day counterparts. This seeming impasse is also a uniqu
+ e opportunity to directly test and calibrate our understanding of these po
+ pulations. I will discuss how a new wave of deep JWST observations is revo
+ lutionizing our view of galaxies in formation in the reionization era and 
+ beyond\, and challenging simplified pictures of these objects and their st
+ ellar contents. Interpreting this deep spectroscopy requires uniting it wi
+ th improved modeling and with results from spatially resolved observations
+  in the local Universe. I will show how work much closer to home is sheddi
+ ng light on the often-puzzling results that JWST continues to assemble. Fi
+ nally\, I will highlight the crucial roles that upcoming and next-generati
+ on facilities such as UVEX\, the ELTs\, and HWO will play in completing th
+ e story of massive stars and their impact across cosmic time. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-597
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jonathan C. Tan: The Origin of Supermassive Black Holes from Pop I
+ II.1 Seeds and Implications for Particle Physics and Cosmology
+DTSTART;TZID=America/Los_Angeles:20261111T160000
+DTEND;TZID=America/Los_Angeles:20261111T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Nov 11 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Jonathan C. Tan\, Professor of Astronomy\, Chalmers University
+ /University of Virginia\nThe origin of supermassive black holes (SMBHs) is
+  a key open question for contemporary astrophysics and cosmology. I review
+  various formation scenarios for SMBHs and then discuss the predictions of
+  the Pop III.1 model\, i.e.\, seeding via metal-free stars forming in loca
+ lly isolated dark matter minihalos\, where dark matter annihilation has a 
+ chance to alter the structure of the star allowing growth to supermassive 
+ scales (Banik\, Tan &amp\; Monaco 2019\; Singh\, Monaco &amp\; Tan 2023\; 
+ Cammelli et al. 2025\; Sanati et al. 2025a\,b\; Nandal et al. 2026\; for a
+  review see Tan et al. 2024 and this project page: http://cosmicorigins.sp
+ ace/smbh. The model predicts that all SMBHs form very early in the Univers
+ e (i.e.\, by z = 20) with a spatial distribution that is initially relativ
+ ely unclustered. It also makes predictions for SMBH occupation fractions\,
+  host galaxy properties\, frequency of binary SMBHs and the gravitational 
+ wave background. These predictions are compared to latest results from the
+  Hubble Space Telescope\, James Webb Spact Telescope and pulsar timing arr
+ ay observations. Another key prediction is an early phase of "flash" ioniz
+ ation of the universe at z~20\, which can help alleviate cosmological tens
+ ions (Hubble tension\, dynamical dark energy\, negative neutrino masses) (
+ Tan 2025\; Tan &amp\; Komatsu 2026\; Aggarwal et al. 2026). Finally\, sinc
+ e the Pop III.1 mechanism relies on the process of WIMP dark matter self-a
+ nnihilation\, there are implication for the nature of the dark matter part
+ icle.
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-598
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jonathan Lunine: The search for life in our solar system\, and imp
+ lications for the broader search among exoplanets
+DTSTART;TZID=America/Los_Angeles:20261118T160000
+DTEND;TZID=America/Los_Angeles:20261118T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Nov 18 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Jonathan Lunine\, Professor of Planetary Science\, Caltech\nTh
+ e search for life in our solar system has reached an advanced stage\, wher
+ e at least one sample holding traces of possible biological processes has 
+ been collected on Mars\, and the giant planets host at least two moons whe
+ re microbial life might thrive today. &nbsp\;I will describe the status of
+  this search and address how it might inform the search for habitable and 
+ inhabited environments around other stars".&nbsp\;
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-599
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lina Necib: TBD
+DTSTART;TZID=America/Los_Angeles:20261202T160000
+DTEND;TZID=America/Los_Angeles:20261202T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Dec  2 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Lina Necib\, Associate Professor\, Physics Department and Kavl
+ i Institute for Astrophysics and Space Research\, MIT\nTBD
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-601
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eli Waxman: IceCube neutrinos: What we have learned and the way fo
+ rward
+DTSTART;TZID=America/Los_Angeles:20261209T160000
+DTEND;TZID=America/Los_Angeles:20261209T170000
+DTSTAMP:20261129T220706Z
+UID:Astronomy Colloquium@Wed Dec  9 16:00:00 2026@astro70.divisions.caltec
+ h.edu
+CATEGORIES:
+DESCRIPTION:Eli Waxman\, Professor of Physics\, Weizmann Institute of Scie
+ nce\n The detection of high-energy extraterrestrial neutrinos by IceCube o
+ pens a new window for observing the Universe\, with the potential to ident
+ ify the sources of high-energy cosmic rays\, to provide unique constraints
+  on models of high-energy astrophysical sources\, and possibly to provide 
+ new constraints on neutrino properties. I will describe the evolution of t
+ he field\, the IceCube detector\, the measurements and their implications
+ \, and what is required to enable fulfilling the potential of high-energy 
+ neutrino observations. 
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://www.astro.caltech.edu/calendar/astronomy-colloquium-600
+END:VEVENT
+END:VCALENDAR

@@ -13,10 +13,18 @@ params::
       label: ".series"                      # per-entry series name (mixed listings)
       link: "a@href"
       abstract: ".abstract"
+    patterns:                               # optional regex per field, applied to the
+      date: "^(\\w+ \\d+)"                     #   selected text; group 1 (or the match) is
+                                            #   kept; no match -> field empty
     date_format: "%B %d, %Y"                # optional strptime format; default: tolerant parse
+    default_time: "15:30"                   # optional, for listings that omit the time
     next: "a.next@href"                     # optional pagination link
     max_pages: 1                            # pages to follow (default 1)
     pages: [https://..., ...]               # optional extra fixed pages (e.g. archives)
+
+``list_url`` and ``pages`` may contain ``{year}`` and ``{month:02d}``: such a URL is
+requested once for every calendar month that overlaps the window (month views).
+A date field holding an ISO 8601 date-time (e.g. ``time@datetime``) is used as is.
 
 Dates without a year get the year that puts them inside (or closest to) the requested
 window. Entries without a parseable date are skipped; if no entry parses, the adapter
@@ -44,6 +52,8 @@ _TIME = re.compile(
     r"(?P<ap>[ap])\.?\s?m\b\.?",
     re.I,
 )
+#: timezone words that dateutil cannot interpret (the series timezone is used instead)
+_TZ_WORDS = re.compile(r"\b(?:[ECMP][SD]?T|UTC|GMT|US/[A-Za-z_]+|America/[A-Za-z_]+)\b")
 _TIME24 = re.compile(r"\b(?P<h>[01]?\d|2[0-3]):(?P<m>[0-5]\d)\b")
 
 
@@ -84,7 +94,8 @@ def parse_time(text: str) -> tuple[time | None, str]:
 
 def parse_date(text: str, window: tuple[datetime, datetime], fmt: str | None = None) -> date:
     """Parse a date; infer a missing year from the window. Raises ValueError."""
-    text = re.sub(r"[|•·,]+", " ", text).strip()
+    text = re.sub(r"[|•·,]+", " ", text)
+    text = _TZ_WORDS.sub(" ", text).strip()
     if fmt:
         return datetime.strptime(text, fmt).date()
     if _YEAR.search(text):
@@ -105,6 +116,42 @@ def parse_date(text: str, window: tuple[datetime, datetime], fmt: str | None = N
     return min(pool, key=lambda d: abs(datetime.combine(d, time(12)) - mid.replace(tzinfo=None)))
 
 
+_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}")
+
+
+def parse_iso(text: str) -> datetime | None:
+    text = text.strip()
+    if not _ISO.match(text):
+        return None
+    try:
+        return dtparser.isoparse(text)
+    except ValueError:
+        return None
+
+
+def extract(text: str | None, pattern: str | None) -> str | None:
+    """Apply an optional field regex: group 1 if present, else the whole match."""
+    if text is None or not pattern:
+        return text
+    m = re.search(pattern, text, re.I | re.S)
+    if not m:
+        return None
+    return (m.group(1) if m.groups() else m.group(0)).strip() or None
+
+
+def expand_months(template: str, start: datetime, end: datetime, tz: ZoneInfo) -> list[str]:
+    """Expand ``{year}``/``{month...}`` placeholders into one URL per month in the window."""
+    if "{year" not in template and "{month" not in template:
+        return [template]
+    s, e = start.astimezone(tz), end.astimezone(tz)
+    y, m, urls = s.year, s.month, []
+    while (y, m) <= (e.year, e.month):
+        if (y, m) != (e.year, e.month) or e.day > 1 or e.time() != time(0):
+            urls.append(template.format(year=y, month=m))
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    return urls
+
+
 class HtmlAdapter(Adapter):
     name = "html"
     required_params = ("list_url",)
@@ -115,8 +162,14 @@ class HtmlAdapter(Adapter):
             raise NotConfigured(
                 series.id, "html selectors not configured yet (params.item and params.fields.date)"
             )
+        self._default_time = p.get("default_time")
         fields: dict = p["fields"]
-        pages = [p["list_url"], *p.get("pages", [])]
+        patterns: dict = p.get("patterns") or {}
+        pages = [
+            u
+            for t in [p["list_url"], *p.get("pages", [])]
+            for u in expand_months(t, start, end, tz)
+        ]
         max_pages = int(p.get("max_pages", 1))
         seen_urls: set[str] = set()
         out: list[RawEvent] = []
@@ -131,7 +184,9 @@ class HtmlAdapter(Adapter):
             soup = BeautifulSoup(self.fetcher.get(url).text, "html.parser")
             for item in soup.select(p["item"]):
                 items_total += 1
-                ev = self._event(series, item, fields, url, (start, end), tz, p.get("date_format"))
+                ev = self._event(
+                    series, item, fields, patterns, url, (start, end), tz, p.get("date_format")
+                )
                 if ev is not None:
                     parsed += 1
                     out.append(ev)
@@ -147,23 +202,33 @@ class HtmlAdapter(Adapter):
             raise self.error(series, f"{items_total} entries found but no date could be parsed")
         return out
 
-    def _event(self, series, item, fields, page_url, window, tz, fmt) -> RawEvent | None:
-        date_text = select(item, fields.get("date"))
+    def _event(self, series, item, fields, patterns, page_url, window, tz, fmt) -> RawEvent | None:
+        def get(name: str) -> str | None:
+            return extract(select(item, fields.get(name)), patterns.get(name))
+
+        date_text = get("date")
         if not date_text:
             return None
-        time_text = select(item, fields.get("time")) or ""
-        t, rest = parse_time(f"{time_text} {date_text}" if time_text else date_text)
-        try:
-            d = parse_date(rest, window, fmt)
-        except (ValueError, OverflowError):
-            return None
-        start = datetime.combine(d, t or time(0), tzinfo=tz)
-        speaker = select(item, fields.get("speaker"))
-        aff = select(item, fields.get("affiliation"))
+        iso = parse_iso(date_text)
+        if iso is not None:
+            start = iso.astimezone(tz) if iso.tzinfo else iso.replace(tzinfo=tz)
+            t = start.time()
+        else:
+            time_text = get("time") or ""
+            t, rest = parse_time(f"{time_text} {date_text}" if time_text else date_text)
+            try:
+                d = parse_date(rest, window, fmt)
+            except (ValueError, OverflowError):
+                return None
+            if t is None and self._default_time:
+                t = time.fromisoformat(self._default_time)
+            start = datetime.combine(d, t or time(0), tzinfo=tz)
+        speaker = get("speaker")
+        aff = get("affiliation")
         if speaker and aff:
             speaker = f"{speaker} ({aff})"
-        link = select(item, fields.get("link"))
-        title = clean_text(select(item, fields.get("title"))) or clean_text(speaker) or "(untitled)"
+        link = get("link")
+        title = clean_text(get("title")) or clean_text(speaker) or "(untitled)"
         return RawEvent(
             series_id=series.id,
             start=start,
@@ -171,11 +236,19 @@ class HtmlAdapter(Adapter):
             all_day=t is None,
             title=title,
             speaker_raw=clean_text(speaker),
-            abstract=truncate(clean_text(select(item, fields.get("abstract")))),
+            abstract=truncate(clean_text(get("abstract"))),
             url=urljoin(page_url, link) if link else page_url,
-            label=clean_text(select(item, fields.get("label"))),
+            label=clean_text(get("label")),
             cancelled=bool(re.search(r"\bcancel", title, re.I)),
         )
 
 
-__all__ = ["HtmlAdapter", "parse_date", "parse_time", "select"]
+__all__ = [
+    "HtmlAdapter",
+    "expand_months",
+    "extract",
+    "parse_date",
+    "parse_iso",
+    "parse_time",
+    "select",
+]

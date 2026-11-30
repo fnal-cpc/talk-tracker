@@ -11,6 +11,13 @@ series:
     adapter: html
     params:
       list_url: https://events.fnal.gov/colloquium/
+      item: article.fnal-article
+      fields:
+        date: .fnal-program-date
+        title: h3
+        speaker: .fnal-program-meta
+        link: h3 a@href
+        abstract: .fnal-program-desc
     domains: [events.fnal.gov]
     keeps_past_events: true
     verified: true
@@ -20,6 +27,8 @@ series:
       before writing selectors.
       Probe 2026-10-07: WordPress without an events API; /colloquium/feed/ is the site posts
       feed (1 item), not events. html confirmed.
+      M2 2026-11-30: the page lists only upcoming colloquia (3); past ones are on the yearly
+      archive pages.
   - id: fnal-jetp-seminar
     name: Joint Experimental-Theoretical Physics Seminar (Wine & Cheese)
     type: seminar
