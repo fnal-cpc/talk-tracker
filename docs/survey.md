@@ -37,7 +37,7 @@ talk-tracker probe --unverified --json probe-results.json > probe-results.md
     HEP-Astro, ITC Luncheon.
 * Adapters: `html` 20, `unsupported` 5, `ical` 4, `indico` 2, `planitpurple` 2, `tribe` 1,
   `localist` 1.
-* Past events: 34 series appear to keep past events; 1 unknown (CfA).
+* Past events: 33 series appear to keep past events; 2 unknown (Berkeley Physics, CfA).
 * Platforms confirmed by the probe:
   * WordPress: Fermilab (no events API), LBNL RPM (The Events Calendar), MIT MKI (no events
     plugin), CIERA.
@@ -67,8 +67,8 @@ talk-tracker probe --unverified --json probe-results.json > probe-results.md
 | Caltech Physics Colloquium, TAPIR seminar | Resolved 2026-12-14: `ical?series=286` and `ical?series=250` (ids from the listing's series filter). |
 | CIERA Interdisciplinary Colloquia | Calendar 4336 has no upcoming events. Check `archive=1` in M2; mark inactive if empty. |
 | CIERA Astrophysics Seminar | `html` on the program page; switch to `planitpurple` if a calendar id turns up. |
-| Michigan HEP-Astro seminar | Unsupported until its events.umich.edu group id is known. |
-| Michigan cosmology seminar | Possible structured alternative: events.umich.edu group 5046 (LITP cosmology/astro seminars). |
+| Michigan HEP-Astro seminar | Unsupported. Since 2026-12-14 all umich.edu sources answer with a Cloudflare challenge, so the group id would not help. |
+| Michigan cosmology seminar | Unsupported 2026-12-14 (Cloudflare challenge on lsa.umich.edu and events.umich.edu). |
 | Berkeley Physics Colloquium | Resolved 2026-12-14: LiveWhale Physics group iCal with `/start_date/{start}/end_date/{end}`, filtered to colloquia. |
 | KIPAC (3 series) | Drupal pages reference Localist. Check for a KIPAC group on events.stanford.edu (structured data). |
 | IAS astrophysics iCal feeds | Exist (`/ical/Astrophysics.ics`, …) but return 403; `html` used. |
@@ -88,6 +88,17 @@ See PLAN.md §12 (M2 re-capture): Fermilab Indico answers again; Caltech Physics
 use per-series iCal feeds; Berkeley Physics requests an explicit date window (without it
 the LiveWhale feed lists only upcoming events); Stanford's `group_id` is honoured;
 events.umich.edu now answers every automated request with a Cloudflare challenge.
+
+Michigan (decided 2026-12-14, PLAN.md §0.7): events.umich.edu and lsa.umich.edu serve the
+challenge for feeds and pages alike. A web search found no other source (no
+researchseminars.org, Indico or Google Calendar listing; the old LCTP host no longer
+resolves), so Michigan Physics, Astronomy and Cosmology are now `unsupported`, like
+HEP-Astro. Michigan has no working series until the challenge is lifted; the notes keep
+the feed URLs to restore.
+
+Registry after these changes: 35 series, all verified; adapters `html` 16, `unsupported` 8,
+`ical` 5, `indico` 2, `planitpurple` 2, `localist` 1, `tribe` 1. Past events: 34 series
+keep them; 1 unknown (CfA).
 
 ## Registry
 
@@ -126,7 +137,7 @@ Generated with `talk-tracker list`:
 | uchicago-physics-colloquium | University of Chicago | colloquium | html | yes | true | https://physics.uchicago.edu/events/category/colloquia-and-lectures/ |
 | uchicago-astro-colloquia | University of Chicago | colloquium | html | yes | true | https://astrophysics.uchicago.edu/events/category/colloquia/ |
 | uchicago-astro-seminars | University of Chicago | seminar | html | yes | true | https://astrophysics.uchicago.edu/events/category/seminars |
-| umich-physics-colloquium | University of Michigan | colloquium | ical | yes | true | https://lsa.umich.edu/physics/news-events/seminars-colloquia/department-colloquia.html |
-| umich-astronomy-colloquium | University of Michigan | colloquium | ical | yes | true | https://lsa.umich.edu/physics/news-events/seminars-colloquia/astronomy-colloquia.html |
+| umich-physics-colloquium | University of Michigan | colloquium | unsupported | yes | true | https://lsa.umich.edu/physics/news-events/seminars-colloquia/department-colloquia.html |
+| umich-astronomy-colloquium | University of Michigan | colloquium | unsupported | yes | true | https://lsa.umich.edu/physics/news-events/seminars-colloquia/astronomy-colloquia.html |
 | umich-hep-astro-seminar | University of Michigan | seminar | unsupported | yes | true | https://lsa.umich.edu/physics/news-events/seminars-colloquia/hep-astro-seminars.html |
-| umich-cosmology-seminar | University of Michigan | seminar | html | yes | true | https://lsa.umich.edu/litp/news-events/all-events/seminars/um-cosmology-group-seminars.html |
+| umich-cosmology-seminar | University of Michigan | seminar | unsupported | yes | true | https://lsa.umich.edu/litp/news-events/all-events/seminars/um-cosmology-group-seminars.html |

@@ -1,6 +1,6 @@
 # talk-tracker — Build Plan
 
-Status: v1.9 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0 and M1 complete; M2: live fixtures for 24 series; Michigan Physics and Astronomy blocked by a Cloudflare challenge on events.umich.edu, decision pending (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
+Status: v1.9 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0 and M1 complete; M2: live fixtures for 24 series; Michigan unsupported (Cloudflare challenge); IAS/Princeton `html` pages (403) still open (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
 
 ## 0. Resolved decisions (2026-10-06)
 
@@ -400,9 +400,11 @@ Re-captured 6 of the 8 series for 2026-09-01..12-01; fixtures for 24 series are 
 - **Caltech Physics Colloquium and TAPIR:** the whole-calendar feed works, but it is campus-wide (565 events, 1 MB) and titles read "Speaker: Title", so `include_pattern` matched nothing. The listing's series filter gives ids 286 (Physics Colloquium Series) and 250 (TAPIR Seminar Series); `…/seminar-calendar/ical?series=<id>` returns only that series (~80 KB). Filters dropped. 7 and 11 events.
 - **Berkeley Physics (LiveWhale):** without dates the iCal feed lists only upcoming events (1 on 2026-12-14). LiveWhale's `/start_date/…/end_date/…` path segments return the requested window, so past events are retrievable (`keeps_past_events: true`). 9 colloquia.
 - **Stanford Physics (Localist):** the department id sent as `group_id` is honoured (8 events against 2683 unfiltered in the window); the capture is one page.
-- **Michigan Physics and Astronomy:** events.umich.edu now answers iCal, RSS and JSON requests with a Cloudflare "Just a moment…" challenge (HTTP 403). Under §0.7 this is a refusal and is not worked around. Decision pending: another source, or `unsupported`.
+- **Michigan Physics and Astronomy:** events.umich.edu now answers iCal, RSS and JSON requests with a Cloudflare "Just a moment…" challenge (HTTP 403). Under §0.7 this is a refusal and is not worked around.
 
 Code:
 - `ical` adapter: `ics_url` may contain `{start}` and `{end}` (window's first and last day, end inclusive); `probe` fills them with today −90/+180 days.
 
-Remaining for the M2 exit criterion: the Michigan decision. The `html` series whose pages return 403 (IAS/Princeton ×2, Michigan cosmology) are still `not_configured` and need the same decision.
+Michigan decision (2026-12-14, §0.7: another source, else `unsupported`): lsa.umich.edu serves the same challenge as events.umich.edu. A web search found no other source (no researchseminars.org, Indico or Google Calendar listing; the old LCTP host no longer resolves). Michigan Physics, Astronomy and Cosmology are now `unsupported`, joining HEP-Astro, so **Michigan has no working series** until the challenge is lifted; each entry's notes keep the URL to restore. Registry: `html` 16, `unsupported` 8, `ical` 5, `indico` 2, `planitpurple` 2, `localist` 1, `tribe` 1.
+
+Remaining for the M2 exit criterion: the two IAS/Princeton `html` series whose pages returned 403 during capture (still `not_configured`).

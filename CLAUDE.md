@@ -50,6 +50,9 @@ deviations, what is still open). Keep README.md's status line in step with it.
 - One branch per milestone (`m2-adapters`, `m3-archive-matching`, ...), with a PR into
   `main`. Never commit to `main` directly. Never force-push.
 - Small, focused commits whose messages say why, not only what.
+- Authorship: the human developer is the commit author (repo-local `user.name`/`user.email`,
+  a GitHub noreply address so commits link to their account without exposing an email);
+  Claude is credited with a `Co-Authored-By:` trailer. Do not override the author.
 - Do not push or open/merge PRs without asking.
 
 ## Registry (`registry/institutions/*.yaml`)
@@ -96,9 +99,7 @@ talk-tracker capture --series ID --from D --to D    # record fixtures
 ## Where things stand
 
 See the end of PLAN.md §12. As of 2026-12-14, M2 is open; all 35 series are verified and live
-fixtures exist for 24. Remaining for the M2 exit criterion:
-- decide what to do about events.umich.edu (Michigan Physics and Astronomy), which now
-  answers automated requests with a Cloudflare challenge (§0.7: another source or
-  `unsupported`);
-- the same decision for the `html` series whose pages return 403 (IAS/Princeton ×2,
-  Michigan cosmology), which are still `not_configured`.
+fixtures exist for 24. Michigan is entirely `unsupported` (Cloudflare challenge on all
+umich.edu sources; feed URLs to restore are in the notes). Remaining for the M2 exit
+criterion: the two IAS/Princeton `html` series whose pages returned 403 during capture
+(still `not_configured`): find another source or mark them `unsupported` (§0.7).
