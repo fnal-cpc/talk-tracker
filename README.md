@@ -5,10 +5,10 @@ seminars, by reading the public calendars of seminar series, and produces a mont
 "Invited Talks" list. See [PLAN.md](PLAN.md) for the design and milestones.
 
 Status: **M2 in progress (adapters)**: adapters, selectors and live fixtures for 20 series;
-7 series await re-capture. **M1 complete (pilot survey)**: The registry lists 35 series at 10 institutions:
+8 series await re-capture. **M1 complete (pilot survey)**: The registry lists 35 series at 10 institutions:
 30 with sources confirmed against the live sites, 5 unsupported (see
-[docs/survey.md](docs/survey.md)). `validate`, `domains`, `list` and `probe`
-work; `scrape`, `report`, `check`, `backfill` and `evaluate` are stubs that exit with
+[docs/survey.md](docs/survey.md)). `validate`, `domains`, `list`, `probe`, `scrape` and
+`capture` work; `report`, `check`, `backfill` and `evaluate` are stubs that exit with
 status 2.
 
 ## Install
@@ -24,7 +24,7 @@ Requires Python ≥ 3.11.
 
 ```sh
 talk-tracker validate                          # check registry/institutions/*.yaml
-talk-tracker validate --roster group.txt       # ...and a roster (prints counts only)
+talk-tracker validate --roster private/group.txt  # ...and a roster (prints counts only)
 talk-tracker domains [--active-only]           # hosts the scraper will contact
 talk-tracker list                              # registry as a markdown table
 talk-tracker probe [--series ID] [--unverified] [--json out.json]  # detect platform/feeds (network)
@@ -57,7 +57,8 @@ against `registry/schema.json` (format in PLAN.md §4.1). Rules beyond the schem
 (`-` for stdin), either as the group's "Group Members" text (bulleted names under headings
 such as `Current Group Members:`, `Joint Appointments:`, `Affiliated Postdocs:`,
 `Affiliated Students:`, `Former Members:`, `Known Name Conflicts:`) or as YAML/JSON
-(PLAN.md §4.2). `.gitignore` excludes `roster*`, `*.roster.*`, `members*` and
+(PLAN.md §4.2). Keep it in `private/` at the repo root, which is gitignored as a whole, or
+outside the repo. `.gitignore` also excludes `roster*`, `*.roster.*`, `members*` and
 `known_talks*` files, and `tests/test_no_people_data.py` fails if a checksum-valid ORCID iD
 other than the fictional test ones appears in the repository.
 

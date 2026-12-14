@@ -1,6 +1,6 @@
 # talk-tracker — Build Plan
 
-Status: v1.9 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0 and M1 complete; M2: selectors written and live fixtures committed for 20 series; 7 series await a re-capture (4 HTTP 403 on feeds, Stanford, 3 new iCal sources) (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
+Status: v1.9 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0 and M1 complete; M2: selectors written and live fixtures committed for 20 series; 8 series await a re-capture (4 HTTP 403 on feeds, Stanford, 3 new iCal sources) (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
 
 ## 0. Resolved decisions (2026-10-06)
 
@@ -9,7 +9,7 @@ Status: v1.9 (2026-12-14) — development moved to Claude Code (§9); decisions 
 3. **No LLM API key.** The `llm` adapter is dropped from v1; bespoke pages use the `html` (CSS selectors) or `browser` (Playwright) adapters, or are marked `unsupported`.
 4. **Public repository** (`fnal-cpc/talk-tracker`). The event archive therefore contains only publicly posted event information; no login-protected pages are scraped.
 5. **Affiliated students and postdocs are included** in the roster and in reports, labeled with their role.
-6. **No roster in the repository.** The package is people-agnostic: the roster is supplied at run time from the user's own context (the "Group Members" project doc or the header of the Previous Reports Google Doc). The repo contains no names, ORCIDs, or name-collision lists of real people. Tests use fictional names.
+6. **No roster in the repository.** The package is people-agnostic: the roster is supplied at run time, exported from the group's "Group Members" doc (or the header of the Previous Reports Google Doc) to `private/` (gitignored as a whole) or a file outside the repository. The repo contains no names, ORCIDs, or name-collision lists of real people. Tests use fictional names.
 
 7. **Sites that refuse automated clients** (HTTP 403; decided 2026-10-07): use another source for the same series when one exists (e.g. a central calendar feed); otherwise mark the series `unsupported` with the reason. No user-agent spoofing.
 8. **robots.txt exception for public calendar feeds** (decided 2026-10-07): published iCalendar feeds meant for calendar subscriptions (Google Calendar `/calendar/ical/<id>/public/{basic,full}.ics`, Outlook published `…/calendar.ics`) are fetched even when the host's robots.txt disallows them. The exception is limited to those URL shapes (`talk_tracker.policy`); rate limits and the project user agent still apply.
@@ -123,7 +123,7 @@ series:
 
 ### 4.2 Roster (supplied at run time, never committed)
 
-The roster is an **input**, passed with `--roster PATH` (or `-` for stdin). Scraping does not need it: the archive stores *all* events from registered series, and matching happens only at report time. `.gitignore` excludes `roster*`, `*.roster.*` and `members*` files to prevent accidental commits.
+The roster is an **input**, passed with `--roster PATH` (or `-` for stdin). Scraping does not need it: the archive stores *all* events from registered series, and matching happens only at report time. `.gitignore` excludes the whole `private/` directory, where the roster is kept (e.g. `private/group.txt`), as well as `roster*`, `*.roster.*`, `members*` and `known_talks*` files anywhere, to prevent accidental commits.
 
 Accepted formats:
 
@@ -148,7 +148,7 @@ Accepted formats:
      not: ["Firstname2 Lastname"]    # optional, known different people (collisions)
    ```
 
-Typical use from the Claude project: export the "Group Members" doc to a temporary file in the session and pass it with `--roster`; the file is discarded with the session.
+Typical use: export the "Group Members" doc to `private/group.txt` and pass it with `--roster private/group.txt`. (Before the move to Claude Code, the doc lived in the Claude project's context and was exported to a temporary file per session.)
 
 ### 4.3 Event (archive record)
 
@@ -392,5 +392,5 @@ M2 live capture (run 2026-11-30 by a group member, window 2026-09-01..12-01):
 ### Move to Claude Code (2026-12-14)
 - `ce6c8d4` pushed to `m2-adapters`. Added `CLAUDE.md` (rules from §0, workflow, registry and fixture conventions, open M2 items) and `.claude/settings.json` (shared permission rules). `.gitignore` excludes `.claude/settings.local.json` and `CLAUDE.local.md`.
 - From now on `PLAN.md` in the repository is the only copy of the plan. The copy in the Claude project (`claude/talk-tracker-plan.md`) is a frozen snapshot.
-- The roster for M3/M4 is exported from the "Group Members" project doc to a file outside the repository.
+- The roster for M3/M4 is exported from the "Group Members" doc to `private/group.txt`. `.gitignore` excludes `private/` as a whole, and `tests/test_no_people_data.py` checks that it stays ignored. The fictional rosters in `tests/fixtures/people/` stay tracked for the tests.
 

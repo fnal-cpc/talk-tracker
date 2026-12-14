@@ -5,6 +5,8 @@ roster*
 members*
 known_talks*
 *.known.*
+# Local directory for rosters, known-talk lists and other private inputs
+/private/
 
 # --- Python ---
 __pycache__/

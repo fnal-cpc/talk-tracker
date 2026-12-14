@@ -15,9 +15,12 @@ deviations, what is still open). Keep README.md's status line in step with it.
    iDs or name-collision lists in code, tests, docs, commit messages or PR text.
    - Tests use fictional names, and only the fictional ORCID iDs listed in
      `tests/test_no_people_data.py`. That test must keep passing.
-   - The roster is a run-time input (`--roster PATH`). It lives outside the repo
-     (e.g. `~/talk-tracker-private/`) and is exported from the group's "Group Members"
-     doc. Do not copy it into the repo or quote it in output that will be committed.
+   - The roster is a run-time input (`--roster PATH`), exported from the group's "Group
+     Members" doc. Keep it in `private/` at the repo root (e.g. `private/group.txt`) or
+     outside the repo. Do not quote it in output that will be committed.
+   - `private/` is gitignored as a whole: nothing in it is ever tracked or committed.
+     Never un-ignore it, `git add -f` anything in it, or copy its files elsewhere in
+     the repo. `tests/test_no_people_data.py` checks that it stays ignored.
    - Exception: live fixtures (`tests/fixtures/live/`) are verbatim public event
      listings (§0.4) and may name speakers.
 2. **Fetch etiquette (§0.7, §0.8, §5.1).** All network access goes through
