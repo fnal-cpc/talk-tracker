@@ -98,8 +98,7 @@ talk-tracker capture --series ID --from D --to D    # record fixtures
 
 ## Where things stand
 
-See the end of PLAN.md §12. As of 2026-12-14, M2 is open; all 35 series are verified and live
-fixtures exist for 24. Michigan is entirely `unsupported` (Cloudflare challenge on all
-umich.edu sources; feed URLs to restore are in the notes). Remaining for the M2 exit
-criterion: the two IAS/Princeton `html` series whose pages returned 403 during capture
-(still `not_configured`): find another source or mark them `unsupported` (§0.7).
+See the end of PLAN.md §12. M2 was completed on 2026-12-14: 25 supported series (24 active,
+all with live fixtures) and 10 unsupported, including all of Michigan and Princeton/IAS
+(Cloudflare challenges; URLs to restore are in the notes). Next is M3 (archive + matching)
+on a new branch `m3-archive-matching`, after the `m2-adapters` PR is merged.

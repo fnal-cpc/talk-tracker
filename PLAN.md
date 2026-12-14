@@ -1,6 +1,6 @@
 # talk-tracker — Build Plan
 
-Status: v1.9 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0 and M1 complete; M2: live fixtures for 24 series; Michigan unsupported (Cloudflare challenge); IAS/Princeton `html` pages (403) still open (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
+Status: v1.10 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0, M1 and M2 complete: 25 supported series (24 active, all with live fixtures), 10 unsupported, including all of Michigan and Princeton/IAS (Cloudflare challenges) (see §12). Next: M3. Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
 
 ## 0. Resolved decisions (2026-10-06)
 
@@ -407,4 +407,10 @@ Code:
 
 Michigan decision (2026-12-14, §0.7: another source, else `unsupported`): lsa.umich.edu serves the same challenge as events.umich.edu. A web search found no other source (no researchseminars.org, Indico or Google Calendar listing; the old LCTP host no longer resolves). Michigan Physics, Astronomy and Cosmology are now `unsupported`, joining HEP-Astro, so **Michigan has no working series** until the challenge is lifted; each entry's notes keep the URL to restore. Registry: `html` 16, `unsupported` 8, `ical` 5, `indico` 2, `planitpurple` 2, `localist` 1, `tribe` 1.
 
-Remaining for the M2 exit criterion: the two IAS/Princeton `html` series whose pages returned 403 during capture (still `not_configured`).
+Princeton/IAS decision (2026-12-14, same rule): web.astro.princeton.edu and www.ias.edu (pages and the IAS iCal feeds) now serve the same Cloudflare challenge. No other source: the web search found only those sites, and researchseminars.org lists IAS high-energy-theory, maths and ML series but no astrophysics. The Joint IAS/PU Astrophysics Colloquium and the IAS Astrophysics calendar are now `unsupported`, so **Princeton/IAS has no working series** either.
+
+**M2 complete (2026-12-14).** Registry: 35 series; 25 supported (`html` 14, `ical` 5, `indico` 2, `planitpurple` 2, `localist` 1, `tribe` 1), of which 24 are active and all 24 have live fixtures replayed by `tests/test_live_fixtures.py` (the inactive CIERA Interdisciplinary calendar is empty); 10 `unsupported`. Exit criterion met.
+
+Notes for M3/M4:
+- Two pilot institutions (Michigan, Princeton/IAS) now contribute nothing; recall at those venues will be zero until their challenges are lifted. Re-check them with `talk-tracker probe --series ID` from time to time, and consider replacing them in the pilot set (§6).
+- The Cloudflare challenges appeared between the M1 probe (2026-10-07) and the 2026-11-30 capture; other campus sites may follow. `check` (M4) should report a challenge page as its own failure kind.

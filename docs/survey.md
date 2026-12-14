@@ -71,7 +71,7 @@ talk-tracker probe --unverified --json probe-results.json > probe-results.md
 | Michigan cosmology seminar | Unsupported 2026-12-14 (Cloudflare challenge on lsa.umich.edu and events.umich.edu). |
 | Berkeley Physics Colloquium | Resolved 2026-12-14: LiveWhale Physics group iCal with `/start_date/{start}/end_date/{end}`, filtered to colloquia. |
 | KIPAC (3 series) | Drupal pages reference Localist. Check for a KIPAC group on events.stanford.edu (structured data). |
-| IAS astrophysics iCal feeds | Exist (`/ical/Astrophysics.ics`, …) but return 403; `html` used. |
+| IAS astrophysics iCal feeds | Exist (`/ical/Astrophysics.ics`, …) but return 403. Since 2026-12-14 the pages do too (Cloudflare); both IAS/Princeton astro series are unsupported. |
 | Stanford Physics Colloquium | Resolved 2026-12-14: the department id sent as `group_id` is honoured by Localist. |
 | MIT MKI Science Talks | Event-type slug TBD. |
 | Harvard Astronomy department colloquium | Not identified separately from the CfA Colloquium. |
@@ -100,6 +100,14 @@ Registry after these changes: 35 series, all verified; adapters `html` 16, `unsu
 `ical` 5, `indico` 2, `planitpurple` 2, `localist` 1, `tribe` 1. Past events: 34 series
 keep them; 1 unknown (CfA).
 
+Princeton/IAS (decided 2026-12-14, same rule): web.astro.princeton.edu and www.ias.edu
+(pages and iCal feeds) now serve the Cloudflare challenge too, and no other source exists
+(researchseminars.org lists no IAS or Princeton astrophysics series). The Joint IAS/PU
+Astrophysics Colloquium and the IAS Astrophysics calendar are `unsupported`.
+
+Registry at the end of M2: 35 series; adapters `html` 14, `unsupported` 10, `ical` 5,
+`indico` 2, `planitpurple` 2, `localist` 1, `tribe` 1.
+
 ## Registry
 
 Generated with `talk-tracker list`:
@@ -125,8 +133,8 @@ Generated with `talk-tracker list`:
 | northwestern-physics-astronomy-colloquium | Northwestern University | colloquium | planitpurple | yes | true | https://planitpurple.northwestern.edu/calendar/3758 |
 | northwestern-ciera-interdisciplinary-colloquium | Northwestern University | colloquium | planitpurple | yes | true | https://ciera.northwestern.edu/programs/interdisciplinary-colloquia/ |
 | northwestern-ciera-astrophysics-seminar | Northwestern University | colloquium | html | yes | true | https://ciera.northwestern.edu/programs/astrophysics-seminars |
-| princeton-ias-joint-astrophysics-colloquium | Princeton University / Institute for Advanced Study | colloquium | html | yes | true | https://web.astro.princeton.edu/events/colloquia |
-| princeton-ias-astrophysics-seminars | Princeton University / Institute for Advanced Study | seminar | html | yes | true | https://www.ias.edu/sns/events/astrophysics |
+| princeton-ias-joint-astrophysics-colloquium | Princeton University / Institute for Advanced Study | colloquium | unsupported | yes | true | https://web.astro.princeton.edu/events/colloquia |
+| princeton-ias-astrophysics-seminars | Princeton University / Institute for Advanced Study | seminar | unsupported | yes | true | https://www.ias.edu/sns/events/astrophysics |
 | princeton-physics-colloquium | Princeton University / Institute for Advanced Study | colloquium | unsupported | yes | true | https://phy.princeton.edu/events/donald-r-hamilton-colloquium-series |
 | princeton-astroparticle-seminar | Princeton University / Institute for Advanced Study | seminar | unsupported | yes | true | https://phy.princeton.edu/events |
 | stanford-physics-colloquium | Stanford University / SLAC / KIPAC | colloquium | localist | yes | true | https://events.stanford.edu/department/applied_physicsphysics_colloquium |
