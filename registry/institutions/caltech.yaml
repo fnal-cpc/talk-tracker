@@ -10,11 +10,10 @@ series:
     url: https://physics.caltech.edu/events/seminar-calendar
     adapter: ical
     params:
-      ics_url: https://physics.caltech.edu/events/seminar-calendar/ical
-      include_pattern: ^Physics Colloquium
+      ics_url: https://physics.caltech.edu/events/seminar-calendar/ical?series=286
     domains: [physics.caltech.edu]
     keeps_past_events: true
-    verified: false
+    verified: true
     notes: >-
       Caltech division calendars share one CMS (also pma/pva/qse.caltech.edu). Listing
       supports /calendar/filter?...&series=<id>&past=1; each event has <url>?ical.
@@ -27,6 +26,10 @@ series:
       M2 2026-11-30: the seminar-calendar page defaults to a day view with no event markup.
       Switched to the calendar's iCal feed by analogy with
       www.astro.caltech.edu/calendar/ical (URL not yet fetched; verify with probe).
+      M2 2026-12-14: the whole-calendar feed works but is campus-wide (565 events, 1 MB)
+      and titles read "Speaker: Title", so include_pattern matched nothing. The listing's
+      series filter gives "Physics Colloquium Series" = 286; ical?series=286 returns only
+      this series (57 events, 80 KB). include_pattern dropped.
   - id: caltech-astronomy-colloquium
     name: Astronomy Colloquium
     type: colloquium
@@ -46,11 +49,10 @@ series:
     url: https://physics.caltech.edu/events/seminar-calendar
     adapter: ical
     params:
-      ics_url: https://physics.caltech.edu/events/seminar-calendar/ical
-      include_pattern: TAPIR
+      ics_url: https://physics.caltech.edu/events/seminar-calendar/ical?series=250
     domains: [physics.caltech.edu]
     keeps_past_events: true
-    verified: false
+    verified: true
     notes: >-
       Listed in the physics seminar calendar as "TAPIR Seminar Series"; series id TBD.
       Probe 2026-10-07: same CMS as www.astro.caltech.edu, whose series feed
@@ -60,3 +62,6 @@ series:
       event iCal links. Upgrade to /calendar/ical?series=<id> once the series id is known.
       M2 2026-11-30: as for the Physics Colloquium, iCal feed of the whole seminar calendar
       filtered to TAPIR (URL not yet fetched; verify with probe).
+      M2 2026-12-14: as for the Physics Colloquium; "TAPIR Seminar Series" = 250 in the
+      listing's series filter, and ical?series=250 returns only TAPIR seminars (45 events).
+      include_pattern dropped (titles do not name the series).

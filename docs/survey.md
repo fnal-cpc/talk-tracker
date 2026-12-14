@@ -37,7 +37,7 @@ talk-tracker probe --unverified --json probe-results.json > probe-results.md
     HEP-Astro, ITC Luncheon.
 * Adapters: `html` 20, `unsupported` 5, `ical` 4, `indico` 2, `planitpurple` 2, `tribe` 1,
   `localist` 1.
-* Past events: 33 series appear to keep past events; 2 unknown (Berkeley Physics, CfA).
+* Past events: 34 series appear to keep past events; 1 unknown (CfA).
 * Platforms confirmed by the probe:
   * WordPress: Fermilab (no events API), LBNL RPM (The Events Calendar), MIT MKI (no events
     plugin), CIERA.
@@ -64,15 +64,15 @@ talk-tracker probe --unverified --json probe-results.json > probe-results.md
 
 | Item | Status |
 |---|---|
-| Caltech Physics Colloquium, TAPIR seminar | `html` on the shared listing. Upgrade to `/calendar/ical?series=<id>` once the physics.caltech.edu series ids are known. |
+| Caltech Physics Colloquium, TAPIR seminar | Resolved 2026-12-14: `ical?series=286` and `ical?series=250` (ids from the listing's series filter). |
 | CIERA Interdisciplinary Colloquia | Calendar 4336 has no upcoming events. Check `archive=1` in M2; mark inactive if empty. |
 | CIERA Astrophysics Seminar | `html` on the program page; switch to `planitpurple` if a calendar id turns up. |
 | Michigan HEP-Astro seminar | Unsupported until its events.umich.edu group id is known. |
 | Michigan cosmology seminar | Possible structured alternative: events.umich.edu group 5046 (LITP cosmology/astro seminars). |
-| Berkeley Physics Colloquium | LiveWhale confirmed. Try LiveWhale `/live/ical/…` feeds in M2. |
+| Berkeley Physics Colloquium | Resolved 2026-12-14: LiveWhale Physics group iCal with `/start_date/{start}/end_date/{end}`, filtered to colloquia. |
 | KIPAC (3 series) | Drupal pages reference Localist. Check for a KIPAC group on events.stanford.edu (structured data). |
 | IAS astrophysics iCal feeds | Exist (`/ical/Astrophysics.ics`, …) but return 403; `html` used. |
-| Stanford Physics Colloquium | Localist API confirmed; department filter id TBD (`/api/2/events/filters`). |
+| Stanford Physics Colloquium | Resolved 2026-12-14: the department id sent as `group_id` is honoured by Localist. |
 | MIT MKI Science Talks | Event-type slug TBD. |
 | Harvard Astronomy department colloquium | Not identified separately from the CfA Colloquium. |
 
@@ -82,19 +82,26 @@ See PLAN.md §12 (M2 live capture): CIERA Colloquia replaced the Astrophysics Se
 Fall 2024; CIERA Interdisciplinary is inactive; MKI series read `/events/`; Caltech Physics,
 TAPIR and Berkeley Physics moved to iCal feeds that still need to be verified.
 
+## M2 changes (2026-12-14)
+
+See PLAN.md §12 (M2 re-capture): Fermilab Indico answers again; Caltech Physics and TAPIR
+use per-series iCal feeds; Berkeley Physics requests an explicit date window (without it
+the LiveWhale feed lists only upcoming events); Stanford's `group_id` is honoured;
+events.umich.edu now answers every automated request with a Cloudflare challenge.
+
 ## Registry
 
 Generated with `talk-tracker list`:
 
 | series | institution | type | adapter | verified | keeps past | url |
 |---|---|---|---|---|---|---|
-| berkeley-physics-colloquium | UC Berkeley / Lawrence Berkeley National Laboratory | colloquium | ical | no | unknown | https://events.berkeley.edu/physics/all/search/Colloquia |
+| berkeley-physics-colloquium | UC Berkeley / Lawrence Berkeley National Laboratory | colloquium | ical | yes | true | https://events.berkeley.edu/physics/all/search/Colloquia |
 | berkeley-astronomy-colloquium | UC Berkeley / Lawrence Berkeley National Laboratory | colloquium | html | yes | true | https://astro.berkeley.edu/astronomy-colloquium |
 | berkeley-cosmology-seminar | UC Berkeley / Lawrence Berkeley National Laboratory | seminar | html | yes | true | https://cosmology.lbl.gov/sem_bcg_future.html |
 | berkeley-lbnl-rpm | UC Berkeley / Lawrence Berkeley National Laboratory | seminar | tribe | yes | true | https://rpm.physics.lbl.gov/ |
-| caltech-physics-colloquium | California Institute of Technology | colloquium | ical | no | true | https://physics.caltech.edu/events/seminar-calendar |
+| caltech-physics-colloquium | California Institute of Technology | colloquium | ical | yes | true | https://physics.caltech.edu/events/seminar-calendar |
 | caltech-astronomy-colloquium | California Institute of Technology | colloquium | ical | yes | true | https://www.astro.caltech.edu/calendar/filter?date_start=&date_end=&type=all&search=&past=0&mc=1&series=22 |
-| caltech-tapir-seminar | California Institute of Technology | seminar | ical | no | true | https://physics.caltech.edu/events/seminar-calendar |
+| caltech-tapir-seminar | California Institute of Technology | seminar | ical | yes | true | https://physics.caltech.edu/events/seminar-calendar |
 | fnal-colloquium | Fermi National Accelerator Laboratory | colloquium | html | yes | true | https://events.fnal.gov/colloquium/ |
 | fnal-jetp-seminar | Fermi National Accelerator Laboratory | seminar | indico | yes | true | https://theory.fnal.gov/jetp/ |
 | fnal-cpc-seminar | Fermi National Accelerator Laboratory | seminar | indico | yes | true | https://astro.fnal.gov/events/seminars/ |

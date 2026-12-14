@@ -1,0 +1,1481 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//physics.divisions.caltech.edu//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Caltech events: https://physics.caltech.edu/events/seminar-ca
+ lendar/ical?series=286
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+LAST-MODIFIED:20230407T050750Z
+TZURL:https://www.tzurl.org/zoneinfo-outlook/America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZNAME:PDT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZNAME:PST
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Nick Hutzler: Fundamental Physics with Polyatomic Molecules and Ex
+ otic Nuclei
+DTSTART;TZID=America/Los_Angeles:20251002T160000
+DTEND;TZID=America/Los_Angeles:20251002T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Oct  2 16:00:00 2025@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Nick Hutzler\, Assistant Professor of Physics\, Physics\, Math
+ ematics and Astronomy\, Caltech\nFundamental Physics with Polyatomic Molec
+ ules and Exotic NucleiQuantum-controlled molecules are sensitive probes of
+  a widerange of fundamental nuclear and particle physics.&nbsp\; This sens
+ itivityis amplified in molecules with heavy nuclei and complex structure\,
+ which makes realizing quantum control a challenge.&nbsp\; However\, this a
+ lsopresents many opportunities\; molecular experiments are only juststarti
+ ng to benefit from the advanced tools which have driven recentadvances in 
+ atomic quantum science\, and from access to exotic nucleiwhich offer drama
+ tic enhancements in sensitivity.&nbsp\; In this talk I willdiscuss our gro
+ up's reseach in engineering polyatomic molecules torealize all of these ad
+ vantages simultaneously - large sensitivity tointeresting physical phenome
+ na\, advanced quantum tools enabled byefficient optical control\, the abil
+ ity to include exotic\, radioactivenuclei - and how these advantages can b
+ e used to explore wide rangesof new physics.Join via Zoom: https://caltech
+ .zoom.us/j/84497014003 Meeting ID: 844 9701 4003The colloquium is held in 
+ Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -101
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ian Moult: Energy Correlators at the Collider Frontier
+DTSTART;TZID=America/Los_Angeles:20251009T160000
+DTEND;TZID=America/Los_Angeles:20251009T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Oct  9 16:00:00 2025@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Ian Moult\, Assistant Professor of Physics\, Particle Physics
+ \, Yale\nEnergy Correlators at the Collider FrontierCollider experiments o
+ ffer a unique opportunity to study the Standard Model\, and to search for 
+ new physics\, new interactions\, and new principles of nature.After a part
+ icle collision\, the underlying microscopic physics gets imprinted into de
+ tailed correlations in macroscopic energy flux\, much in analogy to how ou
+ r cosmic history is imprinted into correlations in the Cosmic Microwave Ba
+ ckground. In quantum field theory (QFT)\, energy flux in colliders is desc
+ ribed by energy flow operators\, first introduced 50 years ago this Decemb
+ er in early studies of quantum chromodynamics. These observables\, which a
+ rise as direct theoretical models of collider experiments\, have also play
+ ed a crucial role in contemporary developments in formal QFT and gravity. 
+ Recently it has become possible to directly measure these observables in n
+ ew energy regimes\, and with unprecedented precision\, both at the Large H
+ adron Collider\, and with resurrected data from the LEP experiments\, esta
+ blishing an exciting connection between real world phenomenology\, and adv
+ ances in formal QFT. In this talk I will present some recent highlights fr
+ om this program\, ranging from record precision extractions of Standard Mo
+ del parameters\, to new measurements of properties of the Quark Gluon Plas
+ ma\, and searches for physics beyond the Standard Model.Join via Zoom: htt
+ ps://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium 
+ is held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -102
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ben Safdi: The search for axion dark matter
+DTSTART;TZID=America/Los_Angeles:20251016T160000
+DTEND;TZID=America/Los_Angeles:20251016T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Oct 16 16:00:00 2025@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Ben Safdi\, Associate Professor of Physics\, UC Berkeley\nThe 
+ search for axion dark matterAxions are some of the best-motivated beyond t
+ he Standard Model particle candidates at present. These ultralight particl
+ es may account for the cosmological dark matter and explain other outstand
+ ing problems in nature\, such as the strong-CP problem\; they also are now
+  known to emerge generically in string theory. Axions are expected to coup
+ le ultra-weakly with ordinary matter\, which complicates their detection. 
+ However\, thanks to recent theoretical\, experimental\, and observational 
+ progress these particles may be discovered or ruled out within the near fu
+ ture. I will review some of the recent ideas that may soon play a role in 
+ axion discovery\, including computing the evolution of axions in the early
+  universe using supercomputers and novel observational signatures of axion
+ s that emerge in extreme astrophysical environments such as supernovae.Joi
+ n via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003
+ The colloquium is held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -103
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sara Seager: From Lab to Cosmos: Three Frontiers in the Search for
+  Signs of Life Beyond Earth
+DTSTART;TZID=America/Los_Angeles:20251023T160000
+DTEND;TZID=America/Los_Angeles:20251023T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Oct 23 16:00:00 2025@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Sara Seager\, Professor of Physics\, Department of Physics\, M
+ IT\nFrom Lab to Cosmos: Three Frontiers in the Search for Signs of Life Be
+ yond EarthThe search for life beyond Earth is often framed around water as
+  the essential solvent\, yet many exoplanets are too warm for surface liqu
+ id water. Our recent experiments show that some key biomolecules—includi
+ ng amino acids\, peptides\, and a genetic-like polymer—can remain stable
+  in concentrated sulfuric acid\, the dominant liquid in Venus' temperate c
+ louds. Under the same conditions\, lipids can even self-assemble into vesi
+ cles. This surprising chemistry reopens the question of whether Venus migh
+ t be habitable. While building instrumentation and conducting laboratory s
+ tudies for Venus' clouds\, we inadvertently "rediscovered" ionic liquids
+ —exotic\, polar\, non-volatile solvents—and showed for the first time 
+ that hydrogen sulfate ionic liquids can form naturally from planetary mate
+ rials. Ionic liquids remain stable under extreme conditions where water ca
+ nnot exist. Together\, these findings expand the concept of habitability b
+ eyond Earth-like environments\, pointing to new mission pathways for detec
+ ting signs of life beyond Earth. By considering alternative solvents\, we 
+ can begin to chart new frontiers that integrate quantum chemistry\, biomol
+ ecular chemistry\, planetary physics\, and space exploration—potentially
+  transforming our understanding of life's origins and its possibilities ac
+ ross the cosmos.Join via Zoom: https://caltech.zoom.us/j/84497014003Meetin
+ g ID: 844 9701 4003The colloquium is held in Feynman Lecture Hall\, 201 E.
+  Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jennifer Ngadiuba: Hunting the Unexpected: Anomaly Detection and R
+ eal-Time Triggers at the Large Hadron Collider
+DTSTART;TZID=America/Los_Angeles:20251030T160000
+DTEND;TZID=America/Los_Angeles:20251030T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Oct 30 16:00:00 2025@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Jennifer Ngadiuba\, Fermilab\nHunting the Unexpected: Anomaly 
+ Detection and Real-Time Triggers at the Large Hadron ColliderThe search fo
+ r new physics at the Large Hadron Collider (LHC) increasingly relies on te
+ chniques capable of identifying rare and unconventional events within vast
+  datasets. Anomaly detection has emerged as a versatile and complementary 
+ approach\, enabling the discovery of unexpected phenomena without the need
+  for predefined theoretical assumptions. This colloquium highlights recent
+  developments in anomaly detection at the Compact Muon Solenoid (CMS) expe
+ riment\, with a focus on an innovative trigger system that integrates cutt
+ ing-edge machine learning to achieve real-time identification of potential
+  signals beyond the Standard Model. By dynamically responding to rare proc
+ esses as they occur\, this strategy redefines the boundaries of discovery 
+ and demonstrates the transformative role of AI in fundamental physics rese
+ arch.Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 844 9
+ 701 4003The colloquium is held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -105
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Igor Pikovski: Demystifying Graviton Detection
+DTSTART;TZID=America/Los_Angeles:20251106T160000
+DTEND;TZID=America/Los_Angeles:20251106T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Nov  6 16:00:00 2025@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Igor Pikovski\, Assistant Professor\, Department of Physics\, 
+ Stevens Institute of Technology\nDemystifying Graviton DetectionGravitons 
+ are a core prediction of quantum gravity\, yet their detection has long be
+ en regarded as essentially impossible. We have recently shown\, however\, 
+ that single gravitons can in fact be detected using quantum sensing in mac
+ roscopic quantum resonators\, in a manner conceptually analogous to the ph
+ otoelectric detection of photons. In this talk\, I will first give a brief
+  overview of recent ideas for testing quantum signatures of gravity in tab
+ le-top experiments. I will then turn to the detection of individual on-she
+ ll gravitons\, which represents a conceptually distinct approach. After re
+ visiting the conventional arguments for the impossibility of graviton dete
+ ction\, I will present the key insights that overturn this view\, explain 
+ the novelties that make detection feasible\, and discuss why this possibil
+ ity has been overlooked until now. Finally\, I will show how this experime
+ ntally accessible approach could soon open a path to observing gravitons\,
+  probing quantum features of gravitational radiation\, and testing key pre
+ dictions of linearized quantum gravity — echoing the early explorations 
+ of quantum theory in the early 20th century.Join via Zoom: https://caltech
+ .zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium is held in F
+ eynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -106
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Barak Zackay: The quest to improve Gravitational wave detection\, 
+ parameter inference algorithms\, and multi-messenger astrophysics
+DTSTART;TZID=America/Los_Angeles:20251113T160000
+DTEND;TZID=America/Los_Angeles:20251113T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Nov 13 16:00:00 2025@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Barak Zackay\, Professor\, Department of Particle Physics and 
+ Astrophysics\, Weizmann Institute of Science\nThe quest to improve Gravita
+ tional wave detection\, parameter inference algorithms\, and multi-messeng
+ er astrophysicsThis talk presents a suite of methodological improvements t
+ hat push the performance boundaries of compact binary coalescence (CBC)\, 
+ multi-messenger astronomy\, and continuous-wave (CW) searches. For high-ma
+ ss CBC systems\, we demonstrate an improvement in search sensitivity by in
+ corporating higher-order waveform modes\, thereby allowing access to highe
+ r-mass systems. In parallel\, rapid parameter estimation techniques levera
+ ging tensor products yield full precessing CBC parameter recovery in secon
+ ds rather than days - solving the problem of parameter estimation and open
+ ing the window for optimal search of precessing systems. These advances sy
+ nergize with developments in electromagnetic counterparts: by utilizing th
+ e GW search techniques in gamma-ray burst (GRB) searches\, we achieve a th
+ reefold increase in GRB sensitivity and a projected 50% rise in the number
+  of detectable short GRBs\, dramatically improving the odds of joint GW–
+ GRB discoveries. Finally\, we outline a method for fully coherent continuo
+ us-wave search using the novel Pruning algorithm\, which efficiently navig
+ ates the parameter space without sacrificing coherence.Join via Zoom: http
+ s://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium i
+ s held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -107
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ana Asenjo Garcia: Universality in the Collective Behavior of Open
+  Quantum Systems
+DTSTART;TZID=America/Los_Angeles:20251120T160000
+DTEND;TZID=America/Los_Angeles:20251120T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Nov 20 16:00:00 2025@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Ana Asenjo Garcia\, Associate Professor of Physics\, Departmen
+ t of Physics\, Columbia University\nUniversality in the Collective Behavio
+ r of Open Quantum SystemsWhen many particles share a common environment\, 
+ dissipation and fluctuations become resources for emergent and complex beh
+ avior. In this talk\, I will discuss how macroscopic quantum coherence ari
+ ses due to correlated decay in open quantum systems. I will begin by prese
+ nting an overview of our research over the past few years\, starting with 
+ our early work on Dicke superradiance in extended systems [1\,2]—a decad
+ es-long open problem in many-body quantum optics. Our theoretical predicti
+ ons have recently been experimentally validated through the observation of
+  superradiance in atomic arrays. Building upon this foundation\, I will in
+ troduce our recent discovery of universal scaling laws for correlated deca
+ y that apply broadly to a large class of Markovian quantum systems [3]. Th
+ ese scaling laws raise new fundamental questions for precision metrology\,
+  fault-tolerant quantum computing\, quantum simulation\, and our understan
+ ding of out-of-equilibrium phase transitions. Finally\, I will present exp
+ erimentally-relevant examples where many-body decay offers new ways to con
+ trol and manipulate open quantum systems.Join via Zoom: https://caltech.zo
+ om.us/j/84497014003Meeting ID: 844 9701 4003The colloquium is held in Feyn
+ man Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -108
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jo Dunkley: Cosmology from the Cosmic Microwave Background
+DTSTART;TZID=America/Los_Angeles:20251204T160000
+DTEND;TZID=America/Los_Angeles:20251204T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Dec  4 16:00:00 2025@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Jo Dunkley\, Professor of Physics and Astrophysical Sciences\,
+  Department of Physics\, Princeton\nCosmology from the Cosmic Microwave Ba
+ ckgroundThe cosmic microwave background (CMB) is our earliest image of the
+  universe. I will show results from the Atacama Cosmology Telescope\, givi
+ ng us a new high-resolution measurement of the CMB over half the sky\, and
+  will describe what this has told us about the current model for the unive
+ rse. I will then talk about observations now underway with the Simons Obse
+ rvatory\, a new millimeter-wave observatory at the same location in Chile.
+  With its smaller telescopes we are seeking a signal imprinted by gravitat
+ ional waves generated in the early universe. Its largest telescope will me
+ asure the finer scales of the CMB with increased sensitivity\, probing the
+  early universe as well as revealing the later-formed cosmic web of gas an
+ d dark matter.Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting 
+ ID: 844 9701 4003The colloquium is held in Feynman Lecture Hall\, 201 E. B
+ ridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -109
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dan Kasen: Neutron Star Mergers\, Kilonovae\, and Kilonova Imposto
+ rs
+DTSTART;TZID=America/Los_Angeles:20251211T160000
+DTEND;TZID=America/Los_Angeles:20251211T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium - Christy Lecture@Thu Dec 11 16:00:00 2025@physics.
+ divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Dan Kasen\, Professor of Physics\, Physics\, UB Berkeley\nNeut
+ ron Star Mergers\, Kilonovae\, and Kilonova ImpostorsDuring the collision 
+ and aftermath of a neutron star (NS) merger\, some neutron-rich matter can
+  be flung out into space and form the heaviest elements. Other material ma
+ y drain into the merged remnant (often a black hole)\, powering relativist
+ ic jets. The gravitational-wave source GW170817 confirmed this picture: th
+ e detection of a coincident gamma-ray burst (GRB) indicated a jet\, while 
+ a longer-lasting optical/infrared glow revealed non-relativistic outflows 
+ composed of radioactive isotopes—a kilonova. These observations provided
+  the first direct evidence of heavy-element production through rapid neutr
+ on capture. Since then\, no additional NS mergers with both gravitational-
+ wave and electromagnetic counterparts have been identified. But intriguing
+ —if puzzling—results have emerged in GRB follow-up: a handful of burst
+ s show a fading\, reddish glow reminiscent of a kilonova. The durations of
+  these GRBs are longer than expected for NS mergers\, and the spectral pro
+ perties of the putative kilonovae are not explained by existing models. I 
+ will review the physics involved and discuss whether these events reflect 
+ genuine kilonova behavior or instead are kilonova impostors from phenomena
+  such as disrupted white dwarfs\, and what modeling may tell us about thei
+ r contribution to the heavy elements.Join via Zoom: https://caltech.zoom.u
+ s/j/84497014003Meeting ID: 844 9701 4003The colloquium is held in Feynman 
+ Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -110
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Soonwon Choi: Quantum Computing Enhanced Sensing
+DTSTART;TZID=America/Los_Angeles:20260115T160000
+DTEND;TZID=America/Los_Angeles:20260115T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Jan 15 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Soonwon Choi\, Assistant Professor of Physics\, Department of 
+ Physics\, MIT\nQuantum Computing Enhanced SensingQuantum information techn
+ ology is advancing at an astonishing pace. What should we do with it?In th
+ is colloquium\, I will argue that one of the most powerful and near-term a
+ pplications of quantum computers lies in quantum sensing. We will show how
+  a digital quantum computer can be used to improve a foundational sensing 
+ task: the detection of weak oscillating fields with unknown amplitude and 
+ frequency. This task underlies a wide range of real-world applications\, f
+ rom NMR and atomic clocks to gravitational-wave detection and dark-matter 
+ searches. By integrating quantum computation with sensing\, we develop qua
+ ntum computing–enhanced sensing protocols that achieve the ultimate perf
+ ormance bound—the Grover–Heisenberg limit. The central idea is to digi
+ tize a continuous\, analog signal into a discrete quantum operation that c
+ an be coherently processed within a quantum algorithm\, enabling nonlinear
+  signal processing beyond what is possible with conventional strategies. W
+ e will discuss what makes this approach qualitatively distinct from tradit
+ ional entanglement-enhanced quantum sensing\, and propose proof-of-princip
+ le implementations based on solid-state spins. Together\, these results es
+ tablish quantum computation as a new and practical resource for pushing th
+ e fundamental limits of sensing.Join via Zoom: https://caltech.zoom.us/j/8
+ 4497014003Meeting ID: 844 9701 4003The colloquium is held in Feynman Lectu
+ re Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -112
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Harry A. Atwater: StarShot – from Metaphotonics to Spacecraft
+DTSTART;TZID=America/Los_Angeles:20260122T160000
+DTEND;TZID=America/Los_Angeles:20260122T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Jan 22 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Harry A. Atwater\, Otis Booth Leadership Chair\, Division of E
+ ngineering and Applied Science\, Howard Hughes Professor of Applied Physic
+ s and Materials Science\, Caltech\nStarShot – from Metaphotonics to Spac
+ ecraftOver the last several years\, significant progress has been made by 
+ the scientific community\, motivated by the Starshot Initiative\, on the u
+ nderstanding of the requirements for design of laser-driven lightsails as 
+ future spacecraft. Nanophotonic design principles can enable self-stabiliz
+ ing optical manipulation\, levitation\, and propulsion of ultralight micro
+ scopic and macroscopic-sized (i.e.\, micron\, mm\, cm\, or even meter-scal
+ e) metasurface lightsails via radiation pressure from a high power density
+  pump laser source. I will discuss new simulations and measurements to tes
+ t the stringent criteria for lightsail design\, dynamical and opto-mechani
+ cal stability\, and thermal management. We discuss the optomechanical stab
+ ility of lightsail membranes in the linear and nonlinear regime\, as well 
+ as first experimental radiation pressure characterization of small silicon
+  nitride (&lt\;1 mm) microscale lightsails. We will also give a vision for
+  large-scale lightsail spacecraft as well as considerations for design and
+  integration of on-board instruments.Join via Zoom: https://caltech.zoom.u
+ s/j/84497014003Meeting ID: 844 9701 4003The colloquium is held in Feynman 
+ Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -113
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rachel Rosen: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20260129T160000
+DTEND;TZID=America/Los_Angeles:20260129T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Jan 29 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Rachel Rosen\, Associate Professor of Quantum Field Theory and
+  Gravity\, Department of Physics\, Carnegie Mellon University\nOh no\, not
+  de Sitter!Strong evidence exists for two eras of accelerating expansion o
+ f our universe\, indicating two epochs for which our universe can be best 
+ approximated by a de Sitter spacetime. However\, out of all of the maximal
+ ly symmetric spacetimes\, de Sitter is arguably the most challenging space
+ time for actually doing physics. In this talk I'll review some of the stan
+ dard issues that arise when thinking about particle physics and gravity in
+  asymptotically de Sitter spacetimes. I'll then discuss some recent work o
+ n causality conditions in de Sitter.Join via Zoom: https://caltech.zoom.us
+ /j/84497014003Meeting ID: 844 9701 4003The colloquium is held in Feynman L
+ ecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -114
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Katerina Chatziioannou: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20260205T160000
+DTEND;TZID=America/Los_Angeles:20260205T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Feb  5 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Katerina Chatziioannou\, Assistant Professor of Physics\; Will
+ iam H. Hurt Scholar\, Department of Physics\, Caltech\nA decade of black h
+ ole observations with gravitational wavesIn just ten years\, gravitational
+ -wave astrophysics has progressed from a young\, promising field to one wi
+ th an observational yield of hundreds of signals. Spearheaded by the twin 
+ LIGO detectors\, the most sensitive detectors to date\, observations of me
+ rging black holes have revealed a diverse population of stellar-mass objec
+ ts. These discoveries have reshaped our understanding of black hole demogr
+ aphics and have enabled unprecedented tests of gravity in the strong-field
+ \, highly dynamical regime. In this talk\, I will review key results on bl
+ ack holes obtained from hundreds of gravitational-wave detections. I will 
+ also discuss GW250114\, the "decadal" signal of gravitational-wave astrono
+ my that showcases the promise of the upgraded LIGO detectors for probing t
+ he fundamental nature of black holes and gravity. GW250114's exceptionally
+  high signal-to-noise ratio enabled the direct observation of multiple qua
+ sinormal modes in the ringdown of the remnant black hole. This landmark me
+ asurement allowed us to test the no-hair theorem\, which links the mode fr
+ equencies to the Kerr spectrum\, as well as Hawking's black hole area law
+ \, which states that the total horizon area of black holes cannot decrease
+ .Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 
+ 4003The colloquium is held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -115
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Andrei Faraon: Quantum science and technology with rare earth ions
+  and nano-photonics
+DTSTART;TZID=America/Los_Angeles:20260212T160000
+DTEND;TZID=America/Los_Angeles:20260212T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Feb 12 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Andrei Faraon\, Willian L Valentine Professor of Applied Physi
+ cs and Electrical Engineering\, Fletcher Jones Director of the Kavli Nanos
+ cience Institute\, Applied Physics and Electrical Engineering\, Caltech\nQ
+ uantum science and technology with rare earth ions and nano-photonicsRare 
+ earth ions doped in solids are highly versatile optically addressable spin
+  qubits with long optical and spin coherence. In this talk I give an overv
+ iew of our latest progress utilizing both single and ensembles of rare ear
+ th ions to advance quantum science and technology. At low doping concertat
+ ion\, single ions coupled to nano-photonic resonators are well suited for 
+ establishing remote entanglement in optical quantum networks. At the same 
+ time\, they couple to other nuclear spins in the environment which can be 
+ harnessed for local quantum storage and processing as needed for quantum r
+ epeater network nodes\, and to explore highly entangled spin states. At hi
+ gh doping concertation\, dense ensembles of rare earth ions can be used to
+  mediate microwave to optical transduction and to explore exotic quantum i
+ nteractions. I discuss recent results on frequency multiplexed entanglemen
+ t distribution in optical quantum networks\, efficient microwave to optica
+ l transduction at single photon level\, quantum memories and quantum many 
+ body physics with electron and nuclear spins. We explored these research d
+ irections mainly with ytterbium 171 in yttrium orthovanadate and calcium t
+ ungstate.Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 8
+ 44 9701 4003The colloquium is held in Feynman Lecture Hall\, 201 E. Bridge
+ .
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -116
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yuri Levin: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20260219T160000
+DTEND;TZID=America/Los_Angeles:20260219T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Feb 19 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Yuri Levin\, Professor of Physics\, Department of Physics\, Co
+ lumbia University\nExotic dynamics of neutron star interiors.Quantum fluid
+ s\, crystal lattice\, magnetic fields\, and conducting electrons are stron
+ gly coupled inside a neutron star. My talk will highlight giant Hall waves
+  triggered by a superconducting transition in the neutron star core\, dyna
+ mics of the superfluid vortices and of the crystal lattice in the inner cr
+ ust\, Landau quantization of the electron states\, and a large-scale trans
+ port of the magnetic flux. These effects are important for observational a
+ ppearances of pulsars and magnetars.Join via Zoom: https://caltech.zoom.us
+ /j/84497014003Meeting ID: 844 9701 4003The colloquium is held in Feynman L
+ ecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -117
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ilija Zeljkovic: Atomic-scale imaging of symmetry-broken electroni
+ c states in kagome superconductors
+DTSTART;TZID=America/Los_Angeles:20260305T160000
+DTEND;TZID=America/Los_Angeles:20260305T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Mar  5 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Ilija Zeljkovic\, Professor of Physics\, Department of Physics
+ \, Boston College\nAtomic-scale imaging of symmetry-broken electronic stat
+ es in kagome superconductorsKagome metals have emerged as a vibrant playgr
+ ound in quantum materials\, where geometric frustration\, strong electroni
+ c correlations\, and nontrivial band topology intertwine to produce a wide
+  range of emergent phenomena. The kagome superconductors AV₃Sb₅ (A = K
+ \, Rb\, Cs) and\, more recently\, CsCr₃Sb₅ have triggered intense theo
+ retical and experimental efforts to understand unusual electronic states\,
+  including density-wave order\, unconventional superconductivity\, and tim
+ e-reversal symmetry breaking.In this talk\, I will first provide a brief i
+ ntroduction to the rapidly developing field of kagome metals. I will then 
+ present atomic-scale imaging experiments on AV₃Sb₅ and CsCr₃Sb₅\, 
+ where we uncover a cascade of symmetry-broken electronic states that would
+  be obscured by spatially averaged probes. We observe clear signatures of 
+ spontaneous rotational symmetry breaking in the electronic structure\, rev
+ ealing an intrinsic tendency toward electronic unidirectionality in this m
+ aterial family. In CsCr₃Sb₅\, spatially resolved measurements further 
+ uncover distinctive features of a novel density-wave state that emerges as
+  a precursor to superconductivity. Together\, these results reveal a rich 
+ landscape of intertwined electronic orders in kagome superconductors and d
+ emonstrate how nanoscale imaging provides essential insight into symmetry 
+ breaking and emergent phenomena in strongly correlated quantum materials.J
+ oin via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 40
+ 03The colloquium is held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -119
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kimmy Wu: Cosmology from Observations of the Cosmic Microwave Back
+ ground
+DTSTART;TZID=America/Los_Angeles:20260312T160000
+DTEND;TZID=America/Los_Angeles:20260312T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Mar 12 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Kimmy Wu\, Assistant Professor of Physics\, Department of Phys
+ ics\, Caltech\nCosmology from Observations of the Cosmic Microwave Backgro
+ undThe cosmic microwave background (CMB) encodes information about both th
+ e early and late universe: it originates in the early universe and then tr
+ averses the entire observable cosmos before reaching us today. The South P
+ ole Telescope (SPT) and the BICEP/Keck Array are millimeter-wave observato
+ ries at the South Pole used to measure the CMB. In this talk\, I will pres
+ ent recent cosmological results from the SPT-3G survey\, discuss our progr
+ ess in testing inflationary models with BICEP/Keck and SPT-3G data\, and i
+ ntroduce new field-level inference and machine learning techniques develop
+ ed for next-generation CMB analyses.Join via Zoom: https://caltech.zoom.us
+ /j/84497014003Meeting ID: 844 9701 4003The colloquium is held in Feynman L
+ ecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Markus Greiner: Quantum Simulation of the Unknown: Observation of 
+ Pseudogap Physics in the Fermi–Hubbard Model at Ultralow Temperatures
+DTSTART;TZID=America/Los_Angeles:20260402T160000
+DTEND;TZID=America/Los_Angeles:20260402T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Apr  2 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Markus Greiner\, Professor of Physics\, Physics\, Harvard\nQua
+ ntum Simulation of the Unknown: Observation of Pseudogap Physics in the Fe
+ rmi–Hubbard Model at Ultralow TemperaturesWhat happens when quantum simu
+ lations become cold enough to surprise us? So far\, quantum simulations ha
+ ve primarily served as impressive proof-of-principle demonstrations\, real
+ izing a wide range of many-body quantum phases. However\, temperatures hav
+ e remained too high to truly access uncharted regimes relevant to strongly
+  correlated quantum materials.In this talk\, I will present a recent break
+ through in which we use an ultracold-atom realization of the Fermi–Hubba
+ rd model to explore pseudogap physics in the doped regime. By achieving a 
+ several-fold reduction in temperature\, we enter a new regime and observe
+ \, unexpectedly\, a pronounced peak in the compressibility near 1/8 doping
+ . This feature appears to separate a conventional metallic phase from a ps
+ eudogap phase. Furthermore\, we measure characteristic signatures of a pse
+ udogap in the excitation spectrum and begin to observe the emergence of sp
+ in stripe correlations.This work represents a key advance in quantum simul
+ ation: it demonstrates that we can now address central open questions in c
+ ondensed matter physics using controlled experiments in regimes that lie a
+ t the frontier of classical numerical methods.Join via Zoom: https://calte
+ ch.zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium is held in
+  Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Robert Huang: Quantum Intelligence
+DTSTART;TZID=America/Los_Angeles:20260409T160000
+DTEND;TZID=America/Los_Angeles:20260409T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Apr  9 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Robert Huang\, Assistant Professor of Theoretical Physics\, PM
+ A\, Caltech\nQuantum IntelligenceA universe governed by quantum mechanics 
+ demands that the ultimate form of intelligence be quantum. Imagine an inte
+ lligent being that can sense\, remember\, and think quantum mechanically. 
+ What can it learn? What are its limits? Is it capable of perceiving and di
+ scovering facets of our universe that remain invisible to humans and class
+ ical machines? Over the years\, we have been developing a rigorous mathema
+ tical theory to understand this new species of intelligence. This talk wil
+ l cover our current understanding\, from exponential quantum advantages in
+  learning about the quantum world to our upcoming results showing that a s
+ mall quantum computer\, when processing massive classical data\, can learn
+  and predict better than exponentially larger classical machines. While bu
+ ilding such intelligence requires fault-tolerant quantum computers\, which
+  have long seemed a distant prospect\, I will conclude with how recent adv
+ ances have brought the timeline from decades to years.Join via Zoom: https
+ ://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium is
+  held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daniel Podolsky: Can Antiferromagnetic Order Survive Lattice Melti
+ ng?
+DTSTART;TZID=America/Los_Angeles:20260416T160000
+DTEND;TZID=America/Los_Angeles:20260416T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Apr 16 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Daniel Podolsky\, Condensed Matter & Materials Physics\, Techn
+ ion\nCan Antiferromagnetic Order Survive Lattice Melting?Antiferromagnetis
+ m is usually tied to a crystal lattice\, which provides the bipartite stru
+ cture needed to define alternating order. But what becomes of antiferromag
+ netic order when the lattice itself melts? In this talk\, I will discuss a
+  two-dimensional colloidal system in which strong antiferromagnetic intera
+ ctions qualitatively reshape the usual defect-mediated melting scenario\, 
+ producing an intermediate tetratic phase between solid and liquid. I will 
+ show how antiferromagnetic structure can still be meaningfully characteriz
+ ed in this partially melted state\, even though no conventional local orde
+ r parameter sharply distinguishes it from a paramagnetic tetratic regime. 
+ Rather\, the central question is whether one can consistently reconstruct 
+ the underlying bipartite structure\, and hence a staggered magnetization\,
+  from the defect configuration itself. The result is a computational phase
+  transition: a sharp change in the ability to infer correlations between d
+ istant spins. Along the way\, I will highlight connections between lattice
+  melting\, topology\, and ideas from quantum error correction.Join via Zoo
+ m: https://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003The collo
+ quium is held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -123
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:William Oliver: Quantum Interconnects and Modularity via Waveguide
+  QED
+DTSTART;TZID=America/Los_Angeles:20260423T160000
+DTEND;TZID=America/Los_Angeles:20260423T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium - Lauritsen Lecture@Thu Apr 23 16:00:00 2026@physic
+ s.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:William Oliver\, Professor of Physics\, Department of Physics
+ \, MIT\nQuantum Interconnects and Modularity via Waveguide QEDIn this talk
+ \, we present a demonstration of entanglement distribution via directional
+  photon emission and absorption along a waveguide [1\,2]. Superconducting 
+ qubits couple to the waveguide at multiple\, well-separated locations thro
+ ugh modules that deterministically emit and absorb single microwave photon
+ s. Using this architecture\, we demonstrate directional single-photon emis
+ sion with 96% fidelity and single-photon absorption exceeding 60% efficien
+ cy. We then use partial emission and absorption to generate remote entangl
+ ement – a four-qubit W-state – between qubits in the emitter and absor
+ ber modules with 62% fidelity. Time permitting\, we also present an exampl
+ e of driven dissipative entanglement reaching 89% fidelity [3]. These work
+ s along with 3D integration target modular and extensible quantum informat
+ ion processing mediated by quantum interconnects.Join via Zoom: https://ca
+ ltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium is held
+  in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -124
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nelson Darkwah Oppong: Optical atomic clocks in the age of quantum
+  information processing
+DTSTART;TZID=America/Los_Angeles:20260430T160000
+DTEND;TZID=America/Los_Angeles:20260430T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Apr 30 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Nelson Darkwah Oppong\, Assistant Professor of Physics\, PMA\,
+  Caltech\nOptical atomic clocks in the age of quantum information processi
+ ngOptical atomic clocks provide our most precise and accurate measurements
+  of time and frequency\, with impact ranging from tests of fundamental phy
+ sics to relativistic geodesy. A new frontier for these clocks has emerged 
+ in the form of neutral-atom arrays\, which combine microscopic single-part
+ icle control\, highly coherent qubits\, and programmable interactions. Thi
+ s convergence lets us apply techniques from quantum information processing
+  to precision measurement\, which allows us not only to further improve op
+ tical-clock performance but also to explore new directions\, such as the i
+ nterplay of quantum mechanics and relativity. In this talk\, I will give a
+ n overview of what this convergence enables\, discuss experiments that hav
+ e begun to explore entanglement-enhanced optical clocks\, and outline the 
+ research program we are building at Caltech.Join via Zoom: https://caltech
+ .zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium is held in F
+ eynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -125
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shahal Ilani: The Quantum Twisting Microscope: Visualizing Waves i
+ n Quantum Matter
+DTSTART;TZID=America/Los_Angeles:20260507T160000
+DTEND;TZID=America/Los_Angeles:20260507T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu May  7 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Shahal Ilani\, Professor of Physics\, Condensed Matter Physics
+ \, Weizmann Institute of Science\nThe Quantum Twisting Microscope: Visuali
+ zing Waves in Quantum MatterSome of the most fascinating phenomena in natu
+ re arise when electrons behave as quantum mechanical waves that interact w
+ ith one another. But how can we visualize these electronic waves in action
+ ? In this talk\, I will introduce the Quantum Twisting Microscope (QTM)\, 
+ an innovative scanning probe microscope designed to directly image electro
+ nic wavefunctions and energy bands within quantum materials. At its core l
+ ies a unique tip composed of an atomically thin van der Waals material\, w
+ hich functions as a quantum interferometer. Electrons tunnel from this tip
+  into a sample at multiple locations at once\, and the quantum interferenc
+ e between these tunneling paths enables the measurement of the phase evolu
+ tion within electronic wavefunctions. These measurements allow the QTM to 
+ probe electrons in momentum space\, much as a scanning tunneling microscop
+ e probes electrons in real space. I will present new experimental results 
+ on one of the most puzzling quantum systems - magic angle twisted bilayer 
+ graphene – revealing its interacting electronic bands and the intriguing
+  interactions between its electrons and phonons.Join via Zoom: https://cal
+ tech.zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium is held 
+ in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -126
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Holger Müller: Optical cavities for bioimaging\, atom interferome
+ ters\, and trapping molecules
+DTSTART;TZID=America/Los_Angeles:20260514T160000
+DTEND;TZID=America/Los_Angeles:20260514T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu May 14 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Holger Müller\, Professor\, Department of Physics\, UC Berkel
+ ey\nOptical cavities for bioimaging\, atom interferometers\, and trapping 
+ moleculesAtomic\, molecular and optical physics continues to enrich other 
+ branches of science. We report creating the world's most intense continuou
+ s-wave laser in an optical cavity (~450 GW/cm^2)\, and applying it to gene
+ rate phase contrast in transmission electron microscopy\, showing that it 
+ improves the reconstruction of biological macromolecules. Besides\, we dis
+ cuss how optical cavities find use in atom interferometry with minute-scal
+ e coherence and\, potentially\, as a universal trap for small molecules.Jo
+ in via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 400
+ 3The colloquium is held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -127
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:David Hertzog: Particles of the Moment
+DTSTART;TZID=America/Los_Angeles:20260521T160000
+DTEND;TZID=America/Los_Angeles:20260521T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu May 21 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:David Hertzog\, Arthur B. McDonald Professor of Physics\, Dire
+ ctor of CENPA\, Department of Physics\, University of Washington\nParticle
+ s of the MomentIn April 2021\, a measurement of the muon's magnetism shook
+  the particle physics world\, making front-page news worldwide. How could 
+ one of nature's tiniest magnets cause such a stir—and what's happened si
+ nce? The story begins long ago with early explorations of magnetism and Am
+ père's molecular currents\, experiments that even drew in Einstein. Befor
+ e quantum mechanics revealed its secrets\, the ratio of a system's magneti
+ c moment to its angular momentum—the "g-factor"—was predicted to be 1.
+  Early measurements seemed to support this\, until refined experiments sho
+ wed a value of 2\, beautifully explained by Dirac's relativistic quantum t
+ heory. Precision studies of the electron's g-factor later revealed it to b
+ e slightly larger than 2\, a discovery that helped forge quantum electrody
+ namics—the most precise theory in science. When the muon was discovered 
+ as a heavier cousin of the electron\, physicists realized it offered anoth
+ er exacting test of the Standard Model. For decades\, experiment and theor
+ y advanced in step\, until our 2004 muon measurement came in over 3σ abov
+ e prediction—hinting at possible new physics. To probe further\, we buil
+ t a more sensitive experiment at Fermilab\, recently completing data colle
+ ction and analysis with a final precision of 127 ppb. Meanwhile\, theoreti
+ cal predictions have evolved dramatically\, especially with advances in la
+ ttice QCD. I will trace this remarkable story—from its historical roots 
+ to the latest results —at a level accessible to all.Join via Zoom: https
+ ://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium is
+  held in Feynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -128
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ruben Verresen: A Topological Quantum Computer\, Inside a Gauge Th
+ eory\, Inside a Quantum Computer
+DTSTART;TZID=America/Los_Angeles:20260528T160000
+DTEND;TZID=America/Los_Angeles:20260528T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu May 28 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Ruben Verresen\, Assistant Professor\, Molecular Engineering\,
+  University of Chicago\nA Topological Quantum Computer\, Inside a Gauge Th
+ eory\, Inside a Quantum ComputerTopological quantum matter lies at the int
+ ersection of many-body quantum physics\, quantum information theory\, and 
+ high-energy physics. One of its remarkable lessons is that gauge theories
+ \, familiar from the Standard Model\, can emerge from quantum entanglement
+ . However\, it has been difficult to realize and control the most exotic c
+ ases\, which host non-Abelian anyons: quasiparticles that remember how the
+ y move around one another\, and whose motion can be used to process quantu
+ m information.In this colloquium\, I will describe how quantum processors 
+ can create such gauge theories from scratch. Surprisingly\, wavefunction c
+ ollapse from quantum measurement is a key tool for creating such states. M
+ ost recently\, this has led to the 54-qubit realization of a gauge theory 
+ based on S3\, the smallest non-Abelian group\, where we demonstrated the f
+ undamental building blocks of a universal topological quantum computer usi
+ ng its anyonic quasiparticles. More broadly\, these approaches give a conc
+ rete handle on the typically abstract physics of non-Abelian topological o
+ rder\, opening new directions in the study of decoherence\, error correcti
+ on\, and fault-tolerant quantum computation.Join via Zoom: https://caltech
+ .zoom.us/j/84497014003Meeting ID: 844 9701 4003The colloquium is held in F
+ eynman Lecture Hall\, 201 E. Bridge.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -129
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dolev Bluvstein: Error-corrected quantum processing with neutral a
+ toms
+DTSTART;TZID=America/Los_Angeles:20261001T160000
+DTEND;TZID=America/Los_Angeles:20261001T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Oct  1 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Dolev Bluvstein\, CEO at Oratomic\, Visiting associate in phys
+ ics at Caltech\nError-corrected quantum processing with neutral atomsQuant
+ um computers open new scientific avenues and computational paradigms\, but
+  only if they can be made fault-tolerant. Control complexity and large err
+ or-correction overheads have made developing such a computer a longstandin
+ g challenge. Here we will describe the development of quantum computing wi
+ th reconfigurable arrays of neutral atoms and their use for realizing a fa
+ ult-tolerant quantum computer. Quantum processing in this approach is base
+ d on the coherent transport of atoms shuttled by optical tweezers\, enabli
+ ng any-to-any connectivity\, high-fidelity programmable logic\, and mid-ci
+ rcuit processing within a zoned architecture. Fault-tolerant processing is
+  greatly facilitated by parallel control\, transversal operations\, and lo
+ ng-range connectivity\, and are utilized for experiments ranging from prec
+ ise quantum scrambling simulation to realizing a universal fault-tolerant 
+ processing architecture. Theoretical advances\, leveraging the long-range 
+ connectivity of the reconfigurable processor\, enable greatly reduced erro
+ r-correction overheads and the potential of utility-scale computation with
+  as few as 10000 reconfigurable atomic qubits. We will discuss the potenti
+ al of this approach to enable fault-tolerant quantum computing in the near
+  term.Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 844 
+ 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -130
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alexander Zlokapa: Statistical mechanics of classical and quantum 
+ computation
+DTSTART;TZID=America/Los_Angeles:20261015T160000
+DTEND;TZID=America/Los_Angeles:20261015T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Oct 15 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Alexander Zlokapa\, PhD Candidate\, Center for Theoretical Phy
+ sics\, MIT\nStatistical mechanics of classical and quantum computationStat
+ istical physics provides powerful tools to evaluate physical properties of
+  large\, disordered systems. In this talk\, I will discuss how these insig
+ hts can also describe computational properties. In classical computation\,
+  I will show how depth affects feature learning in neural networks. These 
+ results develop a new diagrammatic method for computing partition function
+ s that describe neural networks trained by Langevin dynamics or Bayesian i
+ nference. In quantum computation\, I will describe a theory of average-cas
+ e quantum complexity that addresses how useful quantum computers are for u
+ nstructured problems (e.g.\, unlike factoring) based on spin glass theory.
+  This leads to results previously inaccessible to traditional techniques f
+ rom computer science\, including 1) efficient classical algorithms for qua
+ ntum systems (including SYK) previously thought to admit quantum advantage
+ \, 2) evidence of average-case quantum hardness where complexity theoretic
+  conjectures only predict worst-case (QMA) hardness\, and 3) new perspecti
+ ves on where quantum advantage exists\, accompanied by progress in quantum
+  algorithms.Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -131
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Matthew Shaw: Superconducting Nanowire Single Photon Detector Arra
+ ys for Time-Resolved Imaging and Infrared Detection
+DTSTART;TZID=America/Los_Angeles:20261022T160000
+DTEND;TZID=America/Los_Angeles:20261022T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Oct 22 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Matthew Shaw\, Senior Research Scientist\, Supervisor of the S
+ uperconductive Materials and Devices Group\, JPL\nSuperconducting Nanowire
+  Single Photon Detector Arrays for Time-Resolved Imaging and Infrared Dete
+ ctionSuperconducting Nanowire Single Photon Detectors (SNSPDs) are the mos
+ t advanced detectors available for time-resolved single photon counting fr
+ om the UV to the long-wavelength infrared. Recent advances in nanofabricat
+ ion and multiplexing have enabled the ability to scale to large cameras of
+  SNSPDs\, to create fully digital event-driven single-photon cameras for t
+ ime-resolved imaging. This enables transformative new capabilities in a wi
+ de range of scientific areas\, including quantum computation\, remote sens
+ ing\, biomedical imaging\, deep-space optical communication\, and astronom
+ y. In this talk\, we will summarize recent progress toward megapixel-scale
+  SNSPD cameras\, and the path to scale these cameras up in the future. We 
+ will also discuss recent progress in extending the wavelength range of SNS
+ PDs to far-infrared wavelengths\, including time-resolved single-photon co
+ unting at wavelengths as long as 88 µm\, and integration of devices with 
+ antennas at 25 µm.&nbsp\;Join via Zoom: https://caltech.zoom.us/j/8449701
+ 4003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -134
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jané Kondev: How does a cell know how big it is?
+DTSTART;TZID=America/Los_Angeles:20261029T160000
+DTEND;TZID=America/Los_Angeles:20261029T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Oct 29 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Jané Kondev\, William R. Kenan Jr. Professor of Physics\, Bra
+ ndeis University\nHow does a cell know how big it is?In 1952\, Alan Turing
+  showed that diffusion coupled to chemical reactions can spontaneously gen
+ erate spatial patterns whose wavelength\, of order sqrt(D/k)\, is set by m
+ olecular parameters\, the diffusion constant D and the reaction rate k. Th
+ is intrinsic "ruler" was a key feature of his theory of morphogenesis. Yet
+  many structures inside cells\, famously the nucleus and the mitotic spind
+ le\, follow a different rule: their size is set by the size of the cell th
+ at contains them. A cell must therefore somehow measure its own size. I wi
+ ll describe mathematical models of chemical networks that accomplish this 
+ engineering feat and compare their predictions with quantitative experimen
+ ts. Along the way\, I hope to show that the physicist's approach works in 
+ cell biology as well as anywhere else: sharpen an idea by writing it in th
+ e language of mathematics\, then test the math against quantitative measur
+ ements.Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 844
+  9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -132
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hugh Lippincott: Search for dark matter particle interactions in a
+ n extended nuclear recoil energy window with the LZ experiment
+DTSTART;TZID=America/Los_Angeles:20261105T160000
+DTEND;TZID=America/Los_Angeles:20261105T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Nov  5 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Hugh Lippincott\, Vice Chair for Research\, Infrastructure & F
+ acilities\, Associate Professor\, Physics\, UCSB\nSearch for dark matter p
+ article interactions in an extended nuclear recoil energy window with the 
+ LZ experimentI will report on a search for high-energy nuclear recoils up 
+ to approximately 270keV from the LUX-ZEPLIN (LZ) experiment\, operating at
+  the Sanford Underground Research Facility in Lead\, SD. In a 2.84 tonne-y
+ ear exposure we find a single event consistent with a 248±23(stat)±23(sy
+ s) keV nuclear recoil in a region where background expectations are low. A
+  profile likelihood ratio test disfavors the background-only hypothesis at
+  2.6σ global significance after accounting for the look-elsewhere effect
+ \, reaching a maximum local significance of 3.4σ across the models tested
+ . The models that are consistent with the event come from effective field 
+ theories and inelastic dark matter scenarios. I will describe the design\,
+  operation\, and performance of the LZ experiment\, and walk through the a
+ nalysis\, including the event of interest and the rare backgrounds we char
+ acterized.Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 
+ 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -135
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ray Jayawarhana: Exploring Young Brown Dwarfs Down to Planetary Ma
+ sses
+DTSTART;TZID=America/Los_Angeles:20261112T160000
+DTEND;TZID=America/Los_Angeles:20261112T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Nov 12 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Ray Jayawarhana\, President\; Sonja and William Davidow Presid
+ ential Chair\; Professor of Astronomy\, Caltech\nExploring Young Brown Dwa
+ rfs Down to Planetary MassesFree-floating planetary-mass objects (PMOs) in
+  star-forming regions represent the low end of the stellar initial mass fu
+ nction and overlap in mass with the high end of the exoplanet population. 
+ As such\, they share characteristics with both brown dwarfs and giant plan
+ ets\, and could help advance our understanding of star and planet formatio
+ n. In particular\, for the first time\, the James Webb Space Telescope aff
+ ords the opportunity to search for objects down to the opacity limit for f
+ ragmentation. I will present findings from a series of observational studi
+ es\, spanning from the optical to the mid-infrared using the JWST and the 
+ largest ground-based telescopes\, that shed light on the prevalence and pr
+ operties of PMOs. Our ultra-deep spectroscopic survey of the NGC1333 young
+  star cluster identified PMOs down to ~5 Jupiter masses\, but the paucity 
+ of objects at even lower masses is intriguing. Our search for wide binarie
+ s revealed a young brown dwarf with a planetary-mass companion. We found s
+ ilicate absorption features in the photospheres of two of our targets\, th
+ e first such detections in very young PMOs\, indicating silicate clouds in
+  their cool atmospheres. Other targets showed mid-infrared excess\, as wel
+ l as silicate emission features\, demonstrating the presence of dusty disk
+ s. We also detected emission lines from hydrocarbon molecules in the disks
+  of several targets as well as evidence of ongoing accretion. Moreover\, m
+ ulti-epoch ground-based spectroscopy of one object revealed dramatic chang
+ es in accretion-related emission lines over a timescale of weeks\, indicat
+ ive of an accretion burst –the first time such an event has been seen in
+  a PMO. Our JWST spectroscopy during the burst phase showed clear changes 
+ in the molecular lines compared to quiescence\, including the appearance o
+ f water vapor emission\, the first time that chemical changes due to incre
+ ased accretion are observed in a disk around a substellar object. I will c
+ omment on the implications of these findings and preview on-going investig
+ ations.&nbsp\;Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting 
+ ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -136
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Andrew Strominger: Memory. Soft Theorems and Asymptotic Symmetries
+DTSTART;TZID=America/Los_Angeles:20261119T160000
+DTEND;TZID=America/Los_Angeles:20261119T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Nov 19 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Andrew Strominger\, Gwill E. York Professor of Physics\, Harva
+ rd\nMemory. Soft Theorems and Asymptotic SymmetriesA half-century ago\, it
+  was discovered that the boundary of spacetime at infinity in Einstein's t
+ heory of General Relativity has a very surprisingly rich symmetry structur
+ e. The significance of this discovery is only now beginning to fully unfol
+ d. It leads to the predicted measurement of new "memory effects" at upcomi
+ ng gravitational wave observatories. It also suggests a quantum reconstruc
+ tion of the universe as a hologram projected from infinity. A pedagogical 
+ review of these developments over the last decade will be given.Join via Z
+ oom: https://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -137
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Monika Aidelsburger: Synthetic quantum matter\, atom by atom: digi
+ tally enhanced analog quantum simulation
+DTSTART;TZID=America/Los_Angeles:20261203T160000
+DTEND;TZID=America/Los_Angeles:20261203T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Dec  3 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Monika Aidelsburger\, Professor\, Max Planck Institute of Quan
+ tum Optics and LMU Munich\nSynthetic quantum matter\, atom by atom: digita
+ lly enhanced analog quantum simulationUnderstanding strongly interacting q
+ uantum matter is one of the central challenges of modern physics\, from th
+ e phases of correlated electrons to the real-time dynamics of gauge theori
+ es. For many of these problems the cost of classical computation grows exp
+ onentially with system size. Analog quantum simulators built from ultracol
+ d atoms in optical lattices take a different route. They realize a synthet
+ ic quantum material of several thousand atoms\, in which every atom can be
+  imaged and controlled individually. Their power has so far been limited b
+ y what an analog machine can natively prepare and measure. In this talk I 
+ will show how adding digital control elements lifts this limitation. Local
+  operations between neighboring sites give access to observables that are 
+ invisible to density measurements. We have used them to realize strongly i
+ nteracting Meissner phases in bosonic flux ladders and to characterize the
+ m through the chiral currents that screen an applied magnetic flux\, much 
+ as a superconductor expels a magnetic field. Non-equilibrium protocols are
+  a distinctive feature of programmable simulators: they open new ways of p
+ reparing complex many-body states even when the Hamiltonian at hand does n
+ ot support them as a ground-state phase. We use this to realize a two-dime
+ nsional U(1) lattice gauge theory on more than 3\,000 sites and to prepare
+  a quantum spin liquid\, a highly entangled state without conventional ord
+ er. Using round-trip interferometric protocols\, we extract a characterist
+ ic size of the spin-liquid regions of about 100 lattice sites. I will clos
+ e with an outlook on a fermionic ytterbium platform that extends these ide
+ as toward unifying quantum simulation\, computation\, and precision metrol
+ ogy.Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 844 97
+ 01 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -133
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Monika Schleier-Smith: Entangling Atoms for Quantum Metrology: Fro
+ m Programmable Squeezing to Schrödinger's Cat
+DTSTART;TZID=America/Los_Angeles:20261210T160000
+DTEND;TZID=America/Los_Angeles:20261210T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Dec 10 16:00:00 2026@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Monika Schleier-Smith\, Stanford\nEntangling Atoms for Quantum
+  Metrology: From Programmable Squeezing to Schrödinger's CatEntanglement 
+ offers a resource for improving precision spectroscopy by enhancing sensit
+ ivity to perturbations. A paradigmatic example is the Schrödinger cat sta
+ te\, a superposition of two macroscopically distinct configurations that e
+ nables quantum phase estimation at the fundamental Heisenberg limit. I wil
+ l report on the experimental observation of cat states of the collective d
+ ipole moment in one-dimensional arrays of Rydberg atoms. Remarkably\, thes
+ e macroscopic superposition states emerge naturally under the influence of
+  local dipolar interactions\, thanks to an energetic constraint that prote
+ cts the collective spin coherence. I will also discuss explorations of mul
+ tiparameter sensing in a complementary platform: an array of atomic spin e
+ nsembles within an optical resonator. Here\, photons mediate long-range in
+ teractions that squeeze the quantum noise\, while optical addressing allow
+ s for engineering the graph of correlations. Across platforms\, the same i
+ nteractions that generate entanglement also aid in decoding the interferom
+ etric signal. We demonstrate the benefits of such decoding for achieving r
+ obustness against detection errors and for accessing nonlocal observables 
+ that evade quantum measurement backaction. I will also touch on broader im
+ plications of our advances in controlling long-range interactions and enta
+ nglement for quantum simulation and computation.Join via Zoom: https://cal
+ tech.zoom.us/j/84497014003Meeting ID: 844 9701 4003
+LOCATION:Cahill\, Hameetman Auditorium
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -138
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sean Carroll: Boltzmann Brains and the Quantum Theory of Everythin
+ g
+DTSTART;TZID=America/Los_Angeles:20270107T160000
+DTEND;TZID=America/Los_Angeles:20270107T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Jan  7 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Sean Carroll\, Homewood Professor of Natural Philosophy\, John
+ s Hopkins University\nBoltzmann Brains and the Quantum Theory of Everythin
+ gPhysicists don't spend as much time worrying about Boltzmann Brains as th
+ ey should. The ΛCDM model predicts a future thermal de Sitter phase\, whi
+ ch arguably implies fluctuations into minimal systems that dominate the to
+ tal number of observers in the universe. There is controversy over whether
+  such fluctuations happen - depending on one's views about the foundations
+  of quantum mechanics - and if so\, whether they rule out such cosmologies
+ . I will argue that: (1) they don't happen in infinite-dimensional Hilbert
+  space\; (2) they do happen in finite-dimensional Hilbert space\; (3) they
+  rule out such cosmologies because of cognitive instability\, not because 
+ of mismatch with the data\; and (4) a fine-tuned cyclic cosmology can avoi
+ d the problem.Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting 
+ ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -139
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Liang Fu: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270114T160000
+DTEND;TZID=America/Los_Angeles:20270114T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Jan 14 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Liang Fu\, MIT\nJoin via Zoom: https://caltech.zoom.us/j/84497
+ 014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -140
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Paul Ginsparg: Discovery\, Dysfunction\, and Dystopia
+DTSTART;TZID=America/Los_Angeles:20270121T160000
+DTEND;TZID=America/Los_Angeles:20270121T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Jan 21 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Paul Ginsparg\, Cornell University\nDiscovery\, Dysfunction\, 
+ and DystopiaArtificial intelligence is rapidly reshaping how scientific re
+ search is conceived\, executed\, and communicated.It is not yet clear whet
+ her this shift will usher in a golden age of discovery or an epistemic cri
+ sis.By early 2026\, the latest LLMs and their harnesses had transitioned f
+ rom the "AI slop" era of the preceding three years to a new era in which A
+ I traversal of vast search spaces\, synthesis of cross-disciplinary knowle
+ dge\, and acceleration of modeling can result in genuine research progress
+  and potential breakthroughs.The ease of generating plausible content at s
+ cale\, however\, threatens to overwhelm traditional forms of quality contr
+ ol of the research literature\, and is exacerbated by publish-or-perish in
+ centives and the exuberance of external neophytes.This poses an existentia
+ l threat not only to arXiv\, but to conventional journals in all fields of
+  research.In relatively short order\, we could find ourselves in a world i
+ n which the article is no longer the unit of publication\, and in which hu
+ man researchers can neither compete with nor even fully understand acceler
+ ated AI research output.With core skills atrophied\, academic careers less
+  attractive\, and decreased funding for training purposes\, the human rese
+ arch enterprise may no longer be self-sustaining.Drawing on both quantitat
+ ive and anecdotal data from arXiv over the past few years\, this talk asse
+ sses these trends and extrapolates the near future of our discipline.Join 
+ via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -141
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mikhail (Misha) Ivanov: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270128T160000
+DTEND;TZID=America/Los_Angeles:20270128T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Jan 28 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Mikhail (Misha) Ivanov\, MIT\nJoin via Zoom: https://caltech.z
+ oom.us/j/84497014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -142
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Matt Caplan: Simulating Starquakes
+DTSTART;TZID=America/Los_Angeles:20270204T160000
+DTEND;TZID=America/Los_Angeles:20270204T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium: Robert F. Christy Lecture@Thu Feb  4 16:00:00 2027
+ @physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Matt Caplan\, Illinois State University\nSimulating Starquakes
+ Neutron star crusts are weird. They are fully ionized plasmas of nuclei at
+  densities reaching 10^14 g/cm^3\, but under such high pressure that they 
+ freeze into a crystal solid. The elastic properties of this solid are espe
+ cially important for understanding crust breaking and transients in magnet
+ ar outbursts and starquakes\, but this material cannot break like terrestr
+ ial solids because the high pressure suppresses the formation of fractures
+  and voids. Fortunately\, large scale molecular dynamics simulations make 
+ it possible to study breaking\, plastic flow\, and other behavior beyond l
+ inear elasticity. I will present our new molecular dynamics simulations de
+ monstrating that neutron star crusts likely have very simple elastic-perfe
+ ctly plastic rheology. If perfect crusts experience brittle failure and fl
+ ow plastically before reannealing\, it's possible that neutron star crusts
+  experience 'cycling' with implications for magnetar outbursts.Join via Zo
+ om: https://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -143
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alexander (Sasha) Philippov: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270211T160000
+DTEND;TZID=America/Los_Angeles:20270211T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Feb 11 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Alexander (Sasha) Philippov\, Stanford\nJoin via Zoom: https:/
+ /caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -144
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270218T160000
+DTEND;TZID=America/Los_Angeles:20270218T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Feb 18 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -145
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270225T160000
+DTEND;TZID=America/Los_Angeles:20270225T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Feb 25 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -146
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marilena Loverde: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270304T160000
+DTEND;TZID=America/Los_Angeles:20270304T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Mar  4 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Marilena Loverde\, University of Washington\nJoin via Zoom: ht
+ tps://caltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -147
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270311T160000
+DTEND;TZID=America/Los_Angeles:20270311T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Mar 11 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -148
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270401T160000
+DTEND;TZID=America/Los_Angeles:20270401T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Apr  1 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -149
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Netanel Lindner: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270408T160000
+DTEND;TZID=America/Los_Angeles:20270408T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Apr  8 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Netanel Lindner\, Technion\nJoin via Zoom: https://caltech.zoo
+ m.us/j/84497014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -150
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270415T160000
+DTEND;TZID=America/Los_Angeles:20270415T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Apr 15 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -151
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270422T160000
+DTEND;TZID=America/Los_Angeles:20270422T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Apr 22 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -152
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Seth Putterman: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270429T160000
+DTEND;TZID=America/Los_Angeles:20270429T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu Apr 29 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Seth Putterman\, UCLA\nJoin via Zoom: https://caltech.zoom.us/
+ j/84497014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -153
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brian Metzger: Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270506T160000
+DTEND;TZID=America/Los_Angeles:20270506T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu May  6 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Brian Metzger\, Columbia University\nJoin via Zoom: https://ca
+ ltech.zoom.us/j/84497014003Meeting ID: 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -154
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270513T160000
+DTEND;TZID=America/Los_Angeles:20270513T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu May 13 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -155
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270520T160000
+DTEND;TZID=America/Los_Angeles:20270520T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu May 20 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -156
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physics Colloquium
+DTSTART;TZID=America/Los_Angeles:20270527T160000
+DTEND;TZID=America/Los_Angeles:20270527T170000
+DTSTAMP:20261214T102124Z
+UID:Physics Colloquium@Thu May 27 16:00:00 2027@physics.divisions.caltech.
+ edu
+CATEGORIES:
+DESCRIPTION:Join via Zoom: https://caltech.zoom.us/j/84497014003Meeting ID
+ : 844 9701 4003
+LOCATION:East Bridge 201 (Richard P. Feynman Lecture Hall)
+URL:https://physics.caltech.edu/events/seminar-calendar/physics-colloquium
+ -157
+END:VEVENT
+END:VCALENDAR

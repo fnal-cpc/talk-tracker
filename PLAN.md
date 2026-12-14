@@ -1,6 +1,6 @@
 # talk-tracker — Build Plan
 
-Status: v1.9 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0 and M1 complete; M2: selectors written and live fixtures committed for 20 series; 8 series await a re-capture (4 HTTP 403 on feeds, Stanford, 3 new iCal sources) (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
+Status: v1.9 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0 and M1 complete; M2: live fixtures for 24 series; Michigan Physics and Astronomy blocked by a Cloudflare challenge on events.umich.edu, decision pending (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
 
 ## 0. Resolved decisions (2026-10-06)
 
@@ -394,3 +394,15 @@ M2 live capture (run 2026-11-30 by a group member, window 2026-09-01..12-01):
 - From now on `PLAN.md` in the repository is the only copy of the plan. The copy in the Claude project (`claude/talk-tracker-plan.md`) is a frozen snapshot.
 - The roster for M3/M4 is exported from the "Group Members" doc to `private/group.txt`. `.gitignore` excludes `private/` as a whole, and `tests/test_no_people_data.py` checks that it stays ignored. The fictional rosters in `tests/fixtures/people/` stay tracked for the tests.
 
+### M2 — re-capture (2026-12-14, Claude Code)
+Re-captured 6 of the 8 series for 2026-09-01..12-01; fixtures for 24 series are now committed.
+- **Fermilab JETP and CPC (Indico):** the HTTP 403 of 2026-11-30 did not recur from the Claude Code machine (13 and 7 events). The fetcher sends the same headers as the probe, and the only difference in the request is the `from`/`to`/`order` query, so the refusal was most likely tied to the capturing machine or a temporary block.
+- **Caltech Physics Colloquium and TAPIR:** the whole-calendar feed works, but it is campus-wide (565 events, 1 MB) and titles read "Speaker: Title", so `include_pattern` matched nothing. The listing's series filter gives ids 286 (Physics Colloquium Series) and 250 (TAPIR Seminar Series); `…/seminar-calendar/ical?series=<id>` returns only that series (~80 KB). Filters dropped. 7 and 11 events.
+- **Berkeley Physics (LiveWhale):** without dates the iCal feed lists only upcoming events (1 on 2026-12-14). LiveWhale's `/start_date/…/end_date/…` path segments return the requested window, so past events are retrievable (`keeps_past_events: true`). 9 colloquia.
+- **Stanford Physics (Localist):** the department id sent as `group_id` is honoured (8 events against 2683 unfiltered in the window); the capture is one page.
+- **Michigan Physics and Astronomy:** events.umich.edu now answers iCal, RSS and JSON requests with a Cloudflare "Just a moment…" challenge (HTTP 403). Under §0.7 this is a refusal and is not worked around. Decision pending: another source, or `unsupported`.
+
+Code:
+- `ical` adapter: `ics_url` may contain `{start}` and `{end}` (window's first and last day, end inclusive); `probe` fills them with today −90/+180 days.
+
+Remaining for the M2 exit criterion: the Michigan decision. The `html` series whose pages return 403 (IAS/Princeton ×2, Michigan cosmology) are still `not_configured` and need the same decision.

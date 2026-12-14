@@ -95,11 +95,10 @@ talk-tracker capture --series ID --from D --to D    # record fixtures
 
 ## Where things stand
 
-See the end of PLAN.md §12. At the move to Claude Code (2026-12-14), M2 was open. The
-remaining work:
-- diagnose the HTTP 403 seen during capture on Indico exports (indico.fnal.gov) and
-  events.umich.edu iCal, both of which answered the M1 probe;
-- re-capture Fermilab JETP and CPC, Michigan Physics and Astronomy, Stanford Physics,
-  Caltech Physics and TAPIR, and Berkeley Physics;
-- verify the three guessed iCal URLs (Caltech ×2, Berkeley Physics);
-- check whether Localist honours `department_id` as `group_id` for Stanford.
+See the end of PLAN.md §12. As of 2026-12-14, M2 is open; all 35 series are verified and live
+fixtures exist for 24. Remaining for the M2 exit criterion:
+- decide what to do about events.umich.edu (Michigan Physics and Astronomy), which now
+  answers automated requests with a Cloudflare challenge (§0.7: another source or
+  `unsupported`);
+- the same decision for the `html` series whose pages return 403 (IAS/Princeton ×2,
+  Michigan cosmology), which are still `not_configured`.

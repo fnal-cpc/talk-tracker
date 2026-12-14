@@ -45,6 +45,8 @@ series:
       researchseminars.org (series FERMILABJET, has /ics). Older years (2006-2020) on
       theory.fnal.gov/jetp-seminar/jetp<YEAR>.
       Probe 2026-10-07: Indico export OK (241 events); category events.ics OK (39 events).
+      M2 2026-12-14: the HTTP 403 of the 2026-11-30 capture did not recur from another
+      machine: export OK, 13 events in 2026-09-01..12-01.
   - id: fnal-cpc-seminar
     name: Cosmic Physics Center Seminar
     type: seminar
@@ -60,3 +62,5 @@ series:
       Mondays 2 pm. Schedule maintained on Indico category 1639 (linked from the page).
       Older years on astro.fnal.gov/events/event-archive/seminar-archive-<YEAR>/ (2013-2019).
       Probe 2026-10-07: Indico export OK (55 events).
+      M2 2026-12-14: the HTTP 403 of the 2026-11-30 capture did not recur from another
+      machine: export OK, 7 events in 2026-09-01..12-01.
