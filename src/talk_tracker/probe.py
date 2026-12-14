@@ -23,9 +23,11 @@ import json
 import re
 import urllib.error
 from dataclasses import asdict, dataclass, field
+from datetime import UTC, datetime, timedelta
 from html.parser import HTMLParser
 from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit
 
+from .adapters.ical import expand_window
 from .fetch import Fetcher as _BaseFetcher
 from .fetch import FetchError
 
@@ -384,7 +386,9 @@ def registry_sources(series) -> list[Feed]:
         out.append(Feed("localist", f"{p['base_url']}/api/2/events", "registry"))
     for key, val in p.items():
         if isinstance(val, str) and val.startswith("http") and key.endswith(("ics_url", "rss_url")):
-            out.append(Feed("ical" if key.endswith("ics_url") else "rss", val, f"registry {key}"))
+            now = datetime.now(UTC)
+            url = expand_window(val, now - timedelta(days=90), now + timedelta(days=180))
+            out.append(Feed("ical" if key.endswith("ics_url") else "rss", url, f"registry {key}"))
     return out
 
 

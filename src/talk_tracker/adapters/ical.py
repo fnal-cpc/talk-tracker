@@ -1,7 +1,10 @@
 """iCalendar feeds (.ics): Google Calendar, Indico category .ics, Happening @ Michigan,
 Caltech calendar CMS, WordPress The Events Calendar ``?ical=1``, ...
 
-params: ``ics_url`` (required).
+params: ``ics_url`` (required). It may contain ``{start}`` and ``{end}``, replaced by the
+window's first and last day (``YYYY-MM-DD``, end inclusive), for feeds that otherwise
+list only upcoming events, e.g. LiveWhale
+``/live/ical/events/group/<group>/start_date/{start}/end_date/{end}``.
 """
 
 from __future__ import annotations
@@ -13,7 +16,7 @@ import icalendar
 import recurring_ical_events
 
 from ..models import RawEvent, Series
-from .base import Adapter, clean_text, localize, truncate
+from .base import Adapter, clean_text, day_before, localize, truncate
 
 
 def _text(component, key: str) -> str | None:
@@ -21,12 +24,19 @@ def _text(component, key: str) -> str | None:
     return clean_text(str(value)) if value is not None else None
 
 
+def expand_window(url: str, start: datetime, end: datetime) -> str:
+    """Fill ``{start}``/``{end}`` in a feed URL; ``end`` is exclusive, the result inclusive."""
+    return url.replace("{start}", start.date().isoformat()).replace(
+        "{end}", day_before(end).isoformat()
+    )
+
+
 class IcalAdapter(Adapter):
     name = "ical"
     required_params = ("ics_url",)
 
     def fetch_raw(self, series: Series, start: datetime, end: datetime, tz: ZoneInfo):
-        resp = self.fetcher.get(series.params["ics_url"])
+        resp = self.fetcher.get(expand_window(series.params["ics_url"], start, end))
         if not resp.body.lstrip().startswith(b"BEGIN:VCALENDAR"):
             raise self.error(series, f"not an iCalendar document ({resp.content_type or '?'})")
         return parse_ical(resp.body, series, start, end, tz)

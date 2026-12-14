@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import re
+
 from talk_tracker.models import Series
 from talk_tracker.probe import (
     Feed,
@@ -7,6 +9,7 @@ from talk_tracker.probe import (
     detect,
     gcal_ics_url,
     probe_series,
+    registry_sources,
     render_markdown,
 )
 
@@ -220,3 +223,16 @@ def test_unchecked_overflow_not_suggested():
     r = probe_series(_series(), FakeFetcher(pages))
     assert [f.check for f in r.detection.feeds].count(None) == 3  # overflow, unchecked
     assert r.detection.suggested_adapter == "html"
+
+
+def test_registry_ics_url_window_placeholders_expanded():
+    s = _series(
+        adapter="ical",
+        params={"ics_url": "https://www.example.org/ical/start_date/{start}/end_date/{end}"},
+    )
+    (feed,) = registry_sources(s)
+    assert "{" not in feed.url
+    assert re.fullmatch(
+        r"https://www\.example\.org/ical/start_date/\d{4}-\d\d-\d\d/end_date/\d{4}-\d\d-\d\d",
+        feed.url,
+    )

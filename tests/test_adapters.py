@@ -93,6 +93,14 @@ def test_ical():
     assert "Out of window" not in by_title
 
 
+def test_ical_window_placeholders():
+    template = "https://www.example.org/live/ical/start_date/{start}/end_date/{end}"
+    url = "https://www.example.org/live/ical/start_date/2026-09-01/end_date/2026-12-31"
+    evs, f = run("ical", {"ics_url": template}, {url: (A / "colloquium.ics").read_bytes()})
+    assert f.calls == [url]  # END is exclusive (2027-01-01); the feed's end is inclusive
+    assert evs
+
+
 def test_ical_not_calendar():
     url = "https://www.example.org/c.ics"
     with pytest.raises(AdapterError, match="not an iCalendar"):
