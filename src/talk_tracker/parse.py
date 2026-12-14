@@ -80,7 +80,8 @@ def looks_like_name(text: str) -> bool:
         return False
     if tokens[0] in _PARTICLES or tokens[-1] in _PARTICLES or _INITIAL.match(tokens[-1]):
         return False
-    words = {t.casefold().rstrip(".,") for t in tokens}
+    # initials with a dot ("A.", "I.") are never the article "a" or the pronoun "i"
+    words = {t.casefold().rstrip(",") for t in tokens if not re.fullmatch(r"\w\.", t)}
     if words & _STOP or words & _INSTITUTION:
         return False
     return all(_name_token(t) for t in tokens)

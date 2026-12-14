@@ -77,7 +77,8 @@ class Person:
     surname: str
     #: normalised forms (full and initials) of the person's known collisions
     collisions: frozenset[str]
-    #: normalised names of the collisions as written
+    #: normalised names of the collisions as written that are not also forms of this
+    #: person's own name ("Tim Placeholder" for "Tom Placeholder", but not "T. Placeholder")
     others: frozenset[str]
     affiliations: tuple[str, ...]
 
@@ -97,7 +98,7 @@ class Person:
             initials=v.initials,
             surname=normalize_name(e.name).split()[-1],
             collisions=frozenset(collisions),
-            others=frozenset(norm_text(o) for o in e.not_),
+            others=frozenset(norm_text(o) for o in e.not_) - v.full - v.initials,
             affiliations=tuple(dict.fromkeys(a for a in affs if a)),
         )
 
@@ -158,14 +159,14 @@ class Matcher:
         if not text:
             return None
         norm = norm_text(text)
-        # the field also names a known different person: any match here is ambiguous
-        others_only = any(_contains(norm, o) >= 0 for o in p.others)
+        # the field also names a known different person: a match here is ambiguous
+        ambiguous = any(_contains(norm, o) >= 0 for o in p.others)
         speaker_field = field == "speaker_raw"
         for form in sorted(p.full, key=len, reverse=True):
             if _contains(norm, form) >= 0:
                 conf = Confidence.high if speaker_field else Confidence.medium
                 hit = _Hit(conf, field, text, f"full name in {field}")
-                if others_only:
+                if ambiguous and not (speaker_field and p.plausible(text)):
                     hit = _Hit(Confidence.low, field, text, hit.reason + "; known name collision")
                 return self._collision(p, form, hit, text if speaker_field else None)
         if not speaker_field:
@@ -174,7 +175,7 @@ class Matcher:
             i = _contains(norm, form)
             if i >= 0 and _starts_name(norm, i):
                 aff = p.plausible(text)
-                conf = Confidence.medium if aff and not others_only else Confidence.low
+                conf = Confidence.medium if aff else Confidence.low
                 why = f"initials + surname in {field}" + (f"; affiliation {aff}" if aff else "")
                 return self._collision(p, form, _Hit(conf, field, text, why), text)
         return None

@@ -98,15 +98,16 @@ def test_normalize_name():
 
 def test_variants_middle_initial():
     v = name_variants("Jane Q. Example")
-    assert {"jane q example", "jane example", "example jane"} <= v.full
-    assert v.initials == {"j example", "j q example"}
+    assert {"jane q example", "jane example", "example jane", "example jane q"} <= v.full
+    # initials, including database order ("Example, J.", "Example, J. Q.")
+    assert v.initials == {"j example", "j q example", "example j", "example j q"}
     assert v.surnames == {"example"}
 
 
 def test_variants_initial_first():
     v = name_variants("C. Robin Testcase")
-    assert "robin testcase" in v.full
-    assert {"c testcase", "c r testcase", "r testcase"} == v.initials
+    assert {"robin testcase", "testcase robin", "testcase c robin"} <= v.full
+    assert {"c testcase", "c r testcase", "r testcase", "testcase c", "testcase c r"} == v.initials
 
 
 def test_variants_accents_hyphens():

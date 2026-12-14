@@ -26,6 +26,8 @@ def S(name, aff=None):
         "Rosa Núñez-Ríos",
         "Kim O'Mock",
         "Lin Du",
+        "Lee A. Dummy",
+        "Kim I. Mock",
         "Ana de la Fixture",
         "Maria van der Sample",
         "Júlia Sample I Fixture",

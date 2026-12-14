@@ -156,6 +156,29 @@ def test_collision_named_in_text_downgrades(matcher):
     assert found(matcher, e)["Tom Placeholder"] == (L, "abstract")
 
 
+def test_initials_form_listed_as_collision_still_counts_with_affiliation():
+    # a not: entry that is just the person's own initials form ("J. Example" used by
+    # someone else) is a collision, not a different person: medium with a plausible
+    # affiliation, low without
+    from talk_tracker.models import Roster, RosterEntry
+
+    roster = Roster(
+        entries=[RosterEntry(name="Jane Example", role="member", **{"not": ["J. Example"]})]
+    )
+    m = Matcher(roster)
+    assert found(m, ev(speaker_raw="J. Example (Fermilab)"))["Jane Example"] == (M, "speakers")
+    assert found(m, ev(speaker_raw="J. Example (Example U)"))["Jane Example"] == (L, "speakers")
+    raw_only = ev(speaker_raw="J. EXAMPLE, FERMILAB")  # not parsed: raw-text path
+    assert found(m, raw_only)["Jane Example"] == (M, "speaker_raw")
+
+
+def test_database_order_forms(matcher):
+    hit = found(matcher, ev(speaker_raw="Testcase, C. Robin"))
+    assert hit["C. Robin Testcase"] == (H, "speaker_raw")
+    hit = found(matcher, ev(speaker_raw="Example, J. (Fermilab)"))
+    assert hit["Jane Q. Example"] == (M, "speaker_raw")
+
+
 def test_initials_inside_a_longer_name_do_not_match(matcher):
     # all caps: not parsed as a speaker, so only the raw-text search applies; "j example"
     # occurs inside "ana j example", which is a different person

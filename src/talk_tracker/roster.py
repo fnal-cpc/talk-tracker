@@ -145,6 +145,8 @@ def name_variants(name: str, extra: list[str] | tuple[str, ...] = ()) -> NameVar
         full.add(normalize_name(f"{surname}, {' '.join(spelled)}"))
         # first spelled given name only, dropping further middle names
         full.add(normalize_name(f"{spelled[0]} {surname}"))
+        # database order with every given token: "Testcase, C. Robin", "Example, Jane Q."
+        full.add(normalize_name(f"{surname}, {' '.join(given)}"))
 
     initials: set[str] = set()
     letters = [t[0] for t in given]
@@ -153,6 +155,9 @@ def name_variants(name: str, extra: list[str] | tuple[str, ...] = ()) -> NameVar
     if spelled and _is_initial(given[0]):
         # goes by a middle name: "C. Robin Testcase" -> "R. Testcase"
         initials.add(normalize_name(f"{spelled[0][0]}. {surname}"))
+    # database order: "Example, J." and "Example, J. Q."
+    initials.add(normalize_name(f"{surname}, {letters[0]}."))
+    initials.add(normalize_name(f"{surname}, " + " ".join(f"{c}." for c in letters)))
 
     for v in extra:
         norm = normalize_name(v)
