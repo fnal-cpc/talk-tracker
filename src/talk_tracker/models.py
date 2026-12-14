@@ -283,6 +283,6 @@ class Match(BaseModel):
     person: str
     role: Role
     confidence: Confidence
-    matched_field: Literal["speaker_name", "speaker_raw", "title", "abstract"]
+    matched_field: Literal["speakers", "speaker_raw", "title", "abstract"]
     matched_text: str
     reason: str

@@ -1,8 +1,8 @@
 """Command-line interface (PLAN.md §5.8).
 
 Implemented: ``validate``, ``domains`` (M0); ``list``, ``probe`` (M1); ``scrape``,
-``capture`` (M2). Other commands are registered with their final options and exit with
-status 2 until their milestone lands.
+``capture`` (M2); archive updates in ``scrape`` and ``match`` (M3). Other commands are
+registered with their final options and exit with status 2 until their milestone lands.
 """
 
 from __future__ import annotations
@@ -229,6 +229,39 @@ def cmd_capture(args: argparse.Namespace) -> int:
     return EXIT_OK
 
 
+def cmd_match(args: argparse.Namespace) -> int:
+    """Match archived events against a roster. Prints people data: never commit the output."""
+    from .archive import Archive
+    from .match import Matcher, render_matches
+    from .models import Confidence
+
+    try:
+        reg = load_registry(args.registry)
+        roster = load_roster(args.roster)
+        start = date.fromisoformat(args.date_from) if args.date_from else None
+        end = date.fromisoformat(args.date_to) if args.date_to else None
+    except RegistryError as exc:
+        _err(str(exc))
+        return EXIT_INVALID
+    except (RosterError, OSError) as exc:
+        _err(f"roster INVALID: {exc}")
+        return EXIT_INVALID
+    except ValueError as exc:
+        _err(f"invalid arguments: {exc}")
+        return EXIT_INVALID
+    archive = Archive(args.archive_dir, {i.id: i.timezone for i in reg.institutions})
+    events = list(archive.iter_events(start, end))
+    pairs = Matcher(roster).match(events, Confidence(args.min_confidence))
+    names = {s.id: s.name for _, s in reg.iter_series()}
+    print(render_matches(pairs, names), end="")
+    counts = {c: sum(m.confidence == c for _, m in pairs) for c in Confidence}
+    _err(
+        f"{len(events)} archived event(s) searched; matches: "
+        + ", ".join(f"{n} {c}" for c, n in counts.items())
+    )
+    return EXIT_OK
+
+
 def cmd_pending(args: argparse.Namespace) -> int:
     _err(f"talk-tracker {args.command}: not implemented yet (milestone {_PENDING[args.command]})")
     return EXIT_NOT_IMPLEMENTED
@@ -295,6 +328,16 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--delay", type=float, default=2.0)
     s.add_argument("--out", default="tests/fixtures/live", help="default tests/fixtures/live")
     s.set_defaults(func=cmd_capture)
+
+    s = sub.add_parser(
+        "match", help="match archived talks against a roster (output names people: do not commit)"
+    )
+    s.add_argument("--roster", metavar="PATH", required=True, help="roster file ('-' for stdin)")
+    s.add_argument("--from", dest="date_from", metavar="DATE", help="first event date")
+    s.add_argument("--to", dest="date_to", metavar="DATE", help="exclusive end date")
+    s.add_argument("--archive-dir", default="data/events", help="default data/events")
+    s.add_argument("--min-confidence", choices=["high", "medium", "low"], default="low")
+    s.set_defaults(func=cmd_match)
 
     s = sub.add_parser("report", help="monthly invited-talk report (markdown)")
     s.add_argument("--month", metavar="YYYY-MM", required=True)
