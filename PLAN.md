@@ -1,6 +1,6 @@
 # talk-tracker — Build Plan
 
-Status: v1.8 (2026-11-30) — decisions in §0; M0 and M1 complete; M2: selectors written and live fixtures committed for 20 series; 7 series await a re-capture (4 HTTP 403 on feeds, Stanford, 3 new iCal sources) (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
+Status: v1.9 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0 and M1 complete; M2: selectors written and live fixtures committed for 20 series; 7 series await a re-capture (4 HTTP 403 on feeds, Stanford, 3 new iCal sources) (see §12). Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
 
 ## 0. Resolved decisions (2026-10-06)
 
@@ -272,7 +272,7 @@ For each: identify 2–4 series, the platform, feed URL, whether past events are
 - **Recall evaluation (M4)**: `talk-tracker evaluate --roster PATH --known PATH` compares the archive with a list of known talks supplied at run time (derived from previous monthly reports; not committed), restricted to venues in the registry.
 
 ## 9. Operations
-- **Development here (Claude workspace):** live fetching only for domains on the account's network allowlist; otherwise fixtures. Code is delivered as a git bundle and pushed to `fnal-cpc/talk-tracker` by a human.
+- **Development with Claude Code (from 2026-12-14):** Claude Code runs in a local checkout with normal network access, so it runs `probe`, `capture` and `scrape` itself. Project conventions for it are in `CLAUDE.md`; shared permission rules are in `.claude/settings.json` (network commands, pushes and PR actions ask first; force-push is denied). Until then (M0–M2) development ran in a Claude workspace without access to the sites, and code was delivered as git bundles.
 - **Development locally / Actions:** no allowlist; full live runs.
 - **Secrets:** none required (no LLM adapter; no authenticated Indico).
 - **Etiquette:** low request rates, robots.txt respected (public calendar feeds excepted, §0.8), weekly cadence; no scraping of login-protected pages; no user-agent spoofing (§0.7).
@@ -388,4 +388,9 @@ M2 live capture (run 2026-11-30 by a group member, window 2026-09-01..12-01):
   - Berkeley Physics: the LiveWhale listing is rendered by JavaScript. Moved to the LiveWhale iCal feed of the Physics group, unverified.
 - html adapter additions: per-field regex `patterns`, ISO date-time fields (`time@datetime`), `{year}`/`{month}` URL templates, `default_time`; timezone words (PT, US/Central) are ignored when parsing dates.
 - Remaining for the M2 exit criterion: re-capture Fermilab ×2, Michigan ×2, Stanford, Caltech ×2 and Berkeley Physics after the 403 diagnosis.
+
+### Move to Claude Code (2026-12-14)
+- `ce6c8d4` pushed to `m2-adapters`. Added `CLAUDE.md` (rules from §0, workflow, registry and fixture conventions, open M2 items) and `.claude/settings.json` (shared permission rules). `.gitignore` excludes `.claude/settings.local.json` and `CLAUDE.local.md`.
+- From now on `PLAN.md` in the repository is the only copy of the plan. The copy in the Claude project (`claude/talk-tracker-plan.md`) is a frozen snapshot.
+- The roster for M3/M4 is exported from the "Group Members" project doc to a file outside the repository.
 
