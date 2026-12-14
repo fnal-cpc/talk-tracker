@@ -130,6 +130,15 @@ class RawEvent(BaseModel):
         return v
 
 
+class Speaker(BaseModel):
+    """One person giving a talk, as parsed from a listing (``parse.py``)."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    name: str
+    affiliation: str | None = None
+
+
 ABSTRACT_MAX = 2000
 
 
