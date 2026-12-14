@@ -1,0 +1,1794 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UC Berkeley//NONSGML v1.0//EN
+X-WR-CALNAME:UC Berkeley Events
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZNAME:PDT
+DTSTART:20260308T100000
+RDATE:20260308T100000
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:STANDARD
+TZNAME:PST
+DTSTART:20261101T090000
+RDATE:20261101T090000
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20260914T143000
+DTEND;TZID=America/Los_Angeles:20260914T153000
+LOCATION:McCone Hall 141
+SUMMARY:Condensed Matter Seminar with Eli Yablonovitch: Can Physics Exped
+ ite Artificial Intelligence?
+DESCRIPTION:Can Physics Expedite Artificial Intelligence?  Abstract: Arti
+ ficial Intelligence (AI) requires intensive optimization calculations\, w
+ hich now demands nuclear power for the data centers. Logic functions\, st
+ orage\, and data communications each consume ~1pJ/bit\, about 6 orders of
+  magnitude higher than the Landauer Limit. This gives rise to 25MW in a D
+ ata Center versus the 25Watts of the human brain. This 6 order of magnitu
+ de shortfall is owing to the transistor being a flawed switch. Overcoming
+  this shortfall should be deemed a "Grand Challenge of Condensed Matter P
+ hysics". New approaches are beginning to emerge in the context of Artific
+ ial Intelligence.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Can Physics Expedite Artificial I
+ ntelligence?</strong><br /><br />  Abstract: Artificial Intelligence (AI)
+  requires intensive optimization calculations\, which now demands nuclear
+  power for the data centers. Logic functions\, storage\, and data communi
+ cations each consume ~1pJ/bit\, about 6 orders of magnitude higher than t
+ he Landauer Limit. This gives rise to 25MW in a Data Center versus the 25
+ Watts of the human brain. This 6 order of magnitude shortfall is owing to
+  the transistor being a flawed switch. Overcoming this shortfall should b
+ e deemed a "Grand Challenge of Condensed Matter Physics". New approaches 
+ are beginning to emerge in the context of Artificial Intelligence.</p>
+UID:20260914T213000Z-327783@events.berkeley.edu
+DTSTAMP:20260824T165320Z
+URL:https://events.berkeley.edu/physics/event/327783-condensed-matter-sem
+ inar-with-eli-yablonovitch-can-ph
+CATEGORIES:Lectures
+LAST-MODIFIED:20260908T232738Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,831,1024/15318_yablonovitch-scaled-e1624518467505-8
+ 31x1024.rev.1788311831.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:327783
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,831\,1024/15318_yablonovitch-scaled-e1
+ 624518467505-831x1024.rev.1788311831.jpg
+X-LIVEWHALE-IMAGE-CAPTION:Eli Yablonovitch
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20260914T161500
+DTEND;TZID=America/Los_Angeles:20260914T171500
+LOCATION:Lecture Hall #1\, Physics North
+SUMMARY:Physics Colloquium with Aaron Manalaysay: Who ordered that? An an
+ omalous event in the LUX-ZEPLIN dark matter search
+DESCRIPTION:Who ordered that? An anomalous event in the LUX-ZEPLIN dark m
+ atter search  The LUX-ZEPLIN experiment (LZ) employs the world's most sen
+ sitive detector looking for dark matter in the form of Weakly Interacting
+  Massive Particles (WIMPs). Seven tonnes of ultra-pure liquid xenon (LXe)
+  are instrumented to detect scintillation and ionization signals from inc
+ oming particles\, along with two veto detectors to tag background signals
+ . Though typical WIMP searches focus on low-energy interactions of O(10 k
+ eV)\, there are viable\, generic models in which these low-energy scatter
+ s are suppressed\, leaving higher energy O(&gt\;=100 keV) recoils as the 
+ dominant signal from a WIMP scatter. Additionally\, background rates are 
+ greatly reduced at these high energies. Analyzing 220 live days of data\,
+  we observe one event that is consistent with a 250 keV nuclear recoil\, 
+ in significant tension with our background models. I will discuss these r
+ ecent results\, what we have learned so far\, and what we plan to do goin
+ g forward.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Who ordered that? An anomalous ev
+ ent in the LUX-ZEPLIN dark matter search</strong></p><p>  The LUX-ZEPLIN 
+ experiment (LZ) employs the world's most sensitive detector looking for d
+ ark matter in the form of Weakly Interacting Massive Particles (WIMPs). S
+ even tonnes of ultra-pure liquid xenon (LXe) are instrumented to detect s
+ cintillation and ionization signals from incoming particles\, along with 
+ two veto detectors to tag background signals. Though typical WIMP searche
+ s focus on low-energy interactions of O(10 keV)\, there are viable\, gene
+ ric models in which these low-energy scatters are suppressed\, leaving hi
+ gher energy O(&gt\;=100 keV) recoils as the dominant signal from a WIMP s
+ catter. Additionally\, background rates are greatly reduced at these high
+  energies. Analyzing 220 live days of data\, we observe one event that is
+  consistent with a 250 keV nuclear recoil\, in significant tension with o
+ ur background models. I will discuss these recent results\, what we have 
+ learned so far\, and what we plan to do going forward.</p>
+UID:20260914T231500Z-323804@events.berkeley.edu
+DTSTAMP:20260630T173119Z
+URL:https://events.berkeley.edu/physics/event/323804-physics-colloquium-w
+ ith-aaron-manalaysay-who-ordered-
+CATEGORIES:Lectures
+LAST-MODIFIED:20260911T210058Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/68,42,762,736/15427_Screenshot_2026-09-09_at_2.33.37PM_
+ 3.rev.1788989684.png
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:323804
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/68\,42\,762\,736/15427_Screenshot_2026-09-09
+ _at_2.33.37PM_3.rev.1788989684.png
+X-LIVEWHALE-IMAGE-CAPTION:Aaron Manalaysay
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20260921T143000
+DTEND;TZID=America/Los_Angeles:20260921T153000
+LOCATION:McCone Hall 141
+SUMMARY:Condensed Matter Seminar with Niclas Heinsdorf: Topological super
+ conductivity in altermagnet-superconductor heterostructures
+DESCRIPTION:Topological superconductivity in altermagnet-superconductor h
+ eterostructures  Altermagnets are a class of materials that possess a uni
+ que combination of magnetic and spatial symmetries. Despite having zero n
+ et magnetic moment due to fully compensated antiferromagnetic order\, the
+  hallmark feature of an altermagnet is nonrelativistic spin splitting in 
+ the electronic bands—a characteristic typically associated with ferroma
+ gnets. While their band structures are theoretically well understood\, al
+ termagnetic fluctuations and the formation of the corresponding instabili
+ ties remain largely unexplored. We establish a correspondence between the
+  quantum metric in the normal phase and the altermagnetic spin splitting 
+ of the ordered phase\, and show that the quantum metric favors altermagne
+ tism.  Further\, we show that altermagnets naturally tend toward p-wave s
+ uperconductivity\, and show how it can be induced by proximitizing an alt
+ ermagnet with a conventional superconductor. We propose a heterostructure
+  that interfaces altermagnetic monolayer V2Se2O with a conventional s-wav
+ e superconductor. Starting from an ab-initio description of V2Se2O\, we c
+ onstruct a low-energy model of its spin-split Fermi surface and study the
+  superconducting instability of the coupled stack. We find that the momen
+ tum-dependent exchange splitting of the altermagnet strongly favors equal
+ -spin pairing and converts the proximity-induced order into a fully gappe
+ d p-wave state. Over a broad range of interface parameters\, the resultin
+ g Bogoliubov–de Gennes bands carry a nonzero Chern number\, and slab sp
+ ectra exhibit chiral Majorana edge modes traversing the bulk gap. We furt
+ her quantify the inverse proximity effect and show how the induced gap ev
+ olves across a finite multilayer stack\, providing practical guidance for
+  interface fabrication and experimental detection.  Lastly\, we discuss h
+ ow superconducting altermagnets can be used to generate and transport per
+ sistent\, spin-polarized supercurrents\, which we dub "spin-current dynam
+ o effect".  References:  1. Liudeng\, M.\, Patel\, H.\, Franz\, M.\, Hein
+ sdorf\, N. (2026): Topological superconductivity in an altermagnet-superc
+ onductor heterostructure. In: arXiv:2609.13408  2. Heinsdorf\, N.\, Franz
+ \, M. (2026): Proximitizing altermagnets with conventional superconductor
+ s. In: Physical Review B\, 113(2)\, L020501 p.  3. Monkman\, K.\, Weng\, 
+ J.\, Heinsdorf\, N.\, Nocera\, A.\, Barlas\, Y.\, Franz\, M. (2026): Pers
+ istent spin currents in superconducting altermagnets. In: Physical Review
+  X\, 16(1)\, 011057 p.  4. Heinsdorf\, N. (2025): Altermagnetic Instabili
+ ties from Quantum Geometry. In: Physical Review B\, 111(17)\, 174407
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Topological superconductivity in 
+ altermagnet-superconductor heterostructures</strong></p><p>  Altermagnets
+  are a class of materials that possess a unique combination of magnetic a
+ nd spatial symmetries. Despite having zero net magnetic moment due to ful
+ ly compensated antiferromagnetic order\, the hallmark feature of an alter
+ magnet is nonrelativistic spin splitting in the electronic bands—a char
+ acteristic typically associated with ferromagnets. While their band struc
+ tures are theoretically well understood\, altermagnetic fluctuations and 
+ the formation of the corresponding instabilities remain largely unexplore
+ d. We establish a correspondence between the quantum metric in the normal
+  phase and the altermagnetic spin splitting of the ordered phase\, and sh
+ ow that the quantum metric favors altermagnetism.</p><p>  Further\, we sh
+ ow that altermagnets naturally tend toward p-wave superconductivity\, and
+  show how it can be induced by proximitizing an altermagnet with a conven
+ tional superconductor. We propose a heterostructure that interfaces alter
+ magnetic monolayer V2Se2O with a conventional s-wave superconductor. Star
+ ting from an ab-initio description of V2Se2O\, we construct a low-energy 
+ model of its spin-split Fermi surface and study the superconducting insta
+ bility of the coupled stack. We find that the momentum-dependent exchange
+  splitting of the altermagnet strongly favors equal-spin pairing and conv
+ erts the proximity-induced order into a fully gapped p-wave state. Over a
+  broad range of interface parameters\, the resulting Bogoliubov–de Genn
+ es bands carry a nonzero Chern number\, and slab spectra exhibit chiral M
+ ajorana edge modes traversing the bulk gap. We further quantify the inver
+ se proximity effect and show how the induced gap evolves across a finite 
+ multilayer stack\, providing practical guidance for interface fabrication
+  and experimental detection.</p><p>  Lastly\, we discuss how superconduct
+ ing altermagnets can be used to generate and transport persistent\, spin-
+ polarized supercurrents\, which we dub "spin-current dynamo effect".</p><
+ p>  References:</p><p>  1. Liudeng\, M.\, Patel\, H.\, Franz\, M.\, Heins
+ dorf\, N. (2026): Topological superconductivity in an altermagnet-superco
+ nductor heterostructure. In: arXiv:2609.13408</p><p>  2. Heinsdorf\, N.\,
+  Franz\, M. (2026): Proximitizing altermagnets with conventional supercon
+ ductors. In: Physical Review B\, 113(2)\, L020501 p.</p><p>  3. Monkman\,
+  K.\, Weng\, J.\, Heinsdorf\, N.\, Nocera\, A.\, Barlas\, Y.\, Franz\, M.
+  (2026): Persistent spin currents in superconducting altermagnets. In: Ph
+ ysical Review X\, 16(1)\, 011057 p.</p><p>  4. Heinsdorf\, N. (2025): Alt
+ ermagnetic Instabilities from Quantum Geometry. In: Physical Review B\, 1
+ 11(17)\, 174407</p>
+UID:20260921T213000Z-331153@events.berkeley.edu
+DTSTAMP:20260915T151151Z
+URL:https://events.berkeley.edu/physics/event/331153-condensed-matter-sem
+ inar-with-niclas-heinsdorf-topolo
+CATEGORIES:Lectures
+LAST-MODIFIED:20260915T233130Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,256,256/15545_citations.rev.1789510957.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:331153
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,256\,256/15545_citations.rev.178951095
+ 7.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20260921T161500
+DTEND;TZID=America/Los_Angeles:20260921T171500
+LOCATION:Lecture Hall #1\, Physics North
+SUMMARY:Physics Colloquium with Hartmut Haeffner: Observing indistinguish
+ ability of mutually separated particles
+DESCRIPTION:Observing indistinguishability of mutually separated particle
+ s  The quantum statistics theorem states that the wavefunction of two ind
+ istinguishable particles must be symmetrized. As a result\, the phase acq
+ uired upon exchanging the particles is restricted to either 0 or π. Alth
+ ough this theorem has profound implications for the structure of nature�
+ �most notably for the stability of atoms and nuclei—its consequences ar
+ e typically observed only indirectly\, for example through the Pauli excl
+ usion principle. Moreover\, the bosonic or fermionic character of indisti
+ nguishable particles usually becomes relevant only at atomic scales or wh
+ en their wavefunctions significantly overlap.  In contrast\, ions confine
+ d in an ion trap are always separated by several micrometers due to their
+  mutual Coulomb repulsion. This macroscopic separation naturally invites 
+ the interpretation of the ions as distinguishable particles. In this cont
+ ext\, I will discuss the conditions under which the wavefunction of two t
+ rapped ions must nevertheless be symmetrized. Specifically\, I discuss ex
+ periments that directly reveal a well-defined exchange phase by interferi
+ ng a two-ion string with itself after a π rotation.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Observing indistinguishability of
+  mutually separated particles</strong></p><p>  The quantum statistics the
+ orem states that the wavefunction of two indistinguishable particles must
+  be symmetrized. As a result\, the phase acquired upon exchanging the par
+ ticles is restricted to either 0 or π. Although this theorem has profoun
+ d implications for the structure of nature—most notably for the stabili
+ ty of atoms and nuclei—its consequences are typically observed only ind
+ irectly\, for example through the Pauli exclusion principle. Moreover\, t
+ he bosonic or fermionic character of indistinguishable particles usually 
+ becomes relevant only at atomic scales or when their wavefunctions signif
+ icantly overlap.</p><p>  In contrast\, ions confined in an ion trap are a
+ lways separated by several micrometers due to their mutual Coulomb repuls
+ ion. This macroscopic separation naturally invites the interpretation of 
+ the ions as distinguishable particles. In this context\, I will discuss t
+ he conditions under which the wavefunction of two trapped ions must never
+ theless be symmetrized. Specifically\, I discuss experiments that directl
+ y reveal a well-defined exchange phase by interfering a two-ion string wi
+ th itself after a π rotation.</p>
+UID:20260921T231500Z-324259@events.berkeley.edu
+DTSTAMP:20260709T172212Z
+URL:https://events.berkeley.edu/physics/event/324259-physics-colloquium-w
+ ith-hartmut-haeffner-observing-in
+CATEGORIES:Lectures
+LAST-MODIFIED:20260916T184951Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,480,640/15320_images-1.rev.1788312084.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:324259
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,480\,640/15320_images-1.rev.1788312084
+ .jpg
+X-LIVEWHALE-IMAGE-CAPTION:Hartmut Haeffner
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20260928T143000
+DTEND;TZID=America/Los_Angeles:20260928T153000
+LOCATION:McCone Hall 141
+SUMMARY:Condensed Matter Seminar with Evyatar Tulipman: Bad metallicity i
+ n the semi-quantum regime of the Hubbard model
+DESCRIPTION:Bad metallicity in the semi-quantum regime of the Hubbard mod
+ el  Bad metals exhibit approximately T-linear dc resistivity beyond the I
+ offe–Regel limit. That this behavior occurs in systems with radically d
+ ifferent ground states suggests it is a generic manifestation of strong l
+ ocal correlations. We test this hypothesis in the infinite-U Hubbard mode
+ l with small hole densities using exact diagonalization to compute thermo
+ dynamic and transport properties of finite clusters. Upon cooling\, we fi
+ nd an intermediate temperature range\, an electronic analogue of the "sem
+ i-quantum regime" of liquid helium\, in which quantum effects produce a r
+ oughly T-independent compressibility\, yet the resistivity is T-linear an
+ d exceeds the Ioffe–Regel limit.  Entry into this regime is accompanied
+  by the formation of quasi-local ferromagnetic "spin cages" around doped 
+ holes\, regions that facilitate local quantum motion embedded in a fluctu
+ ating spin background\, analogous to the transient crystalline cages thou
+ ght to control incoherent transport in semi-quantum liquid helium.  Remar
+ kably\, despite the simplicity of the model\, the bad metal behavior foun
+ d here resembles that seen in various material platforms.  Speaker Bio: D
+ r. Evyatar Tulipman is a GLAM Postdoctoral Fellow and Zuckerman STEM Fell
+ ow at Stanford University. He received his Ph.D. in Physics from the Weiz
+ mann Institute of Science. His research combines analytical theory and nu
+ merical simulations to study anomalous transport in strongly correlated e
+ lectronic systems\, with a particular interest in high-temperature superc
+ onductors.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Bad metallicity in the semi-quant
+ um regime of the Hubbard model</strong></p><p>  Bad metals exhibit approx
+ imately <em>T</em>-linear dc resistivity beyond the Ioffe–Regel limit. 
+ That this behavior occurs in systems with radically different ground stat
+ es suggests it is a generic manifestation of strong local correlations. W
+ e test this hypothesis in the infinite-<em>U</em> Hubbard model with smal
+ l hole densities using exact diagonalization to compute thermodynamic and
+  transport properties of finite clusters. Upon cooling\, we find an inter
+ mediate temperature range\, an electronic analogue of the "semi-quantum r
+ egime" of liquid helium\, in which quantum effects produce a roughly <em>
+ T</em>-independent compressibility\, yet the resistivity is <em>T</em>-li
+ near and exceeds the Ioffe–Regel limit.</p><p>  Entry into this regime 
+ is accompanied by the formation of quasi-local ferromagnetic "spin cages"
+  around doped holes\, regions that facilitate local quantum motion embedd
+ ed in a fluctuating spin background\, analogous to the transient crystall
+ ine cages thought to control incoherent transport in semi-quantum liquid 
+ helium.</p><p>  Remarkably\, despite the simplicity of the model\, the ba
+ d metal behavior found here resembles that seen in various material platf
+ orms.</p><p>  Speaker Bio: Dr. Evyatar Tulipman is a GLAM Postdoctoral Fe
+ llow and Zuckerman STEM Fellow at Stanford University. He received his Ph
+ .D. in Physics from the Weizmann Institute of Science. His research combi
+ nes analytical theory and numerical simulations to study anomalous transp
+ ort in strongly correlated electronic systems\, with a particular interes
+ t in high-temperature superconductors.</p>
+UID:20260928T213000Z-332291@events.berkeley.edu
+DTSTAMP:20260922T143231Z
+URL:https://events.berkeley.edu/physics/event/332291-condensed-matter-sem
+ inar-with-evyatar-tulipman-bad-me
+CATEGORIES:Lectures
+LAST-MODIFIED:20260922T234253Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,784,784/15622_Evyatar_Tulipman_3.rev.1790114305.png
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:332291
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,784\,784/15622_Evyatar_Tulipman_3.rev.
+ 1790114305.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20260928T161500
+DTEND;TZID=America/Los_Angeles:20260928T171500
+LOCATION:Lecture Hall #1\, Physics North
+SUMMARY:Physics Colloquium with Chiara Salemi: Tuning in to axion dark ma
+ tter: how we search for an "invisible" particle with powerful magnets and
+  quantum sensors
+DESCRIPTION:Tuning in to axion dark matter: how we search for an "invisib
+ le" particle with powerful magnets and quantum sensors  Axions are one of
+  the most compelling answers to the question of what makes up the majorit
+ y of the matter in the universe: the dark matter. Detecting axion dark ma
+ tter is a challenge\, due to the particle's theorized tiny coupling to vi
+ sible matter and its very low\, unknown mass. To reach sensitivity to the
+  best-motivated axion models\, we are addressing these challenges with in
+ novative experimental techniques and new technologies\, working to increa
+ se signal strength as well as beat down the noise. Here I will discuss th
+ e work we are doing at Berkeley\, developing technologies to enable futur
+ e\, large-scale detectors as well as building intermediate-scale experime
+ nts with unprecedented sensitivity.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Tuning in to axion dark matter: h
+ ow we search for an "invisible" particle with powerful magnets and quantu
+ m sensors</strong></p><p>  Axions are one of the most compelling answers 
+ to the question of what makes up the majority of the matter in the univer
+ se: the dark matter. Detecting axion dark matter is a challenge\, due to 
+ the particle's theorized tiny coupling to visible matter and its very low
+ \, unknown mass. To reach sensitivity to the best-motivated axion models\
+ , we are addressing these challenges with innovative experimental techniq
+ ues and new technologies\, working to increase signal strength as well as
+  beat down the noise. Here I will discuss the work we are doing at Berkel
+ ey\, developing technologies to enable future\, large-scale detectors as 
+ well as building intermediate-scale experiments with unprecedented sensit
+ ivity.</p>
+UID:20260928T231500Z-324260@events.berkeley.edu
+DTSTAMP:20260709T172524Z
+URL:https://events.berkeley.edu/physics/event/324260-physics-colloquium-w
+ ith-chiara-salemi-tuning-in-to-ax
+CATEGORIES:Lectures
+LAST-MODIFIED:20260922T221814Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,768,768/15321_salemi_chiara.rev.1788312164.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:324260
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,768\,768/15321_salemi_chiara.rev.17883
+ 12164.jpg
+X-LIVEWHALE-IMAGE-CAPTION:Chiara Salemi
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261005T143000
+DTEND;TZID=America/Los_Angeles:20261005T153000
+LOCATION:McCone Hall 141
+SUMMARY:Condensed Matter Seminar with Johannes Lischner: Controlling the 
+ interaction of light with nanomaterials: from twisted multilayers to plas
+ monic nanoparticles
+DESCRIPTION:Controlling the interaction of light with nanomaterials: from
+  twisted multilayers to plasmonic nanoparticles  Nanoscale materials exhi
+ bit fascinating light-matter interactions: in twisted multilayers\, bound
+  electron-hole pairs called excitons are trapped by the moiré superlatti
+ ce potential and in metallic nanoparticles collective charge density osci
+ llations called localized surface plasmons give rise to enormous light ab
+ sorption cross-sections which can be harnessed in optoelectronic devices.
+  In my talk\, I will describe how these phenomena can be understood and c
+ ontrolled using atomistic quantum-mechanical modelling approaches. First\
+ , I will describe the optical signatures of charged defects in two-dimens
+ ional semiconductors. Then\, I will discuss quadrupolar excitons in twist
+ ed trilayer materials. Finally\, the generation of highly energetic elect
+ rons and holes (also known as hot carriers) from the decay of localized s
+ urface plasmons in metallic nanoparticles will be analyzed.&#160\;  &#160
+ \;  Speaker Bio: Johannes is a Professor in Theory and Simulation of Mate
+ rials in the Department of Materials at Imperial College London. He is al
+ so the Director of the MSc in Advanced Material Science and Engineering a
+ nd Imperial's director of the Thomas Young Centre for Theory and Simulati
+ on of Materials and Molecules. He obtained a Ph.D. in Physics from Cornel
+ l University in 2010. Before joining Imperial in 2014 as a Royal Society 
+ University Research Fellow\, he was a postdoctoral researcher at UC Berke
+ ley and Lawrence Berkeley National Lab.  His research is focused on elect
+ ronic excitations in complex materials. Recently\, his group has develope
+ d novel methods to model excited states in twisted bilayers of two-dimens
+ ional materials\, such as twisted bilayer graphene and twisted homo- and 
+ heterobilayers of transition metal dichalcogenides. Other areas of intere
+ st include hot carrier generation in nanoplasmonic materials and simulati
+ ng core and valence electron spectroscopies via the GW and GW cumulant ap
+ proach or the Delta-SCF method.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Controlling the interaction of li
+ ght with nanomaterials: from twisted multilayers to plasmonic nanoparticl
+ es</strong></p><p>  Nanoscale materials exhibit fascinating light-matter 
+ interactions: in twisted multilayers\, bound electron-hole pairs called e
+ xcitons are trapped by the moiré superlattice potential and in metallic 
+ nanoparticles collective charge density oscillations called localized sur
+ face plasmons give rise to enormous light absorption cross-sections which
+  can be harnessed in optoelectronic devices. In my talk\, I will describe
+  how these phenomena can be understood and controlled using atomistic qua
+ ntum-mechanical modelling approaches. First\, I will describe the optical
+  signatures of charged defects in two-dimensional semiconductors. Then\, 
+ I will discuss quadrupolar excitons in twisted trilayer materials. Finall
+ y\, the generation of highly energetic electrons and holes (also known as
+  hot carriers) from the decay of localized surface plasmons in metallic n
+ anoparticles will be analyzed.&#160\;</p><p>  &#160\;</p><p>  Speaker Bio
+ : Johannes is a Professor in Theory and Simulation of Materials in the De
+ partment of Materials at Imperial College London. He is also the Director
+  of the MSc in Advanced Material Science and Engineering and Imperial's d
+ irector of the Thomas Young Centre for Theory and Simulation of Materials
+  and Molecules. He obtained a Ph.D. in Physics from Cornell University in
+  2010. Before joining Imperial in 2014 as a Royal Society University Rese
+ arch Fellow\, he was a postdoctoral researcher at UC Berkeley and Lawrenc
+ e Berkeley National Lab.</p><p>  His research is focused on electronic ex
+ citations in complex materials. Recently\, his group has developed novel 
+ methods to model excited states in twisted bilayers of two-dimensional ma
+ terials\, such as twisted bilayer graphene and twisted homo- and heterobi
+ layers of transition metal dichalcogenides. Other areas of interest inclu
+ de hot carrier generation in nanoplasmonic materials and simulating core 
+ and valence electron spectroscopies via the GW and GW cumulant approach o
+ r the Delta-SCF method.</p>
+UID:20261005T213000Z-331173@events.berkeley.edu
+DTSTAMP:20260915T162720Z
+URL:https://events.berkeley.edu/physics/event/331173-condensed-matter-sem
+ inar-with-johannes-lischner-contr
+CATEGORIES:Lectures
+LAST-MODIFIED:20260922T213231Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,180,180/15550_thumbnail.rev.1789514972.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:331173
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,180\,180/15550_thumbnail.rev.178951497
+ 2.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261005T161500
+DTEND;TZID=America/Los_Angeles:20261005T171500
+LOCATION:Lecture Hall #1\, Physics North
+SUMMARY:Physics Colloquium with Derek Jackson Kimball: New twists in sear
+ ches for exotic fields with spin-dependent sensors
+DESCRIPTION:New twists in searches for exotic fields with spin-dependent 
+ sensors  Nature has provided many hints that our best current theoretical
+  models of the universe are missing important constituents. These undisco
+ vered constituents could include exotic ultralight bosons such as axions.
+  Many well-motivated theories predict that such fields interact with the 
+ intrinsic spins of ordinary particles\, producing extremely feeble torque
+ s that might be detected with sensitive spin-based quantum sensors.  Some
+  of the most distinctive (and possibly largest) signals may originate fro
+ m astrophysical sources. The Global Network of Optical Magnetometers for 
+ Exotic Physics Searches (GNOME) is a worldwide array of time-synchronized
+ \, magnetically shielded spin sensors designed to identify correlated sig
+ nals from exotic fields of astrophysical origin. GNOME is now being upgra
+ ded from atomic magnetometers to noble-gas comagnetometers\, which suppre
+ ss magnetic-field noise and significantly improve sensitivity to exotic i
+ nteractions with nuclear spins.  The newest search targets for GNOME are 
+ signals from black hole scalar sirens. If ultralight spin-0 bosonic field
+ s exist\, spinning black holes can grow surrounding clouds of these scala
+ rs via superradiance. If the scalars interact with one another\, the blac
+ k holes can continually emit scalar waves. Summed over the expected hundr
+ eds of millions of isolated black holes in the Milky Way\, these sources 
+ could produce a persistent signal up to two orders of magnitude larger th
+ an conservative expectations for bosonic fields created in the early univ
+ erse. Detecting a black hole scalar siren signal would simultaneously rev
+ eal the existence of exotic scalar fields and illuminate the otherwise hi
+ dden population of isolated black holes in our galaxy.  Finally\, our res
+ earch group is developing a novel type of spin-dependent sensor: a levita
+ ted ferromagnetic gyroscope (LFG). This mesoscopic object combines strong
+ ly correlated spins\, mechanical isolation\, and controllable quantum dyn
+ amics\, offering a promising route toward even more sensitive measurement
+ s of exotic spin-dependent interactions.  &#160\;  Speaker Bio:  Derek F.
+  Jackson Kimball's research uses techniques of experimental atomic physic
+ s for precision tests of the fundamental laws of physics. In particular\,
+  his research focuses on searches for exotic interactions that may have a
+  connection to dark matter.  Prof. Jackson Kimball is the Scientific Coor
+ dinator of two international collaborations using atomic magnetometers an
+ d nuclear magnetic resonance to search for interactions of ultralight bos
+ onic dark matter fields with nuclear spins: the Global Network of Optical
+  Magnetometers for Exotic physics searches (GNOME) and the Cosmic Axion S
+ pin Precession Experiment (CASPEr). Prof. Jackson Kimball also works on t
+ he Search for Non-Interacting Particles Experimental Hunt (SNIPE Hunt)\, 
+ a multi-institution collaboration that uses magnetometers located in quie
+ t magnetic environments to search for oscillating magnetic fields arising
+  from the conversion of ultralight bosonic dark matter (axions and hidden
+  photons) into photons. Another experimental focus is the development of 
+ a levitated ferromagnetic gyroscope (LFG)\, a new type of spin-dependent 
+ sensor.  Prof. Jackson Kimball was awarded his Ph.D. in 2005 from the Uni
+ versity of California at Berkeley under the mentorship of Prof. Dmitry Bu
+ dker. Afterwards\, he joined the faculty of California State University �
+ �� East Bay where he has mentored over 90 undergraduate students in his r
+ esearch laboratory and has published three books and over 100 research pa
+ pers. Three of his students have been awarded NSF Graduate Research Fello
+ wships.  Prof. Jackson Kimball was the 2020-21 Chair of the American Phys
+ ical Society (APS) Topical Group on Precision Measurements and Fundamenta
+ l Constants (GPMFC)\, chaired the 2023 Atomic Physics Gordon Conference\,
+  is the 2027 chair of the APS Apker Award Committee for undergraduate res
+ earch in physics\, and is presently serving as Secretary-Treasurer of APS
+ 's Division on Atomic\, Molecular\, and Optical Physics (DAMOP).  He was 
+ named California State University – East Bay's Outstanding Professor in
+  2012\, elected a fellow of the American Physical Society in 2018\, recei
+ ved the Spitzer Distinguished Science Faculty Award in 2019\, and in 2022
+  won the American Physical Society's Prize for Faculty Research at an Und
+ ergraduate Institution.
+X-ALT-DESC;FMTTYPE=text/html:<p class="p1"><strong>New twists in searches
+  for exotic fields with spin-dependent sensors</strong></p><p class="p1">
+   Nature has provided many hints that our best current theoretical models
+  of the universe are missing important constituents. These undiscovered c
+ onstituents could include exotic ultralight bosons such as axions. Many w
+ ell-motivated theories predict that such fields interact with the intrins
+ ic spins of ordinary particles\, producing extremely feeble torques that 
+ might be detected with sensitive spin-based quantum sensors.</p><p class=
+ "p1">  Some of the most distinctive (and possibly largest) signals may or
+ iginate from astrophysical sources. The Global Network of Optical Magneto
+ meters for Exotic Physics Searches (GNOME) is a worldwide array of time-s
+ ynchronized\, magnetically shielded spin sensors designed to identify cor
+ related signals from exotic fields of astrophysical origin. GNOME is now 
+ being upgraded from atomic magnetometers to <i>noble-gas comagnetometers<
+ /i>\, which suppress magnetic-field noise and significantly improve sensi
+ tivity to exotic interactions with nuclear spins.</p><p class="p1">  The 
+ newest search targets for GNOME are signals from <i>black hole scalar sir
+ ens</i>. If ultralight spin-0 bosonic fields exist\, spinning black holes
+  can grow surrounding clouds of these scalars via superradiance. If the s
+ calars interact with one another\, the black holes can continually emit s
+ calar waves. Summed over the expected hundreds of millions of isolated bl
+ ack holes in the Milky Way\, these sources could produce a persistent sig
+ nal up to two orders of magnitude larger than conservative expectations f
+ or bosonic fields created in the early universe. Detecting a black hole s
+ calar siren signal would simultaneously reveal the existence of exotic sc
+ alar fields <i>and</i> illuminate the otherwise hidden population of isol
+ ated black holes in our galaxy.</p><p class="p1">  Finally\, our research
+  group is developing a novel type of spin-dependent sensor: a <i>levitate
+ d ferromagnetic gyroscope (LFG)</i>. This mesoscopic object combines stro
+ ngly correlated spins\, mechanical isolation\, and controllable quantum d
+ ynamics\, offering a promising route toward even more sensitive measureme
+ nts of exotic spin-dependent interactions.</p><p class="p2">  &#160\;</p>
+ <p class="p1">  Speaker Bio:</p><p>  Derek F. Jackson Kimball's research 
+ uses techniques of experimental atomic physics for precision tests of the
+  fundamental laws of physics. In particular\, his research focuses on sea
+ rches for exotic interactions that may have a connection to dark matter.<
+ /p><p>  Prof. Jackson Kimball is the Scientific Coordinator of two intern
+ ational collaborations using atomic magnetometers and nuclear magnetic re
+ sonance to search for interactions of ultralight bosonic dark matter fiel
+ ds with nuclear spins: the Global Network of Optical Magnetometers for Ex
+ otic physics searches (GNOME) and the Cosmic Axion Spin Precession Experi
+ ment (CASPEr). Prof. Jackson Kimball also works on the Search for Non-Int
+ eracting Particles Experimental Hunt (SNIPE Hunt)\, a multi-institution c
+ ollaboration that uses magnetometers located in quiet magnetic environmen
+ ts to search for oscillating magnetic fields arising from the conversion 
+ of ultralight bosonic dark matter (axions and hidden photons) into photon
+ s. Another experimental focus is the development of a levitated ferromagn
+ etic gyroscope (LFG)\, a new type of spin-dependent sensor.</p><p>  Prof.
+  Jackson Kimball was awarded his Ph.D. in 2005 from the University of Cal
+ ifornia at Berkeley under the mentorship of Prof. Dmitry Budker. Afterwar
+ ds\, he joined the faculty of California State University – East Bay wh
+ ere he has mentored over 90 undergraduate students in his research labora
+ tory and has published three books and over 100 research papers. Three of
+  his students have been awarded NSF Graduate Research Fellowships.</p><p>
+   Prof. Jackson Kimball was the 2020-21 Chair of the American Physical So
+ ciety (APS) Topical Group on Precision Measurements and Fundamental Const
+ ants (GPMFC)\, chaired the 2023 Atomic Physics Gordon Conference\, is the
+  2027 chair of the APS Apker Award Committee for undergraduate research i
+ n physics\, and is presently serving as Secretary-Treasurer of APS's Divi
+ sion on Atomic\, Molecular\, and Optical Physics (DAMOP).</p><p>  He was 
+ named California State University – East Bay's Outstanding Professor in
+  2012\, elected a fellow of the American Physical Society in 2018\, recei
+ ved the Spitzer Distinguished Science Faculty Award in 2019\, and in 2022
+  won the American Physical Society's Prize for Faculty Research at an Und
+ ergraduate Institution.</p>
+UID:20261005T231500Z-323089@events.berkeley.edu
+DTSTAMP:20260609T162635Z
+URL:https://events.berkeley.edu/physics/event/323089-physics-colloquium-w
+ ith-derek-jackson-kimball-new-twi
+CATEGORIES:Lectures
+LAST-MODIFIED:20260922T221755Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,300,350/15323_kimball-facultyresearchprize-2022.rev
+ .1788312272.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:323089
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,300\,350/15323_kimball-facultyresearch
+ prize-2022.rev.1788312272.jpg
+X-LIVEWHALE-IMAGE-CAPTION:Derek Jackson Kimball
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261012T143000
+DTEND;TZID=America/Los_Angeles:20261012T153000
+LOCATION:McCone Hall 141
+SUMMARY:Condensed Matter Seminar with Alfred Q.R. Baron: Investigation of
+  Mesoscale Liquid Dynamics via sub-meV Resolution Inelastic X-Ray Scatter
+ ing
+DESCRIPTION:Investigation of Mesoscale Liquid Dynamics via sub-meV Resolu
+ tion Inelastic X-Ray Scattering  The dynamic structure factor\, S(q\, w)\
+ , of liquids undergoes dramatic changes as q increases: the classic Rayle
+ igh-Brillouin triplet is overcome by viscous relaxations\, which then dom
+ inate the spectral lineshape\, preserve the acoustic mode to higher q and
+  give it both a higher sound velocity and narrower linewidth. However\, i
+ t is difficult to measure this region as light scattering does not reach 
+ high enough q and neutron scattering does not reach low enough q. We have
+  developed inelastic x-ray scattering with world-leading resolution to pr
+ obe this mesoscale region. We will present results from water\, explainin
+ g a decades-old controversy\, and then isolating several components of th
+ e viscous relaxation using a modal decomposition of a generalized Langevi
+ n model. This is a step toward a consistent approach to mesoscale liquid 
+ dynamics\, including the determination of the time and length scales of v
+ iscous relaxation processes.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Investigation of Mesoscale Liquid
+  Dynamics via sub-meV Resolution Inelastic X-Ray Scattering</strong></p><
+ p>  The dynamic structure factor\, S(q\, w)\, of liquids undergoes dramat
+ ic changes as q increases: the classic Rayleigh-Brillouin triplet is over
+ come by viscous relaxations\, which then dominate the spectral lineshape\
+ , preserve the acoustic mode to higher q and give it both a higher sound 
+ velocity and narrower linewidth. However\, it is difficult to measure thi
+ s region as light scattering does not reach high enough q and neutron sca
+ ttering does not reach low enough q. We have developed inelastic x-ray sc
+ attering with world-leading resolution to probe this mesoscale region. We
+  will present results from water\, explaining a decades-old controversy\,
+  and then isolating several components of the viscous relaxation using a 
+ modal decomposition of a generalized Langevin model. This is a step towar
+ d a consistent approach to mesoscale liquid dynamics\, including the dete
+ rmination of the time and length scales of viscous relaxation processes.<
+ /p>
+UID:20261012T213000Z-329866@events.berkeley.edu
+DTSTAMP:20260908T142754Z
+URL:https://events.berkeley.edu/physics/event/329866-condensed-matter-sem
+ inar-with-alfred-qr-baron-investi
+CATEGORIES:Lectures
+LAST-MODIFIED:20260930T002225Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,120,160/15410_alfred_q_r_baron_200923.rev.178890588
+ 5.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:329866
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,120\,160/15410_alfred_q_r_baron_200923
+ .rev.1788905885.jpg
+X-LIVEWHALE-IMAGE-CAPTION:<span data-sheets-root="1">Alfred Q.R. Baron</s
+ pan>
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261012T161500
+DTEND;TZID=America/Los_Angeles:20261012T171500
+LOCATION:Lecture Hall #1\, Physics North
+SUMMARY:Physics Colloquium with Haichen Wang: Where Will the Higgs Boson 
+ Take Us?
+DESCRIPTION:Where Will the Higgs Boson Take Us?  The Higgs boson is a fas
+ cinating particle that is connected to many of the outstanding mysteries 
+ of the universe. The Large Hadron Collider has now produced more than 50 
+ million Higgs bosons\, allowing us to study it in unprecedented detail an
+ d to use it as a tool to search for physics beyond the Standard Model.  I
+ n this talk\, I will discuss some of the latest progress in Higgs physics
+ \, including novel measurements that exploit fundamental principles of qu
+ antum mechanics to test the Higgs boson's interactions and search for sig
+ ns of new physics. I will also discuss how new technologies are extending
+  our reach in Higgs physics and shaping what may become possible in the f
+ uture.  Speaker Bio: Haichen Wang is an experimental particle physicist. 
+ He received his PhD from the University of Wisconsin–Madison\, where\, 
+ as a graduate student on the ATLAS experiment at CERN\, he contributed to
+  the discovery of the Higgs boson. Since then\, his research has focused 
+ on exploring fundamental physics at the Large Hadron Collider\, developin
+ g new detector instrumentation\, and applying machine learning and artifi
+ cial intelligence to particle physics. He joined the UC Berkeley Physics 
+ Department in 2019 and was promoted to Associate Professor in 2024. He is
+  also a Faculty Scientist in the Physics Division at Lawrence Berkeley Na
+ tional Laboratory.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Where Will the Higgs Boson Take U
+ s?</strong></p><p>  The Higgs boson is a fascinating particle that is con
+ nected to many of the outstanding mysteries of the universe. The Large Ha
+ dron Collider has now produced more than 50 million Higgs bosons\, allowi
+ ng us to study it in unprecedented detail and to use it as a tool to sear
+ ch for physics beyond the Standard Model.</p><p>  In this talk\, I will d
+ iscuss some of the latest progress in Higgs physics\, including novel mea
+ surements that exploit fundamental principles of quantum mechanics to tes
+ t the Higgs boson's interactions and search for signs of new physics. I w
+ ill also discuss how new technologies are extending our reach in Higgs ph
+ ysics and shaping what may become possible in the future.</p><p>  Speaker
+  Bio: Haichen Wang is an experimental particle physicist. He received his
+  PhD from the University of Wisconsin–Madison\, where\, as a graduate s
+ tudent on the ATLAS experiment at CERN\, he contributed to the discovery 
+ of the Higgs boson. Since then\, his research has focused on exploring fu
+ ndamental physics at the Large Hadron Collider\, developing new detector 
+ instrumentation\, and applying machine learning and artificial intelligen
+ ce to particle physics. He joined the UC Berkeley Physics Department in 2
+ 019 and was promoted to Associate Professor in 2024. He is also a Faculty
+  Scientist in the Physics Division at Lawrence Berkeley National Laborato
+ ry.</p>
+UID:20261012T231500Z-323090@events.berkeley.edu
+DTSTAMP:20260609T163203Z
+URL:https://events.berkeley.edu/physics/event/323090-physics-colloquium-w
+ ith-haichen-wang-where-will-the-h
+CATEGORIES:Lectures
+LAST-MODIFIED:20261006T221935Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,181,181/15324_Wang_Haichen.rev.1788312364.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:323090
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,181\,181/15324_Wang_Haichen.rev.178831
+ 2364.jpg
+X-LIVEWHALE-IMAGE-CAPTION:Haichen Wang
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261014T161000
+DTEND;TZID=America/Los_Angeles:20261014T171000
+LOCATION:Alumni House\, UC Berkeley
+SUMMARY:Time as Space
+DESCRIPTION:This lecture is part of the Howison Lectures in Philosophy se
+ ries hosted by the Graduate Division.  About this Lecture  Augustine says
+ \, in Book 11 of his Confessions: "What then is time? If no one asks me\,
+  I know: if I wish to explain it to him who asks\, I know not." He never 
+ says anything like that about space. Nobody ever says anything like that 
+ about space. And (indeed) the thought that there is something infinitely 
+ deeper and more mysterious about the question of time than there is about
+  the question of space is all over the place in the history of western ph
+ ilosophy.  And all of this suggests that an understanding of time as spac
+ e\, or as somehow reducible to space\, or as somehow emerging from space\
+ , might represent a significant advance in our understanding of the world
+ . And I want to argue here that an offhand remark at the end of an old pa
+ per by D. C. Williams – a remark that gestures in the direction of a fa
+ r more radical and less familiar version of what is often referred to as 
+ the "spatialization" of time in the modern physical project – contains 
+ the kernel of an understanding like that.About David Z. AlbertDavid Z Alb
+ ert is the Fredrick E. Woodbridge Professor of Philosophy at Columbia Uni
+ versity in New York City. He has written extensively on various issues at
+  the foundations of physics – particularly on the foundations of quantu
+ m mechanics and the direction of time. He received his Ph.D. in theoretic
+ al physics from the Rockefeller University in 1981\, and his books includ
+ e Quantum Mechanics and Experience\, Time and Chance\, After Physics\, an
+ d A Guess at the Riddle. He is currently at work on a book about relation
+ alism.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>This lecture is part of the Howis
+ on Lectures in Philosophy series hosted by the Graduate Division.<br /><b
+ r />  About this Lecture</strong></p><p><br />  Augustine says\, in Book 
+ 11 of his <em>Confessions</em>: "What then is time? If no one asks me\, I
+  know: if I wish to explain it to him who asks\, I know not." He never sa
+ ys anything like that about space. <i>Nobody</i> ever says anything like 
+ that about space. And (indeed) the thought that there is something infini
+ tely deeper and more mysterious about the question of time than there is 
+ about the question of space is all over the place in the history of weste
+ rn philosophy.</p><p>  And all of this suggests that an understanding of 
+ time <i>as</i> space\, or as somehow <i>reducible</i> to space\, or as so
+ mehow <i>emerging</i> from space\, might represent a significant advance 
+ in our understanding of the world. And I want to argue here that an offha
+ nd remark at the end of an old paper by D. C. Williams – a remark that 
+ gestures in the direction of a far more radical and less familiar version
+  of what is often referred to as the "spatialization" of time in the mode
+ rn physical project – contains the kernel of an understanding like that
+ .<br /><br /><strong>About David Z. Albert</strong><br /><br /><strong>Da
+ vid Z Albert</strong> is the Fredrick E. Woodbridge Professor of Philosop
+ hy at Columbia University in New York City. He has written extensively on
+  various issues at the foundations of physics – particularly on the fou
+ ndations of quantum mechanics and the direction of time. He received his 
+ Ph.D. in theoretical physics from the Rockefeller University in 1981\, an
+ d his books include <i>Quantum Mechanics and Experience</i>\, <i>Time and
+  Chance</i>\, <i>After Physics</i>\, and <i>A Guess at the Riddle</i>. He
+  is currently at work on a book about relationalism.<br /><br /></p>
+UID:20261014T231000Z-329101@events.berkeley.edu
+DTSTAMP:20260901T161634Z
+URL:https://events.berkeley.edu/live/events/328461-time-as-space
+CATEGORIES:Academic,Lectures
+LAST-MODIFIED:20260910T144226Z
+ATTACH:https://events.berkeley.edu/live/image/gid/103/width/80/height/80/
+ crop/1/src_region/0,0,3200,2400/15161_David_Albert2.JPG
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:329101
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/103/width/80
+ /height/80/crop/1/src_region/0\,0\,3200\,2400/15161_David_Albert2.JPG
+X-LIVEWHALE-IMAGE-CAPTION:David Z. Albert\, Frederick E. Woodbridge Profe
+ ssor of Philosophy\, Columbia University
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261019T143000
+DTEND;TZID=America/Los_Angeles:20261019T153000
+LOCATION:McCone Hall 141
+SUMMARY:CANCELLED: Condensed Matter Seminar with Alexander Weber-Bargioni
+ : Atomically Engineering Potential Landscapes: From Defect Emitters towar
+ ds Entangled Quasiparticles
+DESCRIPTION:Atomically Engineering Potential Landscapes: From Defect Emit
+ ters towards Entangled Quasiparticles  Defects are often perceived as imp
+ erfections\, but in the realm of two-dimensional (2D) materials\, they ca
+ n be precisely engineered to create and control entirely new quantum phen
+ omena. We hypothesize that achieving atomic-scale control over heterostru
+ cture design allows us to define the potential landscape for electrons at
+  their native length scale\, thereby dictating the symmetry of the potent
+ ial and the resulting electronic interactions. This precise tailoring of 
+ the potential offers a critical mechanism for steering the behavior of em
+ ergent quasiparticles—such as excitons\, polaritons\, or more exotic sp
+ ecies such as Tomonaga-Luttinger liquids—which arise from collective in
+ teractions in solids.  To validate this approach\, we leverage 2D\, 1D an
+ d 0-D heterostructures\, combined with advanced scanning probe microscopy
+  techniques\, to directly probe and manipulate these excitations. In this
+  talk\, I will detail our work on point defects in materials like MoSe 2 
+ and WS 2 \, demonstrating how these can be engineered into quantum emitte
+ rs capable of single-photon emission. Using photo-assisted Scanning Tunne
+ ling Microscopy (photo-STM) and high-throughput theoretical modeling\, we
+  have identified and experimentally validated substitutional defects (e.g
+ .\, C\, Co\, Yb substituting sulfur atoms in WS 2 ) that function as atom
+ ically precise two-level systems\, analogous to color centers. This level
+  of control\, creating atomically identical quantum emitters have direct 
+ implications on technological advances in terms of next generation quantu
+ m sensors and potential entangled photon sources\, as well as exploring f
+ undamental properties of many body quantum systems. To achieve this contr
+ ol and to directly map the emission on the atomic scale and start deciphe
+ ring the interaction of these quantum emitters with their surrounding req
+ uired substantial development of THz Scanning Tunneling Microscopy\, gate
+  assisted Scanning Tunneling Luminescence eventually coupled to quantum o
+ ptics detection schemes and novel hyperspectral electronic structure mapp
+ ing techniques which I will mention as well. Ultimately\, we are able to 
+ create excitons with atomic precision and hence correlate unambiguously s
+ urface morphology\, electronic structure and optical emission properties 
+ with atomic precision. This approach we recently leveraged to visualize t
+ he emission from Moire structures at its native length scale together wit
+ h Feng Wang.  Building on these achievements\, I will outline the next fr
+ ontier which is understanding the theoretical and experimental strategies
+  required to understand the decoherence pathways affecting individual emi
+ tters\, devise methods to coherently couple atomically identical defects\
+ , and assess the technological impact of creating entangled color centers
+ . Ultimately\, I argue that controlling quantum effects in matter on the 
+ length scale of individual quantum states is one of several catalysts to 
+ start thinking about quantum engineering as its own distinct discipline.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Atomically Engineering Potential 
+ Landscapes: From Defect Emitters towards Entangled Quasiparticles</strong
+ ></p><p>  Defects are often perceived as imperfections\, but in the realm
+  of two-dimensional (2D) materials\, they can be precisely engineered to 
+ create and control entirely new quantum phenomena. We hypothesize that ac
+ hieving atomic-scale control over heterostructure design allows us to def
+ ine the potential landscape for electrons at their native length scale\, 
+ thereby dictating the symmetry of the potential and the resulting electro
+ nic interactions. This precise tailoring of the potential offers a critic
+ al mechanism for steering the behavior of emergent quasiparticles—such 
+ as excitons\, polaritons\, or more exotic species such as Tomonaga-Luttin
+ ger liquids—which arise from collective interactions in solids.</p><p><
+ br />  To validate this approach\, we leverage 2D\, 1D and 0-D heterostru
+ ctures\, combined with advanced scanning probe microscopy techniques\, to
+  directly probe and manipulate these excitations. In this talk\, I will d
+ etail our work on point defects in materials like MoSe <sub>2</sub> and W
+ S <sub>2</sub> \, demonstrating how these can be engineered into quantum 
+ emitters capable of single-photon emission. Using photo-assisted Scanning
+  Tunneling Microscopy (photo-STM) and high-throughput theoretical modelin
+ g\, we have identified and experimentally validated substitutional defect
+ s (e.g.\, C\, Co\, Yb substituting sulfur atoms in WS <sub>2</sub> ) that
+  function as atomically precise two-level systems\, analogous to color ce
+ nters. This level of control\, creating atomically identical quantum emit
+ ters have direct implications on technological advances in terms of next 
+ generation quantum sensors and potential entangled photon sources\, as we
+ ll as exploring fundamental properties of many body quantum systems. To a
+ chieve this control and to directly map the emission on the atomic scale 
+ and start deciphering the interaction of these quantum emitters with thei
+ r surrounding required substantial development of THz Scanning Tunneling 
+ Microscopy\, gate assisted Scanning Tunneling Luminescence eventually cou
+ pled to quantum optics detection schemes and novel hyperspectral electron
+ ic structure mapping techniques which I will mention as well. Ultimately\
+ , we are able to create excitons with atomic precision and hence correlat
+ e unambiguously surface morphology\, electronic structure and optical emi
+ ssion properties with atomic precision. This approach we recently leverag
+ ed to visualize the emission from Moire structures at its native length s
+ cale together with Feng Wang.</p><p><br />  Building on these achievement
+ s\, I will outline the next frontier which is understanding the theoretic
+ al and experimental strategies required to understand the decoherence pat
+ hways affecting individual emitters\, devise methods to coherently couple
+  atomically identical defects\, and assess the technological impact of cr
+ eating entangled color centers. Ultimately\, I argue that controlling qua
+ ntum effects in matter on the length scale of individual quantum states i
+ s one of several catalysts to start thinking about quantum engineering as
+  its own distinct discipline.</p>
+UID:20261019T213000Z-335075@events.berkeley.edu
+DTSTAMP:20261014T122605Z
+URL:https://events.berkeley.edu/physics/event/335075-cancelled-condensed-
+ matter-seminar-with-alexander-web
+CATEGORIES:Lectures
+LAST-MODIFIED:20261019T214315Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,350,451/15886_WeberBargioni_350x450.rev.1792006398.
+ jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:335075
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,350\,451/15886_WeberBargioni_350x450.r
+ ev.1792006398.jpg
+X-LIVEWHALE-IMAGE-CAPTION:Alex Weber-Bargioni\, Staff Scientist\, LBNL
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261019T161500
+DTEND;TZID=America/Los_Angeles:20261019T171500
+LOCATION:Lecture Hall #1\, Physics North
+SUMMARY:Physics Colloquium with Long Ju: Turning the Simplest to The Most
+  Exotic: Quantum Emergence in A Piece of Carbon
+DESCRIPTION:Turning the Simplest to The Most Exotic: Quantum Emergence in
+  A Piece of Carbon  Condensed matter physics aims to explore and understa
+ nd various quantum phenomena that emerge from the interactions between nu
+ clei and electrons. Through synthesizing and investigating various crysta
+ ls\, this constructionism approach has led to the discovery of many amazi
+ ng phenomena\, especially when the principles of electron correlation and
+  topology play important roles. The settings of such conventional crystal
+ s are often very complicated\, hindering extracting the essential ingredi
+ ents and underlying mechanisms.  In this talk\, I will show our efforts o
+ n establishing a new paradigm\, based on a material known as rhombohedral
+  graphene\, which is part of natural graphite. Rhombohedral graphene has 
+ the simplest chemistry and structure\, yet can be controlled by a set of 
+ experimental knobs to exhibit many intriguing phenomena in condensed matt
+ er physics. These include chiral superconductor\, novel electron crystals
+ \, and fractional quantum anomalous Hall effect. I will show their constr
+ uction\, phenomena\, and implications for quantum many-body physics and a
+ pplications. In the end\, I will discuss new opportunities to be explored
+  in this new paradigm.  Speaker Bio: Long Ju joined the MIT Physics Depar
+ tment as an assistant professor in 2019 and is tenured recently. He recei
+ ved his B.S. in Physics in 2009 from Tsinghua University\, China\, and hi
+ s Ph.D. in Physics in 2015 from the University of California\, Berkeley. 
+ He then moved to Cornell University\, where he was a Kavli postdoctoral f
+ ellow until December 2018. He is recently elected as a fellow of APS.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Turning the Simplest to The Most 
+ Exotic: Quantum Emergence in A Piece of Carbon</strong></p><p>  Condensed
+  matter physics aims to explore and understand various quantum phenomena 
+ that emerge from the interactions between nuclei and electrons. Through s
+ ynthesizing and investigating various crystals\, this constructionism app
+ roach has led to the discovery of many amazing phenomena\, especially whe
+ n the principles of electron correlation and topology play important role
+ s. The settings of such conventional crystals are often very complicated\
+ , hindering extracting the essential ingredients and underlying mechanism
+ s.</p><p>  In this talk\, I will show our efforts on establishing a new p
+ aradigm\, based on a material known as rhombohedral graphene\, which is p
+ art of natural graphite. Rhombohedral graphene has the simplest chemistry
+  and structure\, yet can be controlled by a set of experimental knobs to 
+ exhibit many intriguing phenomena in condensed matter physics. These incl
+ ude chiral superconductor\, novel electron crystals\, and fractional quan
+ tum anomalous Hall effect. I will show their construction\, phenomena\, a
+ nd implications for quantum many-body physics and applications. In the en
+ d\, I will discuss new opportunities to be explored in this new paradigm.
+ </p><p>  Speaker Bio: Long Ju joined the MIT Physics Department as an ass
+ istant professor in 2019 and is tenured recently. He received his B.S. in
+  Physics in 2009 from Tsinghua University\, China\, and his Ph.D. in Phys
+ ics in 2015 from the University of California\, Berkeley. He then moved t
+ o Cornell University\, where he was a Kavli postdoctoral fellow until Dec
+ ember 2018. He is recently elected as a fellow of APS.</p>
+UID:20261019T231500Z-323091@events.berkeley.edu
+DTSTAMP:20260609T163343Z
+URL:https://events.berkeley.edu/physics/event/323091-physics-colloquium-w
+ ith-long-ju-turning-the-simplest-
+CATEGORIES:Lectures
+LAST-MODIFIED:20261007T220444Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,65,446,512/15519_images.rev.1789501277.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:323091
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,65\,446\,512/15519_images.rev.1789501277.
+ jpg
+X-LIVEWHALE-IMAGE-CAPTION:Long Ju\, Associate Professor of Physics\, MIT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261026T143000
+DTEND;TZID=America/Los_Angeles:20261026T153000
+LOCATION:McCone Hall 141
+SUMMARY:Condensed Matter Seminar with Archana Raja: Quantum Materials in 
+ the Age of AI: From 2D Heterostructures to Agentic Discovery
+DESCRIPTION:Quantum Materials in the Age of AI: From 2D Heterostructures 
+ to Agentic Discovery  Understanding and controlling quantum phases of mat
+ ter is one of the central challenges of condensed matter physics. In this
+  talk\, I will describe how our group uses this challenge as a unifying t
+ hread to connect experiment\, theory\, and artificial intelligence\, with
+  topological van der Waals materials as our primary arena.  I will begin 
+ with the experimental foundation. Two-dimensional van der Waals heterostr
+ uctures\, assembled by stacking crystals without the constraints of conve
+ ntional epitaxy\, are an ideal arena for isolating and tuning quantum phe
+ nomena by design. I will highlight isotope-controlled topological switchi
+ ng in HfTe5\, where substituting isotopes alters the quantum zero-point l
+ attice fluctuations sufficiently to drive the material across a topologic
+ al phase boundary. This work\, in collaboration with Luis Jauregui\, Joel
+  Moore\, and a broad team of theorists and experimentalists\, demonstrate
+ s that isotopic substitution can serve as a clean\, disorder-free knob fo
+ r exploring topological phase diagrams\, and it underscores how tightly c
+ oupled experiment and theory must be to interpret such subtle quantum eff
+ ects.  This brings me to the question motivating the second part of the t
+ alk: given how difficult it is to find and characterize materials near to
+ pological phase boundaries\, how do we do it more systematically? I will 
+ introduce LEAP (Low-Energy\, AI-Informed Phase Transitions)\, a Universit
+ y of California AI Science at Scale initiative that coordinates theory\, 
+ experiment\, and simulation in an AI-accelerated loop targeting topologic
+ al materials for energy-efficient electronics. Within this framework\, I 
+ will present Struct-R1\, an agentic system that navigates the materials s
+ tructure space by coordinating measurements of varying fidelity within ph
+ ysics-grounded reasoning loops\, and LEAP-Bench (Chen\, Liu\, Jeong et al
+ .\, ICLR 2027\, under review)\, a benchmark that evaluates whether AI age
+ nts can reason from raw experimental data to defensible scientific conclu
+ sions\, a capability essential for deploying AI co-scientists in real lab
+ oratory settings.Speaker Bio: Dr. Archana Raja is a Staff Scientist at th
+ e Molecular Foundry\, and a faculty member at the Kavli Energy NanoScienc
+ e Institute\, Lawrence Berkeley National Laboratory. Her research focuses
+  on how energy\, charge\, and information can be manipulated in nanoscale
+  quantum materials and their heterostructures for device functionality. U
+ sing multimodal photon- and electron-based characterization techniques\, 
+ she bridges fundamental understanding of optoelectronic phenomena from th
+ e application scale to the atomic scale. She is the recipient of the Berk
+ eley Lab Director's Award for Exceptional Early Scientific Career Achieve
+ ment\, the Kavli ENSI Heising-Simons Junior Fellowship\, the Blanche R. a
+ nd David Kasindorf Fellowship in Physical Chemistry at Columbia Universit
+ y\, and the Institute Silver Medal at the Indian Institute of Technology 
+ Bombay.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Quantum Materials in the Age of A
+ I: From 2D Heterostructures to Agentic Discovery</strong></p><p>  Underst
+ anding and controlling quantum phases of matter is one of the central cha
+ llenges of condensed matter physics. In this talk\, I will describe how o
+ ur group uses this challenge as a unifying thread to connect experiment\,
+  theory\, and artificial intelligence\, with topological van der Waals ma
+ terials as our primary arena.</p><p>  I will begin with the experimental 
+ foundation. Two-dimensional van der Waals heterostructures\, assembled by
+  stacking crystals without the constraints of conventional epitaxy\, are 
+ an ideal arena for isolating and tuning quantum phenomena by design. I wi
+ ll highlight isotope-controlled topological switching in HfTe5\, where su
+ bstituting isotopes alters the quantum zero-point lattice fluctuations su
+ fficiently to drive the material across a topological phase boundary. Thi
+ s work\, in collaboration with Luis Jauregui\, Joel Moore\, and a broad t
+ eam of theorists and experimentalists\, demonstrates that isotopic substi
+ tution can serve as a clean\, disorder-free knob for exploring topologica
+ l phase diagrams\, and it underscores how tightly coupled experiment and 
+ theory must be to interpret such subtle quantum effects.</p><p>  This bri
+ ngs me to the question motivating the second part of the talk: given how 
+ difficult it is to find and characterize materials near topological phase
+  boundaries\, how do we do it more systematically? I will introduce LEAP 
+ (Low-Energy\, AI-Informed Phase Transitions)\, a University of California
+  AI Science at Scale initiative that coordinates theory\, experiment\, an
+ d simulation in an AI-accelerated loop targeting topological materials fo
+ r energy-efficient electronics. Within this framework\, I will present St
+ ruct-R1\, an agentic system that navigates the materials structure space 
+ by coordinating measurements of varying fidelity within physics-grounded 
+ reasoning loops\, and LEAP-Bench (Chen\, Liu\, Jeong et al.\, ICLR 2027\,
+  under review)\, a benchmark that evaluates whether AI agents can reason 
+ from raw experimental data to defensible scientific conclusions\, a capab
+ ility essential for deploying AI co-scientists in real laboratory setting
+ s.</p><p><span data-sheets-root="1"><strong>Speaker Bio:</strong> Dr. Arc
+ hana Raja is a Staff Scientist at the Molecular Foundry\, and a faculty m
+ ember at the Kavli Energy NanoScience Institute\, Lawrence Berkeley Natio
+ nal Laboratory. Her research focuses on how energy\, charge\, and informa
+ tion can be manipulated in nanoscale quantum materials and their heterost
+ ructures for device functionality. Using multimodal photon- and electron-
+ based characterization techniques\, she bridges fundamental understanding
+  of optoelectronic phenomena from the application scale to the atomic sca
+ le. She is the recipient of the Berkeley Lab Director's Award for Excepti
+ onal Early Scientific Career Achievement\, the Kavli ENSI Heising-Simons 
+ Junior Fellowship\, the Blanche R. and David Kasindorf Fellowship in Phys
+ ical Chemistry at Columbia University\, and the Institute Silver Medal at
+  the Indian Institute of Technology Bombay.<br /></span></p>
+UID:20261026T213000Z-335640@events.berkeley.edu
+DTSTAMP:20261020T142934Z
+URL:https://events.berkeley.edu/physics/event/335640-condensed-matter-sem
+ inar-with-archana-raja-quantum-ma
+CATEGORIES:Lectures
+LAST-MODIFIED:20261125T202914Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,19,372,391/15936_unnamed-1.rev.1792532041.png
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:335640
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,19\,372\,391/15936_unnamed-1.rev.17925320
+ 41.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261026T161500
+DTEND;TZID=America/Los_Angeles:20261026T171500
+LOCATION:Lecture Hall #1\, Physics North
+SUMMARY:Physics Colloquium with Alexander Sushkov: Quantum noise from a p
+ iece of Teflon: macroscopic magnetic resonance at the standard quantum li
+ mit
+DESCRIPTION:Quantum noise from a piece of Teflon: macroscopic magnetic re
+ sonance at the standard quantum limit  In measurements on spin ensembles\
+ , the standard quantum limit on sensitivity is set by spin projection noi
+ se and scales as the inverse square root of the number of spins. Cold ato
+ ms\, atomic vapor cells\, and color centers in solids reach this regime w
+ ith ensembles of up to 10¹³ spins. Increasing the ensemble size further
+  is a direct route to higher sensitivity\, provided all other noise sourc
+ es are reduced correspondingly. I will present nuclear magnetic resonance
+  measurements on a finger-sized piece of Teflon containing 10²¹ fluorin
+ e nuclei\, with sensitivity limited by the quantum spin projection noise 
+ of the sample. I will also describe our work towards the generation of sp
+ in squeezing in this macroscopic ensemble and discuss implications for ax
+ ion dark matter searches.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Quantum noise from a piece of Tef
+ lon: macroscopic magnetic resonance at the standard quantum limit</strong
+ ></p><p>  In measurements on spin ensembles\, the standard quantum limit 
+ on sensitivity is set by spin projection noise and scales as the inverse 
+ square root of the number of spins. Cold atoms\, atomic vapor cells\, and
+  color centers in solids reach this regime with ensembles of up to 10¹³
+  spins. Increasing the ensemble size further is a direct route to higher 
+ sensitivity\, provided all other noise sources are reduced correspondingl
+ y. I will present nuclear magnetic resonance measurements on a finger-siz
+ ed piece of Teflon containing 10²¹ fluorine nuclei\, with sensitivity l
+ imited by the quantum spin projection noise of the sample. I will also de
+ scribe our work towards the generation of spin squeezing in this macrosco
+ pic ensemble and discuss implications for axion dark matter searches.</p>
+UID:20261026T231500Z-323092@events.berkeley.edu
+DTSTAMP:20260609T163759Z
+URL:https://events.berkeley.edu/physics/event/323092-physics-colloquium-w
+ ith-alexander-sushkov-quantum-noi
+CATEGORIES:Lectures
+LAST-MODIFIED:20261020T215617Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,808,918/15935_Alexander_Sushkov.rev.1792531532.png
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:323092
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,808\,918/15935_Alexander_Sushkov.rev.1
+ 792531532.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261102T143000
+DTEND;TZID=America/Los_Angeles:20261102T153000
+LOCATION:McCone Hall 141
+SUMMARY:Condensed Matter Seminar with Chenhao Jin: Emergent Excitations i
+ n Semiconducting Moiré Superlattices
+DESCRIPTION:Emergent Excitations in Semiconducting Moiré Superlattices  
+ Excitations in quantum systems govern their responses to intrinsic and ex
+ trinsic perturbations. Emergent excitations from the interplay between to
+ pology and correlation can drive new phase instabilities and enable novel
+  device concepts. While a plethora of intriguing ground states are report
+ ed in two-dimensional flatband systems\, it has been challenging to direc
+ tly probe excitations\, particularly those decoupled from the charge sect
+ or. In this talk\, I will discuss our recent efforts to investigate excit
+ ations in semiconducting moiré superlattices. We developed an ultrafast 
+ imaging technique to record their complete space-time evolution\, such as
+  space-and-time-resolved transport. This allows us to simultaneously capt
+ ure and separate multiple collective excitations\, identify their nature\
+ , and distinguish them from conventional ones. These emergent excitations
+  govern dynamic responses of the system and play a central role in phase 
+ stability and transition. Our results highlight new insights encoded in c
+ ollective excitations and open avenues for studying and engineering corre
+ lated quantum systems through nonequilibrium approaches.Speaker Bio: Dr. 
+ Chenhao Jin is an assistant professor of Physics at UC Santa Barbara. He 
+ received a B.S. in Physics from Peking University and PhD in Physics from
+  UC Berkeley. He was a Kavli fellow at Cornell University before moving t
+ o UC Santa Barbara in 2021. Dr. Jin's research focuses on developing new 
+ optical spectroscopy and imaging techniques to "watch" quantum phenomena 
+ in space and time\; and has made seminal contributions to optical studies
+  of van der Waals materials and moiré superlattices. Dr. Jin has receive
+ d multiple awards\, including AFOSR YIP award\, NSF CAREER award\, ARO EC
+ P award\, Blavatnik Regional Awards for Young Scientists\, and Sloan Rese
+ arch Fellowship.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Emergent Excitations in Semicondu
+ cting Moiré Superlattices</strong></p><p>  Excitations in quantum system
+ s govern their responses to intrinsic and extrinsic perturbations. Emerge
+ nt excitations from the interplay between topology and correlation can dr
+ ive new phase instabilities and enable novel device concepts. While a ple
+ thora of intriguing ground states are reported in two-dimensional flatban
+ d systems\, it has been challenging to directly probe excitations\, parti
+ cularly those decoupled from the charge sector. In this talk\, I will dis
+ cuss our recent efforts to investigate excitations in semiconducting moir
+ é superlattices. We developed an ultrafast imaging technique to record t
+ heir complete space-time evolution\, such as space-and-time-resolved tran
+ sport. This allows us to simultaneously capture and separate multiple col
+ lective excitations\, identify their nature\, and distinguish them from c
+ onventional ones. These emergent excitations govern dynamic responses of 
+ the system and play a central role in phase stability and transition. Our
+  results highlight new insights encoded in collective excitations and ope
+ n avenues for studying and engineering correlated quantum systems through
+  nonequilibrium approaches.</p><p><strong>Speaker Bio:</strong> Dr. Chenh
+ ao Jin is an assistant professor of Physics at UC Santa Barbara. He recei
+ ved a B.S. in Physics from Peking University and PhD in Physics from UC B
+ erkeley. He was a Kavli fellow at Cornell University before moving to UC 
+ Santa Barbara in 2021. Dr. Jin's research focuses on developing new optic
+ al spectroscopy and imaging techniques to "watch" quantum phenomena in sp
+ ace and time\; and has made seminal contributions to optical studies of v
+ an der Waals materials and moiré superlattices. Dr. Jin has received mul
+ tiple awards\, including AFOSR YIP award\, NSF CAREER award\, ARO ECP awa
+ rd\, Blavatnik Regional Awards for Young Scientists\, and Sloan Research 
+ Fellowship.</p>
+UID:20261102T223000Z-332283@events.berkeley.edu
+DTSTAMP:20260922T142128Z
+URL:https://events.berkeley.edu/physics/event/332283-condensed-matter-sem
+ inar-with-chenhao-jin-emergent-ex
+CATEGORIES:Lectures
+LAST-MODIFIED:20261027T221357Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,640,640/15620_jin_chenhao.rev.1790112266.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:332283
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,640\,640/15620_jin_chenhao.rev.1790112
+ 266.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261102T161500
+DTEND;TZID=America/Los_Angeles:20261102T171500
+LOCATION:Lecture Hall #1\, Physics North
+SUMMARY:Physics Colloquium with Chung-Pei Ma: Gravity's Fatal Attraction:
+  Black Holes at the Centers of Galaxies
+DESCRIPTION:Gravity's Fatal Attraction: Black Holes at the Centers of Gal
+ axies  Black holes are spectacular end products of the fatal attraction o
+ f gravity. Residing at the centers of galaxies\, supermassive black holes
+  have masses up to 20 billion suns and directly impact the evolution of t
+ heir host galaxies.  I will highlight recent progress in studying black h
+ oles in the giant elliptical galaxy M87 and other massive galaxies enable
+ d by integral-field spectroscopy on the James Webb Space Telescope and th
+ e Keck Telescopes.  I will also discuss the implications of these results
+  for the low-frequency gravitational waves from merging supermassive blac
+ k hole binaries probed by the ongoing Pulsar Timing Array experiments.  &
+ #160\;Speaker Bio: Chung-Pei Ma is the Judy Chandler Webb Professor in Ph
+ ysical Sciences and Distinguished Professor in Astronomy and Physics at U
+ C Berkeley.  She uses luminous matter to study dark components in the uni
+ verse: dark matter\, dark energy\, and black holes.  Her research group d
+ evelops both theoretical and observational tools to investigate the cosmi
+ c assembly of black holes and galaxies.  She is an avid violin player and
+  was a student at the New England Conservatory of Music in Boston while p
+ ursuing her undergraduate and PhD studies in physics at MIT.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Gravity's Fatal Attraction: Black
+  Holes at the Centers of Galaxies</strong></p><p style="font-weight: 400\
+ ;">  Black holes are spectacular end products of the fatal attraction of 
+ gravity. Residing at the centers of galaxies\, supermassive black holes h
+ ave masses up to 20 billion suns and directly impact the evolution of the
+ ir host galaxies.</p><p>  I will highlight recent progress in studying bl
+ ack holes in the giant elliptical galaxy M87 and other massive galaxies e
+ nabled by integral-field spectroscopy on the James Webb Space Telescope a
+ nd the Keck Telescopes.</p><p>  I will also discuss the implications of t
+ hese results for the low-frequency gravitational waves from merging super
+ massive black hole binaries probed by the ongoing Pulsar Timing Array exp
+ eriments.</p><p>  &#160\;</p><p><strong>Speaker Bio:</strong> Chung-Pei M
+ a is the Judy Chandler Webb Professor in Physical Sciences and Distinguis
+ hed Professor in Astronomy and Physics at UC Berkeley.</p><p>  She uses l
+ uminous matter to study dark components in the universe: dark matter\, da
+ rk energy\, and black holes.</p><p>  Her research group develops both the
+ oretical and observational tools to investigate the cosmic assembly of bl
+ ack holes and galaxies.</p><p>  She is an avid violin player and was a st
+ udent at the New England Conservatory of Music in Boston while pursuing h
+ er undergraduate and PhD studies in physics at MIT.</p>
+UID:20261103T001500Z-324261@events.berkeley.edu
+DTSTAMP:20260709T172729Z
+URL:https://events.berkeley.edu/physics/event/324261-physics-colloquium-w
+ ith-chung-pei-ma-gravitys-fatal-a
+CATEGORIES:Lectures
+LAST-MODIFIED:20261027T222136Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,2100,1400/15539_Ma_Chung-Pei_telescope_2.rev.178951
+ 0137.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:324261
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,2100\,1400/15539_Ma_Chung-Pei_telescop
+ e_2.rev.1789510137.jpg
+X-LIVEWHALE-IMAGE-CAPTION:Physicist Chung-Pei Ma Photo Copyright Noah Ber
+ ger / 2018
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261102T170000
+DTEND;TZID=America/Los_Angeles:20261102T180000
+LOCATION:Register here to attend via Zoom
+SUMMARY:Basic Science Lights the Way presents: More than the Sum of Its P
+ arts: "Emergence" in Physics and Mathematics
+DESCRIPTION:In science\, a fascinating phenomenon occurs across disciplin
+ es when a system gains new properties that its individual parts do not ha
+ ve on their own. This occurrence is known as emergence\, and it has impli
+ cations in many areas from quantum materials to mathematics to biology. C
+ ome hear from experts about this theory and what they look for in their o
+ wn research.Méabh Allen\, Graduate Student\, PhysicsVinh Nguyen\, Charle
+ s B. Morrey\, Jr. Math FellowEthan Lake\, Miller Postdoctoral Fellow in P
+ hysics\, Assistant Professor of Physics (starting July '27)  Moderated by
+ Joel Moore\, Professor of Physics  This event will be held via Zoom.  Ple
+ ase register here to attend (https://ucbevents.wufoo.com/forms/basic-scie
+ nce-lights-the-way-fall-2026)
+X-ALT-DESC;FMTTYPE=text/html:<p>  In science\, a fascinating phenomenon o
+ ccurs across disciplines when a system gains new properties that its indi
+ vidual parts do not have on their own. This occurrence is known as emerge
+ nce\, and it has implications in many areas from quantum materials to mat
+ hematics to biology. Come hear from experts about this theory and what th
+ ey look for in their own research.</p><p><strong>Méabh Allen</strong>\, 
+ Graduate Student\, Physics<br /><strong>Vinh Nguyen</strong>\, Charles B.
+  Morrey\, Jr. Math Fellow<br /><strong>Ethan Lake</strong>\, Miller Postd
+ octoral Fellow in Physics\, Assistant Professor of Physics (starting July
+  '27)</p><p>  Moderated by<br /><strong>Joel Moore</strong>\, Professor o
+ f Physics</p><p>  This event will be held via Zoom.<br />  Please <a href
+ ="https://ucbevents.wufoo.com/forms/basic-science-lights-the-way-fall-202
+ 6" target="_blank" rel="noopener">register here to attend</a></p>
+UID:20261103T010000Z-336518@events.berkeley.edu
+DTSTAMP:20261028T154811Z
+URL:https://events.berkeley.edu/physics/event/336518-basic-science-lights
+ -the-way-presents-more-than-the-s
+CATEGORIES:Lectures,Other
+LAST-MODIFIED:20261029T163945Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,1618,1176/16024_BSLTW_calendar_2.rev.1793226052.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:336518
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,1618\,1176/16024_BSLTW_calendar_2.rev.
+ 1793226052.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261105T083000
+DTEND;TZID=America/Los_Angeles:20261105T180000
+LOCATION:Alumni House
+SUMMARY:Philomathia Day: Bioelectricity at the Interface: Molecules\, Mem
+ branes\, and Models
+DESCRIPTION:The University of California\, Berkeley  and the Philomathia 
+ Foundation invite you to attend the2026 Philomathia Day  on the topic ofB
+ ioelectricity at the Interface: Molecules\, Membranes\, and Models  An ex
+ ploration of new ideas emerging from the study of bioelectricity at multi
+ ple scales\, featuring engaging scientific presentations.  Thursday\, Nov
+ ember 5\, 20268:30 a.m. – 6:00 p.m.  Alumni House  University of Califo
+ rnia\, Berkeley  Honoring 2026 Philomathia Prize recipient Associate Prof
+ essor Karthik Shekhar  John F. Heil\, Jr Professor of Chemical and Biomol
+ ecular Engineering and member of the Helen Wills Neuroscience Institute. 
+  Registration is free and includes breakfast and lunch\, followed by an e
+ vening reception.
+X-ALT-DESC;FMTTYPE=text/html:<h3 style="font-weight: 400\;">  The Univers
+ ity of California\, Berkeley<br />  and the Philomathia Foundation invite
+  you to attend the<br /><br /><strong>2026 Philomathia Day</strong><br />
+ <br />  on the topic of<br /><br /><strong>Bioelectricity at the Interfac
+ e: Molecules\, Membranes\, and Models</strong></h3><p style="font-weight:
+  400\;"><br />  An exploration of new ideas emerging from the study of bi
+ oelectricity at multiple scales\, featuring engaging scientific presentat
+ ions.</p><p>  Thursday\, November 5\, 2026</p><p><strong>8:30 a.m. – 6:
+ 00 p.m.</strong></p><p>  Alumni House<br />  University of California\, B
+ erkeley</p><p>  Honoring <strong>2026 Philomathia Prize recipient Associa
+ te Professor Karthik Shekhar</strong><br />  John F. Heil\, Jr Professor 
+ of Chemical and Biomolecular Engineering and member of the Helen Wills Ne
+ uroscience Institute.<br /><br />  Registration is free and includes brea
+ kfast and lunch\, followed by an evening reception.</p>
+UID:20261105T163000Z-335074@events.berkeley.edu
+DTSTAMP:20261014T122503Z
+URL:https://events.berkeley.edu/live/events/333567-philomathia-day-bioele
+ ctricity-at-the-interface
+CATEGORIES:Academic,Lectures
+LAST-MODIFIED:20261102T022055Z
+ATTACH:https://events.berkeley.edu/live/image/gid/260/width/80/height/80/
+ crop/1/src_region/0,0,1480,600/15782_O17875_Philomathia2026_banner_v2.rev
+ .1791043663.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:335074
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/260/width/80
+ /height/80/crop/1/src_region/0\,0\,1480\,600/15782_O17875_Philomathia2026
+ _banner_v2.rev.1791043663.jpg
+X-LIVEWHALE-IMAGE-CAPTION:Molecular biology image&#160\;<br />\nImage cre
+ dit: <i>Dr. Hyeongjoo Row\, Postdoctoral Scholar\, UC Berkeley.</i>
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261109T143000
+DTEND;TZID=America/Los_Angeles:20261109T153000
+LOCATION:McCone Hall 141
+SUMMARY:Condensed Matter Seminar with Harold Hwang: Superconductivity in 
+ layered nickelates
+DESCRIPTION:Superconductivity in layered nickelates  Unconventional super
+ conductivity in proximity to various strongly correlated phases has been 
+ a recurring theme in materials as diverse as heavy fermion compounds\, cu
+ prates\, pnictides\, and twisted bilayer graphene. Here we will discuss a
+  growing family of layered nickelate superconductors. The initial discove
+ ry of superconductivity in infinite-layer nickelates was motivated by loo
+ king for an electronic analog of the cuprates. Notable aspects are a dopi
+ ng-dependent superconducting dome\, strong magnetic fluctuations\, and a 
+ landscape of unusual normal state properties from which superconductivity
+  emerges. The subsequent discovery of superconductivity in bulk La3Ni2O7 
+ under high pressure is quite intriguing\, in that the d-electron configur
+ ation is a priori quite different. Recently\, we have used epitaxial stra
+ in in (La\,Pr)3Ni2O7 thin films to stabilize superconductivity at ambient
+  pressure\, which has enabled their extend experimental study and develop
+ ment.Speaker Bio: Harold Y. Hwang is the Shadi and Omid Farokhzad Profess
+ or in the School of Humanities and Sciences\, of Applied Physics (Stanfor
+ d University)\, of Photon Science (SLAC National Accelerator Laboratory)\
+ , Senior Fellow of the Precourt Institute for Energy\, and Director of th
+ e Stanford Institute for Materials and Energy Sciences. He received a BS 
+ in Physics\, BS and MS in Electrical Engineering from MIT (1993)\, and a 
+ PhD in Physics from Princeton University (1997). He was formerly a Member
+  of Technical Staff at Bell Laboratories (1996-2003) and on the faculty a
+ t the University of Tokyo (2003-2010). His research is in condensed matte
+ r and materials physics\, with a focus on correlated electrons and emerge
+ nt phenomena in quantum materials\, and heterostructures for energy appli
+ cations and devices. He is a fellow of the American Physical Society\, th
+ e American Academy of Arts and Sciences\, and member of the National Acad
+ emy of Sciences. Recognitions include the MRS Outstanding Young Investiga
+ tor Award (2005)\, the IBM Japan Science Prize (Physics\, 2008)\, the Ho-
+ Am Prize (Science\, 2013)\, the Europhysics Prize (2014\, with Jochen Man
+ nhart and Jean-Marc Triscone)\, and the McGroddy Prize (2024).
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Superconductivity in layered nick
+ elates</strong></p><p>  Unconventional superconductivity in proximity to 
+ various strongly correlated phases has been a recurring theme in material
+ s as diverse as heavy fermion compounds\, cuprates\, pnictides\, and twis
+ ted bilayer graphene. Here we will discuss a growing family of layered ni
+ ckelate superconductors. The initial discovery of superconductivity in in
+ finite-layer nickelates was motivated by looking for an electronic analog
+  of the cuprates. Notable aspects are a doping-dependent superconducting 
+ dome\, strong magnetic fluctuations\, and a landscape of unusual normal s
+ tate properties from which superconductivity emerges. The subsequent disc
+ overy of superconductivity in bulk La3Ni2O7 under high pressure is quite 
+ intriguing\, in that the d-electron configuration is a priori quite diffe
+ rent. Recently\, we have used epitaxial strain in (La\,Pr)3Ni2O7 thin fil
+ ms to stabilize superconductivity at ambient pressure\, which has enabled
+  their extend experimental study and development.</p><p><strong>Speaker B
+ io:</strong> Harold Y. Hwang is the Shadi and Omid Farokhzad Professor in
+  the School of Humanities and Sciences\, of Applied Physics (Stanford Uni
+ versity)\, of Photon Science (SLAC National Accelerator Laboratory)\, Sen
+ ior Fellow of the Precourt Institute for Energy\, and Director of the Sta
+ nford Institute for Materials and Energy Sciences. He received a BS in Ph
+ ysics\, BS and MS in Electrical Engineering from MIT (1993)\, and a PhD i
+ n Physics from Princeton University (1997). He was formerly a Member of T
+ echnical Staff at Bell Laboratories (1996-2003) and on the faculty at the
+  University of Tokyo (2003-2010). His research is in condensed matter and
+  materials physics\, with a focus on correlated electrons and emergent ph
+ enomena in quantum materials\, and heterostructures for energy applicatio
+ ns and devices. He is a fellow of the American Physical Society\, the Ame
+ rican Academy of Arts and Sciences\, and member of the National Academy o
+ f Sciences. Recognitions include the MRS Outstanding Young Investigator A
+ ward (2005)\, the IBM Japan Science Prize (Physics\, 2008)\, the Ho-Am Pr
+ ize (Science\, 2013)\, the Europhysics Prize (2014\, with Jochen Mannhart
+  and Jean-Marc Triscone)\, and the McGroddy Prize (2024).</p>
+UID:20261109T223000Z-325263@events.berkeley.edu
+DTSTAMP:20260803T174117Z
+URL:https://events.berkeley.edu/physics/event/325263-condensed-matter-sem
+ inar-with-harold-hwang-supercondu
+CATEGORIES:Lectures
+LAST-MODIFIED:20261110T231204Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,1288,1494/15416_Hwang_Harold-PortraitWEB.rev.178890
+ 9232.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:325263
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,1288\,1494/15416_Hwang_Harold-Portrait
+ WEB.rev.1788909232.jpg
+X-LIVEWHALE-IMAGE-CAPTION:Hwang Harold
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261109T161500
+DTEND;TZID=America/Los_Angeles:20261109T171500
+LOCATION:Lecture Hall #1\, Physics North
+SUMMARY:Physics Colloquium with Wallace Marshall: Learning without a brai
+ n — how a single cell processes information
+DESCRIPTION:Learning without a brain –– how a single cell processes i
+ nformation  Cells show a range of complex behaviors which might normally 
+ associated with cognition\, including basic forms of learning such as hab
+ ituation. The giant single-celled ciliate Stentor coeruleus is a pond-dwe
+ lling organism that attaches to substrates like pond plants and filter fe
+ eds by means of a ring of cilia at one end of the cell. Stentor cells can
+  contract in response to mechanical stimulation\, an effective escape mec
+ hanism but energetically costly. To avoid contracting due to random colli
+ sion with non-threatening things like algae or pond plants\, but still al
+ low contraction when a large predator attacks\, Stentor cells use a simpl
+ e form of learning: when a cell is mechanically stimulated over and over 
+ again\, it will gradually stop responding\, representing a case of habitu
+ ation. Our goal is to understand how a single cell learns\, without a ner
+ vous system. We have developed automated devices for applying series of m
+ echanical stimuli under computer control\, which we are now using to test
+  predictions of computational models for learning based on known or plaus
+ ible biochemical mechanisms. Using this approach we have formulated a sim
+ plified biochemical model invoking known or suspected processes\, which c
+ an account for all prior observations as well as new experiments designed
+  to test the model. Based on this framework\, we have investigated the mo
+ lecular pathways involved in learning in Stentor\, which suggests a role 
+ for CamKII kinase signaling in the learning process. Currently we are usi
+ ng a frequency domain analysis to probe the learning process\, and find t
+ hat the cell acts like a low pass filter with a fractional order transfer
+  function\, which provides us with a new way to discriminate among potent
+ ial learning mechanisms.Speaker Bio: Wallace Marshall is Professor of Bio
+ chemistry and Biophysics at the University of California San Francisco. A
+  native Long‐Islander\, he received his bachelor's degrees in Electrica
+ l Engineering and Biochemistry from the State University of New York at S
+ tony Brook\, and his Ph.D. in Biochemistry from UC San Francisco\, where 
+ he studied organization of chromosomes within the nucleus with John Sedat
+ . He then moved to Yale University for postdoctoral studies with Joel Ros
+ enbaum\, where he became interested in questions of organelle size contro
+ l and cell organization\, using cilia\, flagella\, and centrioles as mode
+ l systems. In 2003\, he joined the faculty at UCSF where he continues to 
+ study questions of cellular organization in a variety of model organisms 
+ including green algae\, yeast\, ciliates\, and mammalian cells. In recent
+  years\, his research program has expanded to include cellular engineerin
+ g and the study of learning and computation in single cells. Dr. Marshall
+  is an elected Fellow of the American Society for Cell Biology\, former c
+ o‐director of the Physiology summer course at the Marine Biological Lab
+ oratory in Woods Hole\, Massachusetts\, and he currently is Director of t
+ he Center for Cellular Construction\, an NSF Science and Technology Cente
+ r (STC) devoted to engineering cells and tissues.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Learning without a brain –– h
+ ow a single cell processes information</strong></p><p>  Cells show a rang
+ e of complex behaviors which might normally associated with cognition\, i
+ ncluding basic forms of learning such as habituation. The giant single-ce
+ lled ciliate Stentor coeruleus is a pond-dwelling organism that attaches 
+ to substrates like pond plants and filter feeds by means of a ring of cil
+ ia at one end of the cell. Stentor cells can contract in response to mech
+ anical stimulation\, an effective escape mechanism but energetically cost
+ ly. To avoid contracting due to random collision with non-threatening thi
+ ngs like algae or pond plants\, but still allow contraction when a large 
+ predator attacks\, Stentor cells use a simple form of learning: when a ce
+ ll is mechanically stimulated over and over again\, it will gradually sto
+ p responding\, representing a case of habituation. Our goal is to underst
+ and how a single cell learns\, without a nervous system. We have develope
+ d automated devices for applying series of mechanical stimuli under compu
+ ter control\, which we are now using to test predictions of computational
+  models for learning based on known or plausible biochemical mechanisms. 
+ Using this approach we have formulated a simplified biochemical model inv
+ oking known or suspected processes\, which can account for all prior obse
+ rvations as well as new experiments designed to test the model. Based on 
+ this framework\, we have investigated the molecular pathways involved in 
+ learning in Stentor\, which suggests a role for CamKII kinase signaling i
+ n the learning process. Currently we are using a frequency domain analysi
+ s to probe the learning process\, and find that the cell acts like a low 
+ pass filter with a fractional order transfer function\, which provides us
+  with a new way to discriminate among potential learning mechanisms.<br /
+ ><br /><strong>Speaker Bio:</strong> Wallace Marshall is Professor of Bio
+ chemistry and Biophysics at the University of California San Francisco. A
+  native Long‐Islander\, he received his bachelor's degrees in Electrica
+ l Engineering and Biochemistry from the State University of New York at S
+ tony Brook\, and his Ph.D. in Biochemistry from UC San Francisco\, where 
+ he studied organization of chromosomes within the nucleus with John Sedat
+ . He then moved to Yale University for postdoctoral studies with Joel Ros
+ enbaum\, where he became interested in questions of organelle size contro
+ l and cell organization\, using cilia\, flagella\, and centrioles as mode
+ l systems. In 2003\, he joined the faculty at UCSF where he continues to 
+ study questions of cellular organization in a variety of model organisms 
+ including green algae\, yeast\, ciliates\, and mammalian cells. In recent
+  years\, his research program has expanded to include cellular engineerin
+ g and the study of learning and computation in single cells. Dr. Marshall
+  is an elected Fellow of the American Society for Cell Biology\, former c
+ o‐director of the Physiology summer course at the Marine Biological Lab
+ oratory in Woods Hole\, Massachusetts\, and he currently is Director of t
+ he Center for Cellular Construction\, an NSF Science and Technology Cente
+ r (STC) devoted to engineering cells and tissues.</p>
+UID:20261110T001500Z-323093@events.berkeley.edu
+DTSTAMP:20260609T164146Z
+URL:https://events.berkeley.edu/physics/event/323093-physics-colloquium-w
+ ith-wallace-marshall-learning-wit
+CATEGORIES:Lectures
+LAST-MODIFIED:20261103T235722Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,400,400/15415_ri9k_zE2_400x400.rev.1788909158.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:323093
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,400\,400/15415_ri9k_zE2_400x400.rev.17
+ 88909158.jpg
+X-LIVEWHALE-IMAGE-CAPTION:<span data-sheets-root="1">Wallace Marshall</sp
+ an>
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261116T143000
+DTEND;TZID=America/Los_Angeles:20261116T153000
+LOCATION:McCone Hall 141
+SUMMARY:Condensed Matter Seminar with Joseph Falson: Interplay between ma
+ gnetic fluctuations\, crystal symmetry\, and superconductivity in ultra-t
+ hin metals
+DESCRIPTION:Interplay between magnetic fluctuations\, crystal symmetry\, 
+ and superconductivity in ultra-thin metals  In this presentation I will d
+ iscuss results from a range of thin-film quantum materials where magnetic
+  field-enhanced or induced superconductivity is observed. These materials
+  include layered intermetallics\, refractory metal oxides\, and kagome in
+ termetallics. The surprising pervasiveness of this physics has quantitati
+ ve and qualitative impacts on how the critical magnetic field is used to 
+ infer unconventional superconducting characteristics in two-dimensional s
+ ystems. I will also discuss examples of in-situ phase transformations tha
+ t can be used as a tool control local structural distortions that are str
+ ongly coupled to the emergence of superconductivity.&#160\;Speaker Bio: J
+ oseph Falson is an assistant professor of Applied Physics and Materials S
+ cience at the California Institute of Technology. Prior to joining Caltec
+ h in 2020\, he was a postdoctoral researcher at the Max Planck Institute 
+ for Solid State Research studying the physics of two-dimensional electron
+  systems. He obtained his PhD from the University of Tokyo performing the
+  synthesis and characterization of oxide-based high mobility heterostruct
+ ures.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>Interplay between magnetic fluctu
+ ations\, crystal symmetry\, and superconductivity in ultra-thin metals</s
+ trong></p><p>  In this presentation I will discuss results from a range o
+ f thin-film quantum materials where magnetic field-enhanced or induced su
+ perconductivity is observed. These materials include layered intermetalli
+ cs\, refractory metal oxides\, and kagome intermetallics. The surprising 
+ pervasiveness of this physics has quantitative and qualitative impacts on
+  how the critical magnetic field is used to infer unconventional supercon
+ ducting characteristics in two-dimensional systems. I will also discuss e
+ xamples of in-situ phase transformations that can be used as a tool contr
+ ol local structural distortions that are strongly coupled to the emergenc
+ e of superconductivity.&#160\;</p><p><strong>Speaker Bio:</strong> Joseph
+  Falson is an assistant professor of Applied Physics and Materials Scienc
+ e at the California Institute of Technology. Prior to joining Caltech in 
+ 2020\, he was a postdoctoral researcher at the Max Planck Institute for S
+ olid State Research studying the physics of two-dimensional electron syst
+ ems. He obtained his PhD from the University of Tokyo performing the synt
+ hesis and characterization of oxide-based high mobility heterostructures.
+ </p>
+UID:20261116T223000Z-338011@events.berkeley.edu
+DTSTAMP:20261110T151204Z
+URL:https://events.berkeley.edu/physics/event/338011-condensed-matter-sem
+ inar-with-joseph-falson-interplay
+CATEGORIES:Lectures
+LAST-MODIFIED:20261110T235042Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,846,1126/16128_Screenshot_2026-11-10_at_3.11.04PM.r
+ ev.1794352503.png
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:338011
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,846\,1126/16128_Screenshot_2026-11-10_
+ at_3.11.04PM.rev.1794352503.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261116T173000
+DTEND;TZID=America/Los_Angeles:20261116T183000
+LOCATION:Chevron Auditorium\, International House (limited seating)
+SUMMARY:CANCELED: The 2026 Emilio Segrè Lecture Featuring 2026 Nobel Lau
+ reate Francis Halzen: ICECUBE: Opening a Neutrino Window on the Universe 
+ from the South Pole
+DESCRIPTION:PLEASE NOTE THAT THIS EVENT HAS BEEN CANCELLED DUE TO THE GRO
+ UND STOP.&#160\;We apologize for the inconvenience and hope to reschedule
+  for a future date.  &#160\;In person at Chevron Auditorium\, Internation
+ al House (limited seating)  &#160\;ICECUBE: Opening a Neutrino Window on 
+ the Universe from the South PoleLivestreamed lecture with 2026 Nobel laur
+ eate Francis Halzen — The IceCube project melted 86 holes 2.5 kilometer
+ s deep in the Antarctic ice to construct an enormous astronomical observa
+ tory\, discovering a flux of neutrinos from deep space with energies more
+  than a million times those of neutrinos produced at accelerator laborato
+ ries. Francis Halzen\, a visiting lecturer and winner of the 2026 Nobel P
+ rize in Physics\, will discuss the telescope\, discovery\, and launch of 
+ multiparticle astronomy. Monday\, November 16\, 5:30 p.m.\, in-person at 
+ the International House or livestreamed.  &#160\;Francis Halzen  Born in 
+ Belgium\, Halzen received his Master's and PhD degrees from the KU-Leuven
+ \, Belgium\, and has been on the physics faculty at UW–Madison since 19
+ 72. He is the 2026 Nobel Laureate in Physics. In 2021\, Halzen was named 
+ a Vilas Research Professor\, one of the university's most prestigious hon
+ ors. He has been a fellow of the American Physical Society since 1994 and
+  a member of the US National Academy since 2024\, and is the recipient of
+  numerous awards\, including the 2014 Smithsonian American Ingenuity Awar
+ d\, the 2015 Balzan Prize\, a 2018 Bruno Pontecorvo Prize\, the 2019 IUPA
+ P Yodh Prize\, the 2021 Bruno Rossi Prize\, the 2021 Homi Bhabha Award\, 
+ and honorary doctorates at several universities.&#160\;  Halzen is the Pr
+ incipal Investigator of IceCube\, a cubic-kilometer neutrino telescope bu
+ ried in the Antarctic ice at the South Pole. IceCube's first observations
+  of high-energy cosmic neutrinos garnered the 2013 Physics World Breakthr
+ ough of the Year Award. In September 2017\, IceCube detected a high-energ
+ y neutrino from the direction of a blazar called TXS 0506+056. This was t
+ he first-ever evidence of a source of high-energy cosmic rays\, whose ori
+ gins have been notoriously difficult to pinpoint since they were discover
+ ed over one hundred years ago.  Also a skilled science communicator\, Hal
+ zen travels widely\, giving about 20 or more invited talks per year at co
+ nferences\, workshops\, and colloquia. He also gives regular public talks
+  to local and national groups and interviews for television and radio. Ha
+ lzen is the co-author of Quarks and Leptons\, a classic textbook on moder
+ n particle physics that continues to be used extensively throughout colle
+ ge campuses today. He has a large number of publications to his credit an
+ d has written or edited several other books. His essay "Antarctic Dreams\
+ ," about the early days of AMANDA\, IceCube's precursor\, was featured in
+  The Best American Science Writing 2000.
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>PLEASE NOTE THAT THIS EVENT HAS B
+ EEN CANCELLED DUE TO THE GROUND STOP.&#160\;</strong></p><p><strong>We ap
+ ologize for the inconvenience and hope to reschedule for a future date.</
+ strong></p><p>  &#160\;</p><p><strong>In person at Chevron Auditorium\, I
+ nternational House (limited seating)</strong><strong><br /></strong></p><
+ p>  &#160\;</p><p><strong>ICECUBE: Opening a Neutrino Window on the Unive
+ rse from the South Pole</strong><br /><br /><strong>Livestreamed lecture 
+ with 2026 Nobel laureate Francis Halzen</strong> — The IceCube project 
+ melted 86 holes 2.5 kilometers deep in the Antarctic ice to construct an 
+ enormous astronomical observatory\, discovering a flux of neutrinos from 
+ deep space with energies more than a million times those of neutrinos pro
+ duced at accelerator laboratories. Francis Halzen\, a visiting lecturer a
+ nd winner of the 2026 Nobel Prize in Physics\, will discuss the telescope
+ \, discovery\, and launch of multiparticle astronomy. Monday\, November 1
+ 6\, 5:30 p.m.\, in-person at the International House or livestreamed.</p>
+ <p>  &#160\;</p><p><strong>Francis Halzen</strong></p><p>  Born in Belgiu
+ m\, Halzen received his Master's and PhD degrees from the KU-Leuven\, Bel
+ gium\, and has been on the physics faculty at UW–Madison since 1972. He
+  is the 2026 Nobel Laureate in Physics. In 2021\, Halzen was named a Vila
+ s Research Professor\, one of the university's most prestigious honors. H
+ e has been a fellow of the American Physical Society since 1994 and a mem
+ ber of the US National Academy since 2024\, and is the recipient of numer
+ ous awards\, including the 2014 Smithsonian American Ingenuity Award\, th
+ e 2015 Balzan Prize\, a 2018 Bruno Pontecorvo Prize\, the 2019 IUPAP Yodh
+  Prize\, the 2021 Bruno Rossi Prize\, the 2021 Homi Bhabha Award\, and ho
+ norary doctorates at several universities.&#160\;</p><p>  Halzen is the P
+ rincipal Investigator of IceCube\, a cubic-kilometer neutrino telescope b
+ uried in the Antarctic ice at the South Pole. IceCube's first observation
+ s of high-energy cosmic neutrinos garnered the 2013 Physics World Breakth
+ rough of the Year Award. In September 2017\, IceCube detected a high-ener
+ gy neutrino from the direction of a blazar called TXS 0506+056. This was 
+ the first-ever evidence of a source of high-energy cosmic rays\, whose or
+ igins have been notoriously difficult to pinpoint since they were discove
+ red over one hundred years ago.</p><p>  Also a skilled science communicat
+ or\, Halzen travels widely\, giving about 20 or more invited talks per ye
+ ar at conferences\, workshops\, and colloquia. He also gives regular publ
+ ic talks to local and national groups and interviews for television and r
+ adio. Halzen is the co-author of Quarks and Leptons\, a classic textbook 
+ on modern particle physics that continues to be used extensively througho
+ ut college campuses today. He has a large number of publications to his c
+ redit and has written or edited several other books. His essay "Antarctic
+  Dreams\," about the early days of AMANDA\, IceCube's precursor\, was fea
+ tured in The Best American Science Writing 2000.</p>
+UID:20261117T013000Z-323545@events.berkeley.edu
+DTSTAMP:20260623T143949Z
+URL:https://events.berkeley.edu/physics/event/323545-the-2026-emilio-segr
+ -lecture-featuring-2026-nobel-lau
+CATEGORIES:Lectures
+LAST-MODIFIED:20261201T224641Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,1440,978/14586_Halzen_on_blue.rev.1782250785.png
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:323545
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,1440\,978/14586_Halzen_on_blue.rev.178
+ 2250785.png
+X-LIVEWHALE-IMAGE-CAPTION:<p>\n  Francis Halzen<br />\n  Vilas Research P
+ rofessor and Gregory Breit Professor at the University Wisconsin-Madison\
+ n</p>\n<p>\n  Photo: EL PAIS/BERNARDO PÉREZ (www.elpais.com)\n</p>
+X-LIVEWHALE-CANCELED:1
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261117T170000
+DTEND;TZID=America/Los_Angeles:20261117T180000
+LOCATION:Register here to attend via Zoom
+SUMMARY:Basic Science Lights the Way presents: AI and Education: A Conver
+ sation about Where We Are and Where We're Headed
+DESCRIPTION:It's a simple truth that the acceleration of artificial intel
+ ligence has fundamentally changed the academic landscape\, and its influe
+ nce is felt in the classroom\, in research\, and in the way students stud
+ y. Hear from our top faculty in biology and astrophysics about how this r
+ apidly advancing technology is changing the way they teach and the way st
+ udents learn.Aaron Parsons\, Professor of AstronomyMarla Feller\, Paul Li
+ cht Distinguished Professor in Biological SciencesSarah Stanley\, Associa
+ te Professor of Immunology and Molecular Medicine\, School of Public Heal
+ th  Moderated bySaul Perlmutter\, Nobel Laureate and Dabby Professor of P
+ hysics  This event will be held via Zoom.  Please register here to attend
+  (https://ucbevents.wufoo.com/forms/basic-science-lights-the-way-fall-202
+ 6)
+X-ALT-DESC;FMTTYPE=text/html:<p>  It's a simple truth that the accelerati
+ on of artificial intelligence has fundamentally changed the academic land
+ scape\, and its influence is felt in the classroom\, in research\, and in
+  the way students study. Hear from our top faculty in biology and astroph
+ ysics about how this rapidly advancing technology is changing the way the
+ y teach and the way students learn.</p><p><strong>Aaron Parsons</strong>\
+ , Professor of Astronomy<br /><strong>Marla Feller</strong>\, Paul Licht 
+ Distinguished Professor in Biological Sciences<br /><strong>Sarah Stanley
+ </strong>\, Associate Professor of Immunology and Molecular Medicine\, Sc
+ hool of Public Health</p><p>  Moderated by<br /><strong>Saul Perlmutter</
+ strong>\, Nobel Laureate and Dabby Professor of Physics</p><p>  This even
+ t will be held via Zoom.<br />  Please <a href="https://ucbevents.wufoo.c
+ om/forms/basic-science-lights-the-way-fall-2026" target="_blank" rel="noo
+ pener">register here to attend</a></p>
+UID:20261118T010000Z-336519@events.berkeley.edu
+DTSTAMP:20261028T155117Z
+URL:https://events.berkeley.edu/physics/event/336519-basic-science-lights
+ -the-way-presents-ai-and-educatio
+CATEGORIES:Lectures,Other
+LAST-MODIFIED:20261029T164122Z
+ATTACH:https://events.berkeley.edu/live/image/gid/162/width/80/height/80/
+ crop/1/src_region/0,0,1618,1176/16024_BSLTW_calendar_2.rev.1793226052.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:336519
+X-LIVEWHALE-TIMEZONE:America/Los_Angeles
+X-LIVEWHALE-IMAGE:https://events.berkeley.edu/live/image/gid/162/width/80
+ /height/80/crop/1/src_region/0\,0\,1618\,1176/16024_BSLTW_calendar_2.rev.
+ 1793226052.jpg
+END:VEVENT
+END:VCALENDAR

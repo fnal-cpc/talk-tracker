@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//Test//EN
+BEGIN:VEVENT
+UID:evt-1@example.org
+DTSTART;TZID=America/New_York:20260914T160000
+DTEND;TZID=America/New_York:20260914T170000
+SUMMARY:Jane Q. Example (Example U): Dark matter in dwarf galaxies
+DESCRIPTION:<p>An <b>abstract</b> with &amp; entities.</p>
+URL:https://www.example.org/colloquium/1
+LOCATION:Room 1
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-2@example.org
+DTSTART:20260921T200000Z
+SUMMARY:CANCELLED: Tom Placeholder
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-3@example.org
+DTSTART;VALUE=DATE:20260928
+SUMMARY:Department retreat
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-4@example.org
+DTSTART:20261005T150000
+SUMMARY:Floating time talk
+END:VEVENT
+BEGIN:VEVENT
+UID:weekly@example.org
+DTSTART;TZID=America/New_York:20260901T120000
+RRULE:FREQ=WEEKLY;COUNT=3
+SUMMARY:Lunch talk
+END:VEVENT
+BEGIN:VEVENT
+UID:old@example.org
+DTSTART:20250101T120000Z
+SUMMARY:Out of window
+END:VEVENT
+END:VCALENDAR

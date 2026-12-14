@@ -1,7 +1,8 @@
 """Command-line interface (PLAN.md §5.8).
 
-Implemented in M0: ``validate``, ``domains``. Other commands are registered with their
-final options and exit with status 2 until their milestone lands.
+Implemented: ``validate``, ``domains`` (M0); ``list``, ``probe`` (M1); ``scrape``,
+``capture`` (M2). Other commands are registered with their final options and exit with
+status 2 until their milestone lands.
 """
 
 from __future__ import annotations
@@ -9,6 +10,7 @@ from __future__ import annotations
 import argparse
 import sys
 from collections.abc import Sequence
+from datetime import date
 from pathlib import Path
 
 from . import __version__
@@ -18,7 +20,6 @@ from .roster import RosterError, check_roster, load_roster
 EXIT_OK, EXIT_INVALID, EXIT_NOT_IMPLEMENTED = 0, 1, 2
 
 _PENDING = {
-    "scrape": "M2",
     "report": "M4",
     "check": "M4",
     "backfill": "M4",
@@ -77,6 +78,155 @@ def cmd_domains(args: argparse.Namespace) -> int:
     return EXIT_OK
 
 
+def cmd_list(args: argparse.Namespace) -> int:
+    try:
+        reg = load_registry(args.registry)
+    except RegistryError as exc:
+        _err(str(exc))
+        return EXIT_INVALID
+    print("| series | institution | type | adapter | verified | keeps past | url |")
+    print("|---|---|---|---|---|---|---|")
+    for inst, s in reg.iter_series(active_only=args.active_only):
+        print(
+            f"| {s.id} | {inst.name} | {s.type} | {s.adapter} | "
+            f"{'yes' if s.verified else 'no'} | {str(s.keeps_past_events).lower()} | {s.url} |"
+        )
+    return EXIT_OK
+
+
+def cmd_probe(args: argparse.Namespace) -> int:
+    from .probe import Fetcher, probe_series, render_markdown
+
+    try:
+        reg = load_registry(args.registry)
+    except RegistryError as exc:
+        _err(str(exc))
+        return EXIT_INVALID
+    wanted = set(args.series or [])
+    targets = [
+        s
+        for _, s in reg.iter_series()
+        if (not wanted or s.id in wanted) and not (args.unverified and s.verified)
+    ]
+    unknown = wanted - {s.id for s in targets}
+    if unknown:
+        _err(f"unknown series: {', '.join(sorted(unknown))}")
+        return EXIT_INVALID
+    fetcher = Fetcher(delay=args.delay)
+    results = []
+    for i, s in enumerate(targets, 1):
+        _err(f"[{i}/{len(targets)}] {s.id}")
+        results.append(probe_series(s, fetcher, check_feeds=not args.no_check_feeds))
+    print(render_markdown(results), end="")
+    if args.json:
+        import json
+
+        Path(args.json).write_text(
+            json.dumps([r.to_dict() for r in results], indent=2) + "\n", encoding="utf-8"
+        )
+    return EXIT_OK
+
+
+def _window(args: argparse.Namespace) -> tuple[date, date]:
+    from .scrape import default_window
+
+    d0, d1 = default_window()
+    start = date.fromisoformat(args.date_from) if args.date_from else d0
+    end = date.fromisoformat(args.date_to) if args.date_to else d1
+    if end <= start:
+        raise ValueError("--to must be after --from")
+    return start, end
+
+
+def _select(reg, ids: list[str] | None) -> set[str] | None:
+    if not ids:
+        return None
+    known = {s.id for _, s in reg.iter_series()}
+    unknown = set(ids) - known
+    if unknown:
+        raise KeyError(", ".join(sorted(unknown)))
+    return set(ids)
+
+
+def cmd_scrape(args: argparse.Namespace) -> int:
+    from .fetch import Fetcher
+    from .scrape import render_summary, run, write_events_jsonl, write_run_log
+
+    try:
+        reg = load_registry(args.registry)
+        start, end = _window(args)
+        ids = _select(reg, args.series)
+    except RegistryError as exc:
+        _err(str(exc))
+        return EXIT_INVALID
+    except (ValueError, KeyError) as exc:
+        _err(f"invalid arguments: {exc}")
+        return EXIT_INVALID
+    fetcher = Fetcher(
+        allowed_domains=set(reg.domains()),
+        delay=args.delay,
+        cache_dir=Path(".cache/http") if args.cache else None,
+    )
+    rr, events = run(reg, lambda s: fetcher, start, end, ids)
+    rr.requests = fetcher.requests
+    print(render_summary(rr), end="")
+    if args.events:
+        write_events_jsonl(events, None if args.events == "-" else Path(args.events))
+        if args.events == "-":
+            print(write_events_jsonl(events, None), end="")
+    if not args.no_log:
+        _err(f"run log: {write_run_log(rr, Path(args.log_dir))}")
+    return EXIT_INVALID if rr.counts().get("error") else EXIT_OK
+
+
+def cmd_capture(args: argparse.Namespace) -> int:
+    from .fetch import Fetcher
+    from .scrape import render_summary, run, series_window_file
+
+    try:
+        reg = load_registry(args.registry)
+        start, end = _window(args)
+        ids = _select(reg, args.series)
+    except RegistryError as exc:
+        _err(str(exc))
+        return EXIT_INVALID
+    except (ValueError, KeyError) as exc:
+        _err(f"invalid arguments: {exc}")
+        return EXIT_INVALID
+    out = Path(args.out)
+    fetchers: dict[str, Fetcher] = {}
+
+    def fetcher_for(s):
+        fetchers[s.id] = Fetcher(
+            allowed_domains=set(s.domains), delay=args.delay, record_dir=out / s.id
+        )
+        return fetchers[s.id]
+
+    rr, _ = run(reg, fetcher_for, start, end, ids)
+    from .fetch import FetchError
+
+    for r in rr.results:
+        if r.status == "ok" and r.series_id in fetchers:
+            series_window_file(out / r.series_id, start, end, r.events)
+        elif r.status == "not_configured" and r.adapter == "html":
+            # save the listing page(s) so that selectors can be written from real markup
+            _, s = reg.series_by_id(r.series_id)
+            f = fetcher_for(s)
+            saved = 0
+            for url in [s.params["list_url"], *s.params.get("pages", [])]:
+                try:
+                    f.get(url)
+                    saved += 1
+                except FetchError as exc:
+                    r.message += f"; could not save {url}: {exc}"
+            if saved:
+                r.status, r.message = "page_saved", f"{saved} listing page(s) saved for selectors"
+    rr.requests = sum(f.requests for f in fetchers.values())
+    print(render_summary(rr), end="")
+    _err(f"fixtures written under {out}/<series_id>/")
+    return EXIT_OK
+
+
 def cmd_pending(args: argparse.Namespace) -> int:
     _err(f"talk-tracker {args.command}: not implemented yet (milestone {_PENDING[args.command]})")
     return EXIT_NOT_IMPLEMENTED
@@ -105,12 +255,40 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--active-only", action="store_true", help="only series with active: true")
     s.set_defaults(func=cmd_domains)
 
-    s = sub.add_parser("scrape", help="fetch registered series into the archive")
+    s = sub.add_parser("list", help="print the registry as a markdown table")
+    s.add_argument("--active-only", action="store_true")
+    s.set_defaults(func=cmd_list)
+
+    s = sub.add_parser(
+        "probe", help="survey: detect platform and feeds of series pages (network access)"
+    )
+    s.add_argument("--series", metavar="ID", action="append", help="limit to series (repeatable)")
+    s.add_argument("--no-check-feeds", action="store_true", help="do not fetch candidate feeds")
+    s.add_argument("--unverified", action="store_true", help="only series with verified: false")
+    s.add_argument("--delay", type=float, default=2.0, help="seconds between requests per host")
+    s.add_argument("--json", metavar="PATH", help="also write full results as JSON")
+    s.set_defaults(func=cmd_probe)
+
+    s = sub.add_parser("scrape", help="fetch registered series (archive arrives in M3)")
+    s.add_argument("--series", metavar="ID", action="append", help="limit to series (repeatable)")
+    s.add_argument("--from", dest="date_from", metavar="DATE", help="default: 14 days ago")
+    s.add_argument("--to", dest="date_to", metavar="DATE", help="exclusive; default: +180 days")
+    s.add_argument("--cache", action="store_true", help="use the on-disk HTTP cache (.cache/http)")
+    s.add_argument("--delay", type=float, default=2.0, help="seconds between requests per host")
+    s.add_argument("--events", metavar="PATH", help="write raw events as JSON Lines ('-': stdout)")
+    s.add_argument("--log-dir", default="data/runs", help="run log directory (default data/runs)")
+    s.add_argument("--no-log", action="store_true", help="do not write a run log")
+    s.set_defaults(func=cmd_scrape)
+
+    s = sub.add_parser(
+        "capture", help="record live responses as test fixtures (tests/fixtures/live/<series>)"
+    )
     s.add_argument("--series", metavar="ID", action="append", help="limit to series (repeatable)")
     s.add_argument("--from", dest="date_from", metavar="DATE")
     s.add_argument("--to", dest="date_to", metavar="DATE")
-    s.add_argument("--cache", action="store_true", help="use the on-disk HTTP cache")
-    s.set_defaults(func=cmd_pending)
+    s.add_argument("--delay", type=float, default=2.0)
+    s.add_argument("--out", default="tests/fixtures/live", help="default tests/fixtures/live")
+    s.set_defaults(func=cmd_capture)
 
     s = sub.add_parser("report", help="monthly invited-talk report (markdown)")
     s.add_argument("--month", metavar="YYYY-MM", required=True)

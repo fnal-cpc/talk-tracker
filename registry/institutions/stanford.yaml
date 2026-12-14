@@ -1,0 +1,111 @@
+# Survey 2026-10-07 (web search); probed live 2026-10-07. Includes SLAC and KIPAC.
+id: stanford
+name: Stanford University / SLAC / KIPAC
+country: US
+timezone: America/Los_Angeles
+series:
+  - id: stanford-physics-colloquium
+    name: Applied Physics/Physics Colloquium
+    type: colloquium
+    url: https://events.stanford.edu/department/applied_physicsphysics_colloquium
+    adapter: localist
+    params:
+      base_url: https://events.stanford.edu
+      department: applied_physicsphysics_colloquium
+      department_id: 37955139533382
+    domains: [events.stanford.edu]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      events.stanford.edu is Localist (localist meta tags; per-event .ics). Department
+      filter id to be resolved via /api/2/events/filters.
+      Probe 2026-10-07: Localist API OK at events.stanford.edu/api/2/events.
+      M2 2026-11-30: Stanford's filter list has no departments, so the slug cannot be
+      resolved; the colloquium's department id 37955139533382 is sent as group_id.
+      Unverified whether Localist honours it; events are still filtered client-side.
+      M2 2026-12-14: Localist honours it: 2026-09-01..11-30 has 8 events with
+      group_id=37955139533382 against 2683 without (one page instead of 27).
+  - id: stanford-kipac-astrophysics-colloquium
+    name: KIPAC Astrophysics Colloquium
+    type: colloquium
+    url: https://kipac.stanford.edu/events/astrophysics-colloquium-0
+    adapter: html
+    params:
+      list_url: https://kipac.stanford.edu/events/astrophysics-colloquium-0
+      item: article.su-event-list-item
+      fields:
+        date: time@datetime
+        label: .event-list-item__type
+        title: h3
+        speaker: .event-list-item__subheadline
+        link: h3 a@href
+    domains: [kipac.stanford.edu]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      Drupal 11; past events at /events/past-events. Check whether also on Localist.
+      Probe 2026-10-07: Drupal page references Localist but kipac.stanford.edu has no
+      Localist API; events may be syndicated from events.stanford.edu (look for a KIPAC
+      group there). html confirmed meanwhile.
+  - id: stanford-kipac-seminar
+    name: KIPAC Seminar
+    type: seminar
+    url: https://kipac.stanford.edu/events/kipac-seminar-0
+    adapter: html
+    params:
+      list_url: https://kipac.stanford.edu/events/kipac-seminar-0
+      item: article.su-event-list-item
+      fields:
+        date: time@datetime
+        label: .event-list-item__type
+        title: h3
+        speaker: .event-list-item__subheadline
+        link: h3 a@href
+    domains: [kipac.stanford.edu]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      Probe 2026-10-07: Drupal page references Localist but kipac.stanford.edu has no
+      Localist API; events may be syndicated from events.stanford.edu (look for a KIPAC
+      group there). html confirmed meanwhile.
+  - id: stanford-kipac-tea-talk
+    name: KIPAC Tea Talk
+    type: other
+    url: https://kipac.stanford.edu/events/kipac-tea-talk-0
+    adapter: html
+    params:
+      list_url: https://kipac.stanford.edu/events/kipac-tea-talk-0
+      item: article.su-event-list-item
+      fields:
+        date: time@datetime
+        label: .event-list-item__type
+        title: h3
+        speaker: .event-list-item__subheadline
+        link: h3 a@href
+    domains: [kipac.stanford.edu]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      Short talks by visitors and locals; not invited by default (type other).
+      Probe 2026-10-07: Drupal page references Localist but kipac.stanford.edu has no
+      Localist API; events may be syndicated from events.stanford.edu (look for a KIPAC
+      group there). html confirmed meanwhile.
+  - id: stanford-slac-colloquium
+    name: SLAC Colloquium
+    type: colloquium
+    url: https://colloquium.slac.stanford.edu/upcoming-events
+    adapter: html
+    params:
+      list_url: https://colloquium.slac.stanford.edu/upcoming-events
+      item: div.c-view__row
+      fields:
+        date: .c-card__date
+        title: .c-card__title
+        speaker: .speaker-name
+        affiliation: .speaker-affiliation
+        abstract: .c-card__content
+        link: a.c-card__link@href
+    domains: [colloquium.slac.stanford.edu]
+    keeps_past_events: true
+    verified: true
+    notes: Drupal 10. Mondays 4:30 pm.

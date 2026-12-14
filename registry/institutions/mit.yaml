@@ -1,0 +1,68 @@
+# Survey 2026-10-07 (web search + URLs supplied by the group); probed live 2026-10-07.
+id: mit
+name: Massachusetts Institute of Technology
+country: US
+timezone: America/New_York
+series:
+  - id: mit-physics-colloquium
+    name: David and Edith Harris Physics Colloquium
+    type: colloquium
+    url: https://physics.mit.edu/events/david-and-edith-harris-physics-colloquium-series/
+    adapter: unsupported
+    params: {}
+    domains: [physics.mit.edu]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      WordPress; current and past semesters on one page (date, speaker, affiliation,
+      title). Department calendar at physics.mit.edu/events/.
+      Probe 2026-10-07: series page returned HTTP 403 (server refuses automated clients).
+      UNSUPPORTED (2026-10-07): physics.mit.edu returns HTTP 403 to automated clients and no
+      alternative source was found (searched MIT central calendar listings).
+  - id: mit-mki-astrophysics-colloquium
+    name: MKI Astrophysics Colloquium
+    type: colloquium
+    url: https://www.space.mit.edu/events/event-type/astrophysics-colloquium/
+    adapter: html
+    params:
+      list_url: https://www.space.mit.edu/events/
+      item: ul.items li.item
+      fields:
+        date: .excerpt__date
+        title: .excerpt__title
+        speaker: .excerpt__title
+        label: .excerpt__category
+        abstract: .excerpt__the-excerpt
+        link: a.excerpt@href
+      include_pattern: ^Astrophysics Colloquium
+      default_time: '16:00'
+    domains: [www.space.mit.edu]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      WordPress with an "event-type" taxonomy; paginated /page/N/. One text extraction
+      reported The Events Calendar (tribe), another found no tribe markers: probe decides
+      between tribe and html.
+  - id: mit-mki-science-talks
+    name: MKI Monday Afternoon Science Talks
+    type: seminar
+    url: https://www.space.mit.edu/events/
+    adapter: html
+    params:
+      list_url: https://www.space.mit.edu/events/
+      item: ul.items li.item
+      fields:
+        date: .excerpt__date
+        title: .excerpt__title
+        speaker: .excerpt__title
+        label: .excerpt__category
+        abstract: .excerpt__the-excerpt
+        link: a.excerpt@href
+      include_pattern: ^Monday Afternoon Science Talks
+      default_time: '16:00'
+    domains: [www.space.mit.edu]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      Two visiting researchers per session. Event type "Monday Afternoon Science Talks"
+      exists on /events/; its /events/event-type/<slug>/ URL is TBD.

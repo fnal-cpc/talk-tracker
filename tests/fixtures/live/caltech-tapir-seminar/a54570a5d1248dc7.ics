@@ -1,0 +1,1290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//physics.divisions.caltech.edu//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Caltech events: https://physics.caltech.edu/events/seminar-ca
+ lendar/ical?series=250
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+LAST-MODIFIED:20230407T050750Z
+TZURL:https://www.tzurl.org/zoneinfo-outlook/America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZNAME:PDT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZNAME:PST
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Xihui Zhao: Cosmic Ray Magnetohydrodynamics: A New Two-Moment Fram
+ ework with Numerical Implementation
+DTSTART;TZID=America/Los_Angeles:20250926T140000
+DTEND;TZID=America/Los_Angeles:20250926T150000
+DTSTAMP:20261214T102128Z
+UID:Special TAPIR Seminar@Fri Sep 26 14:00:00 2025@physics.divisions.calte
+ ch.edu
+CATEGORIES:
+DESCRIPTION:Xihui Zhao\, Graduate Student\, Astrophysics\, IAS\, Princeton
+  and Tsinghua University\nIn person: 370 Cahill. To Join via Zoom: 851 075
+ 6 7442Abstract:  Cosmic rays (CRs) play a pivotal role in various astrophy
+ sical systems\, delivering feedback that spans a broad range of scales. Ho
+ wever\, modeling their transport remains challenging due to the inherent m
+ ulti-scale nature and microphysical complexities. Recent advancements in t
+ wo-moment CR hydrodynamics have alleviated some of these challenges and de
+ epened our understanding of CR feedback. Yet\, current two-moment methods 
+ may not fully incorporate all possible CR transport processes\, while the 
+ outcome of CR feedback sensitively depends on these underlying microphysic
+ s. Furthermore\, numerical challenges persist\, including instabilities fr
+ om stiff streaming terms and ambiguities in solver design for coupled CR-M
+ HD systems. We develop a two-moment description for CR hydrodynamics from 
+ first principles\, and implement our formulation as a new CR fluid module 
+ to the ATHENA++ code. To test the code\, we investigate the characteristic
+  CR-MHD waves in such systems as benchmarks\, and provide a detailed analy
+ sis of their properties. In this talk\, I will introduce our formulations
+ \, and show the improved performance of our module. I will also share our 
+ preliminary findings of the CR-MHD waves. The paper has been posted on ArX
+ iv: https://arxiv.org/abs/2509.04387.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-310
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Minghao Guo: Accretion and Feedback from Galaxies to Event Horizon
+ s
+DTSTART;TZID=America/Los_Angeles:20251010T140000
+DTEND;TZID=America/Los_Angeles:20251010T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Oct 10 14:00:00 2025@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Minghao Guo\, Graduate Student\, Department of Astrophysical S
+ ciences\, Princeton University\nIn person: 370 Cahill. To Join via Zoom: 8
+ 51 0756 7442Abstract: Accurately modeling supermassive black hole (SMBH) f
+ eeding and feedback from galactic to event horizon scales is a formidable 
+ task\, since it spans nine orders of magnitude in spatial scale and must b
+ e followed over an extended timescale. I will present a series of "zoom-in
+ " simulations that follow gas inflow from galactic scales down to the even
+ t horizon of black holes. The simulations revealed how turbulent\, magneti
+ zed gas with radiative cooling naturally organizes into various flow struc
+ tures: cold filaments that feed the galaxy center\, thick magnetized disks
+  that form on intermediate scales\, and hot\, turbulent flows near the bla
+ ck hole. Furthermore\, I will present a "cyclic zoom" method to capture th
+ e dynamics of accretion flows across a vast range of spatial and temporal 
+ scales. The method can accelerate GRMHD simulations by ~ 10^5 times for pr
+ oblems with large scale separation. As applications\, we simulate Bondi an
+ d rotating torus accretion onto black holes from galactic scales\, coverin
+ g an extremely large dynamic range. In Bondi accretion\, the accretion rat
+ e is suppressed relative to the Bondi rate by ~(10r_g/r_B)^{1/2} with a fe
+ edback efficiency of ~1% for vanishing spin\, and ~ 10% for spin a ~ 0.9. 
+ Our new method likewise holds significant promise for applications to many
+  other problems that need to cover vast spatial and temporal scales\,&nbsp
+ \;from stellar evolution to collapsars\, to fallback accretion\, to long t
+ erm transients of TDE\, to modeling of "little red dots".
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-311
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Roberto Tejada Arevalo: The Evolution of Gas Giant Planets
+DTSTART;TZID=America/Los_Angeles:20251017T140000
+DTEND;TZID=America/Los_Angeles:20251017T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Oct 17 14:00:00 2025@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Roberto Tejada Arevalo\, Graduate Student\, Department of Astr
+ ophysical Sciences\, Princeton University\nIn person: 370 Cahill. To Join 
+ via Zoom: 851 0756 7442Abstract: Over the past decade\, the&nbsp\;Juno&nbs
+ p\;and&nbsp\;Cassini&nbsp\;spacecraft have revealed the existence of inhom
+ ogeneous interior structures in Jupiter and Saturn. Similarly\, measuremen
+ ts of the gravitational field of Uranus have been more compatible with an 
+ inhomogeneous interior for many decades. More recently\, formation models 
+ of the gas giants suggest that these planets may not have started fully co
+ nvective\, as past interior structure models assumed. Inhomogeneous evolut
+ ion is&nbsp\;required to explain the lower-order&nbsp\;gravitational field
+ \, helium abundances\, effective temperatures\, and radii of Jupiter and S
+ aturn via fuzzy&nbsp\;cores and helium rain. Our Saturn evolution models a
+ lign with the recent&nbsp\;Kronoseismology results from&nbsp\;Cassini.&nbs
+ p\; Similarly\, inhomogeneous interior evolution is required to explain th
+ e gravitational harmonics\, radius\,&nbsp\;atmospheric abundances\, and th
+ e long-standing luminosity dichotomy of Uranus and Neptune.&nbsp\; Provide
+ d that all of our Solar System gas giants likely harbor extended regions t
+ hat are stable to convection\,&nbsp\;this has implications for how we mode
+ l giant exoplanet evolution generally. Throughout this work\,&nbsp\;I pres
+ ent new evolution models of the Solar System gas giants\, guided by format
+ ion models and their gravitational harmonic measurements. I will also pres
+ ent new evolution models of gas giant&nbsp\;exoplanets with fuzzy cores to
+  interpret new observations in the era of&nbsp\;JWST&nbsp\;and beyond.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-312
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hyerin Cho: Bridging Scales in Black Hole Accretion and Feedback: 
+ Relativistic Jet linking the Horizon to the Host Galaxy
+DTSTART;TZID=America/Los_Angeles:20251024T140000
+DTEND;TZID=America/Los_Angeles:20251024T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Oct 24 14:00:00 2025@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Hyerin Cho\, Graduate Student\, CfA\, Harvard University\nIn p
+ erson: 370 Cahill. To Join via Zoom: 851 0756 7442Abstract:  Simulating bl
+ ack hole (BH) accretion and feedback from the horizon to galactic scales i
+ s extremely challenging\, as it involves a vast range of scales. Recently
+ \, our multizone method has successfully achieved global dynamical steady-
+ states of hot accretion flows in three-dimensional general relativistic ma
+ gnetohydrodynamic (GRMHD) simulations by tracking the bidirectional intera
+ ction between a non-spinning BH and its host galaxy. In this talk\, we pre
+ sent technical improvements to the method and apply it to spin a=0.9 BHs\,
+  which power relativistic jets. We simulate strongly magnetized Bondi accr
+ etion for various Bondi radii\, RB ≈ 400\, 2e3\, 2e4\, 2e5 rg. We find t
+ hat the BH accretion rate is suppressed with respect to the Bondi rate\, d
+ epending on the Bondi radius RB. However\, despite some variability\, the 
+ time-averaged feedback efficiency is η∼30%\, independent of RB. This su
+ ggests that BH feedback efficiency in hot accretion flows is mainly govern
+ ed by the BH spin (a) rather than by the galactic properties (RB). From th
+ ese first-principles simulations\, we provide a feedback subgrid prescript
+ ion for cosmological simulations.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-313
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Luca Reali: Towards Next-Generation Gravitational-Wave Detectors: 
+ Intermediate-Mass Black Holes and Stochastic Backgrounds
+DTSTART;TZID=America/Los_Angeles:20251031T140000
+DTEND;TZID=America/Los_Angeles:20251031T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Oct 31 14:00:00 2025@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Luca Reali\, Graduate Student\, Astrophysics & Gravitational-W
+ ave Astronomy\, Johns Hopkins University\nIn person: 370 Cahill. To Join v
+ ia Zoom: 851 0756 7442Abstract: Current gravitational-wave observatories 
+ — LIGO\, Virgo\, and KAGRA — have made phenomenal new discoveries that
+  are already making waves in a range of fields from fundamental physics to
+  cosmology. Yet the era of gravitational-wave astronomy is still at its da
+ wn. The next generation of ground-based detectors — Cosmic Explorer in t
+ he US and Einstein Telescope in Europe — will bring a dramatic increase 
+ in sensitivity\, enabling observations across the entire Universe and a co
+ mprehensive census of gravitational-wave sources throughout cosmic history
+ . In this talk\, I will highlight the transformative potential of these de
+ tectors in two key areas: the detection and characterization of intermedia
+ te-mass black holes and the study of stochastic gravitational-wave backgro
+ unds. I will discuss some of the main theoretical and data-analysis challe
+ nges involved — from modeling the formation channels and population prop
+ erties of intermediate-mass black holes to disentangling the multiple comp
+ onents of the stochastic background. Finally\, I will present recent progr
+ ess toward addressing these challenges and realizing the full scientific p
+ otential of next-generation observatories.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-318
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Abinaya Rajamuthukumar: The role of triple evolution in shaping Ga
+ lactic binaries and transients
+DTSTART;TZID=America/Los_Angeles:20251107T140000
+DTEND;TZID=America/Los_Angeles:20251107T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Nov  7 14:00:00 2025@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Abinaya Rajamuthukumar\, Graduate Student\, Astrophysics\, MPA
+ -Garching\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442Abstract:
+  Binary interactions are known to drive many of the most energetic stellar
+  transients\, yet most close binaries reside in triples\, where dynamical 
+ perturbations and coupled evolution can profoundly alter their fates. Usin
+ g models of hierarchical triple evolution\, we find that triples can produ
+ ce a substantial fraction of the Galactic double white dwarf population\, 
+ comparable to the contribution from isolated binaries. In parallel\, tripl
+ e interactions significantly enhance the formation of Type Ia supernova pr
+ ogenitors\, both through circular mergers and eccentric collisions\, yield
+ ing rates comparable to those from binaries. In this talk\, I will present
+  population statistics demonstrating that triple star evolution is a key b
+ ut often overlooked channel in the formation of compact binaries and super
+ nova Ia progenitors.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-314
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zeyuan Xuan: From Gravitational Wave Bursts to Binary Dynamics: Un
+ locking the Astrophysics of Eccentric Sources
+DTSTART;TZID=America/Los_Angeles:20251114T140000
+DTEND;TZID=America/Los_Angeles:20251114T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Nov 14 14:00:00 2025@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Zeyuan Xuan\, Graduate Student\, Physics and Astronomy Departm
+ ent\, UCLA\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442Abstract
+ : In this talk\, I will discuss the population\, detectability\, and astro
+ physical implications of highly eccentric binaries in future mHz gravitati
+ onal wave observations. As natural progenitors of dynamically formed GW so
+ urces\, these systems are promising targets in the local universe. Their u
+ nique signals provide powerful insights into the dynamical formation chann
+ els and astrophysical environments of compact object binaries.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-315
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yixian Chen: Star formation and evolution in AGN disks - general a
+ pplications of planet formation across cosmic scales
+DTSTART;TZID=America/Los_Angeles:20251121T140000
+DTEND;TZID=America/Los_Angeles:20251121T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Nov 21 14:00:00 2025@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Yixian Chen\, Graduate Student\, Department of Astrophysical S
+ ciences\, Princeton University\nIn person: 370 Cahill. To Join via Zoom: 8
+ 51 0756 7442Abstract: Study of stellar objects embedded in AGN accretion d
+ isks has been motivated by i) the disk(s) of stars that possibly formed in
+ -situ in the galactic center\; ii) the super-solar metallicity of classica
+ l quasars independent of redshift\, as well as possible AGN+star origin of
+  Little Red Dots\; iii) quasi-periodic eruptions connected to star-disk co
+ llisions\, and iv) LIGO-Virgo gravitational wave sources potentially born 
+ in gas rich environments. In this talk\, I will introduce some recent prog
+ ress on how we apply frameworks of planetary astrophysics to study stellar
+  evolution in AGN disks - "magnified" version of planetary disks\,&nbsp\; 
+ focusing on what we learn about the accretion process of embedded massive 
+ stars from radiation hydrodynamic simulations\, and how tidal interaction 
+ and turbulence influences the spin and migration of AGN-embedded compact o
+ bjects. I will also introduce some recent studies on formation of sub-sola
+ r neutron stars in collapsar disks - "miniaturized" versions of planetary 
+ disks - and their associated multi-messenger signals\, demonstrating how c
+ reation of orbital systems across vastly different cosmic scales can follo
+ w similar physical principles.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-316
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Soham Mandal: Stellar forensics: tracing the origin of interaction
+ -powered supernovae and Type-Ia supernova remnants
+DTSTART;TZID=America/Los_Angeles:20251205T140000
+DTEND;TZID=America/Los_Angeles:20251205T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Dec  5 14:00:00 2025@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Soham Mandal\, Postdoctoral Fellow\, Department of Astronomy\,
+  University of Virginia\nIn person: 370 Cahill. To Join via Zoom: 851 0756
+  7442Abstract: Interaction with the surrounding media provides an importan
+ t way to learn about the progenitors of supernovae (SNe). A fraction of co
+ re-collapse SNe show signs of strong interaction with the circumstellar ma
+ terial (CSM). Rising evidence points to asymmetry and sustained growth (ov
+ er decades) of the CSM prior to core-collapse. Using a combination of the 
+ stellar evolution code MESA\, a 3D hydrodynamics code\, and a combination 
+ of radiation hydrodynamics and radiative transfer methods\, I will demonst
+ rate how SNe in binary systems can show signs of strong interaction\, and 
+ may appear different when viewed from different directions. In the next pa
+ rt of my talk\, I will venture ahead to the remnant phase and discuss how 
+ interaction in remnants of thermonuclear supernovae (Type-Ia SNRs) reveals
+  the mass of the white dwarf (WD) progenitor. The mass of the WD in turn h
+ olds clue to the explosion mechanism\, which is still poorly constrained f
+ or observed Type-Ia SNe. I will also demonstrate a technique to analyze X-
+ ray and optical observations of SNRs. I will present application of the me
+ thod to two well-known examples\, unveiling whether their progenitor reach
+ ed the Chandrasekhar mass at explosion.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-317
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mudit Garg: Decoding the sub-parsec scale environment of LISA Mass
+ ive Black Hole Binaries
+DTSTART;TZID=America/Los_Angeles:20251211T140000
+DTEND;TZID=America/Los_Angeles:20251211T150000
+DTSTAMP:20261214T102128Z
+UID:Special TAPIR Seminar@Thu Dec 11 14:00:00 2025@physics.divisions.calte
+ ch.edu
+CATEGORIES:
+DESCRIPTION:Mudit Garg\, Postdoctoral Fellow\, Astrophysics\, New York Uni
+ versity\nIn person: NOTE: 312 Cahill. To Join via Zoom: 851 0756 7442Abstr
+ act:  During their final years of inspiral\, Massive Black Hole Binaries (
+ MBHBs) with total mass ∼ [10^4\, 10^7] MSun will radiate Gravitational W
+ aves (GWs) at near-mHz frequencies\, which the recently adopted space-base
+ d mission LISA will observe in the 2030s. Our current understanding is tha
+ t an environment – mainly consisting of gas or stars – is required to 
+ bring MBHBs from a parsec scale to the near-merger stage.&nbsp\; I will de
+ monstrate\, using a realistic Bayesian inference with a complete LISA resp
+ onse model\, the importance of modeling gas-induced perturbations and orbi
+ tal eccentricity in the gravitational waveform of LISA MBHBs to constrain 
+ properties of their environment\, promote synergies with electromagnetic c
+ ounterparts\, reduce biases on inferred binary parameters\, and mitigate s
+ ystematics in tests of general relativity. I will conclude by sharing resu
+ lts from my recent state-of-the-art hydrodynamical study\, which\, for the
+  first time\, directly measures gas torques and gas-induced GW dephasings 
+ for a MBHB system\, a year away from its merger. LISA will launch in a dec
+ ade\, making this exploration exciting and valuable in unlocking the myste
+ ries of MBHB evolution.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/special-tapir-semi
+ nar-21
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shri Kulkarni: Metastable helium in the upper thermosphere
+DTSTART;TZID=America/Los_Angeles:20251212T140000
+DTEND;TZID=America/Los_Angeles:20251212T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Dec 12 14:00:00 2025@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Shri Kulkarni\, Professor\, Astronomy and Planetary Science\, 
+ Caltech\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442Abstract: S
+ PHEREx\, a recently launched astronomy mission\, detected a bright 1.083 m
+ icron emission feature in the commissioning data. The PI group attributed 
+ this feature to the He I 1.0833 micron triplet line.&nbsp\; In this semina
+ r I review the physics and aeronomy of this well-known line of atmospheric
+  origin.&nbsp\; SPHEREx is in a dawn-dusk sun-synchronous polar orbit\, ci
+ rcling the earth nearly 15 times a day and observingclose to the terminato
+ r plane.&nbsp\; With a height of 650 km\, SPHEREx is located in the upper 
+ thermosphere that is dominated by atomic oxygen and helium.&nbsp\; The He 
+ I line is a result of resonance scattering of solar photons by metastable 
+ helium atoms.&nbsp\; It appears that SPHEREx has the capacity to provide a
+  rich dataset (global\, daily\, and2-minute cadence) of the column density
+  of metastable helium in the upper thermosphere.&nbsp\; As an example of t
+ his assertion\, with data from just one orbit\,&nbsp\; the winter helium b
+ ulge was readily seen.&nbsp\; Metastable helium should be of interest to a
+ stronomers since it provides&nbsp\;a handle on studying the exosphere of e
+ arth.  Helium in the thermosphere is of considerable interest to operators
+  of low-earth orbiting (LEO) satellites\, since drag in the thermosphere i
+ s the primary cause of the decay of these satellites.  SPHEREx\, along wit
+ h&nbsp\;on-going ground-based studies (passive NIRspectroscopy\, lidar\, i
+ ncoherent scatter radar)\, is poised to contribute to this topic.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-319
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tatsuya Daniel: Modified Theories of Gravity\, Parity\, and the Da
+ rk Sector
+DTSTART;TZID=America/Los_Angeles:20260122T140000
+DTEND;TZID=America/Los_Angeles:20260122T150000
+DTSTAMP:20261214T102128Z
+UID:Special TAPIR Seminar@Thu Jan 22 14:00:00 2026@physics.divisions.calte
+ ch.edu
+CATEGORIES:
+DESCRIPTION:Tatsuya Daniel\, Postdoctoral Fellow\, Trottier Space Institut
+ e\, McGill University\nIn person: NOTE: 312 Cahill. To Join via Zoom: 851 
+ 0756 7442Abstract: Motivated by open questions such as the matter-antimatt
+ er asymmetry\, the dark sector\, and a quantum theory of gravity\, I will 
+ talk about theories beyond the standard cosmological and gravitational par
+ adigms\, in particular the theoretical and observational prospects of such
+  theories. I will explain a parameterization I developed to use gravitatio
+ nal waves (GWs) for constraining a wide class of theories beyond general r
+ elativity (GR) in explicitly parity-violating and parity-invariant contrib
+ utions. Such theories can contain candidates for the dark sector\, includi
+ ng axions\, Kalb-Ramond dark matter\, U(1) vector fields\, and the dilaton
+ . As such\, this parameterization facilitates probing beyond-GR theories u
+ sing compact objects\, galactic halos\, and cosmological evolution\, in ad
+ dition to other observational windows aside from GWs.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/special-tapir-semi
+ nar-22
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aasim Jan: Waveform Systematics Across the Gravitational-Wave Spec
+ trum: From LIGO to LISA
+DTSTART;TZID=America/Los_Angeles:20260123T140000
+DTEND;TZID=America/Los_Angeles:20260123T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Jan 23 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Aasim Jan\, Graduate Student\, Center for Gravitational Physic
+ s\, University of Texas\, Austin\nIn person: 370 Cahill. To Join via Zoom:
+  851 0756 7442Abstract: Theoretical predictions of gravitational waveforms
+  play a central role in gravitational-wave astronomy\, providing the criti
+ cal link between theory and observation that enables the detection and int
+ erpretation of compact-binary signals. However\, both numerical relativity
+  and waveform approximants are subject to systematic errors\, which can bi
+ as our astrophysical\, cosmological\, and fundamental-physics inference. A
+ s gravitational-wave detectors continue to improve in sensitivity\, the im
+ pact of these waveform uncertainties becomes increasingly significant. In 
+ this talk\, I will review the primary sources of error in current waveform
+  predictions. Then\, I will discuss how these uncertainties propagate into
+  inference for both observed events and synthetic signals. I will then exp
+ lore the implications of waveform systematics for the future space-based d
+ etector\, LISA. I will conclude by outlining key challenges and strategies
+  required to ensure robust\, unbiased scientific inference from upcoming g
+ ravitational-wave observations.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-320
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Catherine Blume: An introduction to solar inertial waves
+DTSTART;TZID=America/Los_Angeles:20260206T140000
+DTEND;TZID=America/Los_Angeles:20260206T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Feb  6 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Catherine Blume\, Graduate Student\, Astrophysical & Planetary
+  Sciences\, UColorado Boulder\nIn person: 370 Cahill. To Join via Zoom: 85
+ 1 0756 7442Abstract: Over the past seven years\, a veritable menagerie of 
+ inertial oscillations---waves for which the Coriolis force is the restorin
+ g force---have been observed on the Sun. This has raised two very importan
+ t questions: what is their dynamical impact on the physical processes in t
+ he Sun\, and can we use them as a seismic probe of the solar interior? Thi
+ s talk will use 3D numerical simulation results of the solar interior to p
+ rovide an overview of the state of solar inertial wave research and explor
+ e the different kinds of waves\, their physical impact\, and their potenti
+ al helioseismic utility.&nbsp\;
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-321
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Noam Soker: THIS SEMINAR HAS BEEN CANCELED
+DTSTART;TZID=America/Los_Angeles:20260306T140000
+DTEND;TZID=America/Los_Angeles:20260306T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Mar  6 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Noam Soker\, Professor\, Department of Physics\, Technion - Is
+ rael Institute of Technology\nIn person: 370 Cahill. To Join via Zoom: 851
+  0756 7442Abstract: THIS SEMINAR HAS BEEN CANCELED
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-326
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hector Iglesias: Hybridization of WaSABI-C inspirals with numerica
+ l relativity waveforms for quasi-circular\, spin-aligned\, asymmetric blac
+ k hole binaries
+DTSTART;TZID=America/Los_Angeles:20260313T140000
+DTEND;TZID=America/Los_Angeles:20260313T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Mar 13 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Hector Iglesias\, Graduate Student\, Weinberg Institute\, Univ
+ ersity of Texas\, Austin\nIn person: 370 Cahill. To Join via Zoom: 851 075
+ 6 7442Abstract: In recent years the gravitational waveform modeling commun
+ ity has made significant advances in modeling asymmetric\, spinning black 
+ hole binaries. For instance\, the third SXS numerical relativity (NR) cata
+ log of binary black hole simulations includes state-of-the-art simulations
+  at higher mass ratios with moderate spins\; and with the release of the W
+ aSABI-C waveform model\, a synthesis of first- and second-order gravitatio
+ nal self-force results with high-order post-Newtonian expansions\, the dyn
+ amics of binaries across a wide range of mass ratios\, spins\, and orbital
+  separations can be accurately captured. Though each modeling approach has
+  its limitations — NR becoming prohibitively expensive for large mass ra
+ tios and long waveform lengths\; the WaSABI-C model being restricted to th
+ e inspiral stage of the binary evolution — by hybridizing their waveform
+ s we can extend the validity of either approach across parameter space\, b
+ ridging the gap between NR and perturbative methods.&nbsp\;In this talk\, 
+ I will begin by reviewing previous work regarding the hybridization of sel
+ f-force and NR waveforms for non-spinning\, quasi-circular black hole bina
+ ry systems. I will then present NR waveforms hybridized with WaSABI-C insp
+ irals for quasi-circular systems in which the black hole spins are aligned
+  or anti-aligned with the orbital angular momentum\, and discuss ongoing w
+ ork towards building a surrogate model trained against these hybrid wavefo
+ rms.&nbsp\;The hybrid waveforms are constructed from a set of spin-aligned
+ \, quasi-circular NR waveforms from the SXS catalog with mass ratios spann
+ ing 1:1 to 1:15 and primary and secondary spins ranging from -0.8 to 0.8.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-322
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Adrian Ka-Wai Chung: Black-hole METRICS\, ringdown and fundamental
+  physics
+DTSTART;TZID=America/Los_Angeles:20260403T140000
+DTEND;TZID=America/Los_Angeles:20260403T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Apr  3 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Adrian Ka-Wai Chung\, Postdoctoral Fellow\, DAMTP\, University
+  of Cambridge\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442Abstr
+ act: Most gravitational-wave signals detected by the LIGO–Virgo–KAGRA 
+ network originate from binary black-hole coalescences. The newly formed bl
+ ack hole is highly distorted immediately after the merger and gradually se
+ ttles into a stationary state by emitting gravitational waves. These waves
+  exhibit a discrete set of exponentially decaying frequencies known as qua
+ sinormal modes. The corresponding phase\, called the ringdown\, encodes th
+ e unique fingerprint of the final black hole. Analyzing quasinormal modes 
+ provides a powerful avenue to probe fundamental physics\, including string
+ ent tests of general relativity in the strong-field regime. However\, obta
+ ining the quasinormal-mode spectrum of generic black holes presents severe
+  mathematical challenges\, as it requires solving a complex system of coup
+ led partial differential equations. In this talk\, I will introduce METRIC
+ S\, Metric pErTuRbations wIth speCtral methodS\, a spectral formalism that
+  overcomes these difficulties and enables precise computation of quasinorm
+ al-mode spectra for general black holes. I will demonstrate how METRICS ca
+ n be applied to a range of modified gravity theories motivated by high-ene
+ rgy physics\, including axi-dilaton\, dynamical Chern–Simons\, and Einst
+ ein–scalar–Gauss–Bonnet theories\, to conduct ringdown-only tests of
+  gravity. These analyses yield\, among other results\, the first observati
+ onal constraints on axi-dilaton gravity. I will conclude by outlining futu
+ re applications of METRICS for extracting new insights into fundamental ph
+ ysics through black-hole ringdowns.&nbsp\;
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-329
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ethan Taylor: The emergence of globular clusters and globular-clus
+ ter-like dwarfs at the EDGE of galaxy formation
+DTSTART;TZID=America/Los_Angeles:20260409T140000
+DTEND;TZID=America/Los_Angeles:20260409T150000
+DTSTAMP:20261214T102128Z
+UID:Special TAPIR Seminar@Thu Apr  9 14:00:00 2026@physics.divisions.calte
+ ch.edu
+CATEGORIES:
+DESCRIPTION:Ethan Taylor\, Postdoctoral Fellow\, School of Mathematics and
+  Physics\, University of Surrey\, UK\n\nIn person: 370 Cahill. To Join via
+  Zoom: 868 5298 8404ABSTRACT: Globular clusters&nbsp\;(GCs) are amongst th
+ e oldest and densest stellar systems in the Universe\, yet how they form r
+ emains an enduring puzzle. I will present a suite of state-of-the-art cosm
+ ological simulations in which both dark matter-free GCs and dark matter ri
+ ch dwarf galaxies naturally emerge in LCDM. I show that these objects inha
+ bit distinct locations in the size-luminosity plane and that they have a s
+ imilar ages\, age-spread\, metallicity and metallicity-spread to GCs and d
+ warfs in the nearby Universe.While half of GCs form through standard star 
+ formation\, the rest are triggered by mergers\; these "merger-born" cluste
+ rs are more isolated and likely to survive. Using N-body simulations\, I s
+ how that surviving GCs can tidally evolve into the extreme size-luminosity
+  regions occupied by unclassified objects. I predict these objects will ha
+ ve high metallicity ([Fe/H]&gt\;-2) with low spreads. Finally\, I introduc
+ e "globular cluster-like dwarfs" (GCDs)—objects that have formed within 
+ low-mass halos at high redshift (z&gt\;5) that bridge the gap between GCs 
+ and dwarfs. I discuss how GCDs can be used to probe dark matter and the fi
+ rst metal-free stars.
+URL:https://physics.caltech.edu/events/seminar-calendar/special-tapir-semi
+ nar-23
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alejandro Cárdenas-Avendaño: Trapping in Strong Gravity: From Bl
+ ack Hole Images to Gravitational Turbulence
+DTSTART;TZID=America/Los_Angeles:20260410T140000
+DTEND;TZID=America/Los_Angeles:20260410T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Apr 10 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Alejandro Cárdenas-Avendaño\, Assistant Professor\, Physics 
+ Department\, Wake Forest University\nIn person: 370 Cahill. To Join via Zo
+ om: 851 0756 7442Abstract: Trapping is one of the most striking features o
+ f wave propagation in strong gravity\, and it can shape physics in dramati
+ cally different ways. In this talk\, I will explore two such manifestation
+ s. On the one hand\, unstable trapping at the photon sphere of a black hol
+ e controls the structure of photon rings\, whose characterization can prov
+ ide direct information about the spacetime and\, in particular\, the spin 
+ of black holes through horizon-scale imaging. On the other hand\, stable t
+ rapping can lead to long-lived perturbations and turbulent dynamics. By st
+ udying scalar waves on a fixed background with stable trapping\, I will di
+ scuss how gravitational turbulence can develop and what this may teach us 
+ about the nonlinear stability of exotic compact objects and higher-dimensi
+ onal spacetimes. These two scenarios illustrate how the properties of trap
+ ped waves can reveal both observable signatures of astrophysical black hol
+ es and fundamental properties of gravitational dynamics.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-323
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Matias Castro-Tapia: Crystallization\, Convection\, and Magnetism 
+ in White Dwarf Stars
+DTSTART;TZID=America/Los_Angeles:20260417T140000
+DTEND;TZID=America/Los_Angeles:20260417T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Apr 17 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Matias Castro-Tapia\, Graduate Student\, Department of Physics
+ \, McGill University\nIn person: 370 Cahill. To Join via Zoom: 851 0756 74
+ 42Abstract: White dwarf (WD)&nbsp\;stars&nbsp\;are the final evolutionary 
+ stage of most&nbsp\;stars&nbsp\;in the Galaxy. During WD&nbsp\;cooling\, t
+ he dense\, strongly coupled plasma in their interiors can form a solid lat
+ tice from the core outward. Such a phase transition not only releases late
+ nt heat\, which delays&nbsp\;cooling\, but also induces a compositional bu
+ oyancy instability in the remaining liquid (coupled plasma). This instabil
+ ity drives convection that mixes the material and can potentially power a 
+ dynamo\, generating a magnetic field. Recent observations show that highly
+  magnetized WDs appear preferentially at late cooling ages\, when a signif
+ icant portion of the WD interior is predicted to be crystallized. In this 
+ talk\, I present results that combine mixing-length theory\, WD evolutiona
+ ry models\, and hydrodynamical simulations to investigate crystallization-
+ driven convection in WD interiors in detail. These results are used to est
+ imate the strength of the magnetic field and its evolution as it reaches t
+ he surface of the WD. We compare the model predictions with observations a
+ nd evaluate the feasibility of the crystallization-driven dynamo. Addition
+ ally\, toward the end of the talk\, I discuss some improvements we propose
+  in current cooling models that include crystallization\, as well as alter
+ native scenarios that may explain magnetism in WDs.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-324
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tal Adi: Gravitational-wave observables beyond timing: astrometry 
+ and weak lensing probes
+DTSTART;TZID=America/Los_Angeles:20260424T140000
+DTEND;TZID=America/Los_Angeles:20260424T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Apr 24 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Tal Adi\, Postdoctoral Fellow\, Department of Physics and Astr
+ onomy\, USC\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442Abstrac
+ t: Gravitational waves are traditionally detected through timing or interf
+ erometric measurements\, but they also induce observable distortions in ph
+ oton propagation. In this talk\, I discuss alternative probes of gravitati
+ onal waves based on angular deflections and shape distortions\, focusing o
+ n astrometry and weak lensing surveys. I will present ongoing efforts with
+ in our group to explore astrometric detection using Kepler data\, highligh
+ ting both the potential of high-cadence observations and the challenges po
+ sed by instrumental systematics. In particular\, I will discuss the role o
+ f differential velocity aberration as the dominant systematic and show how
+  controlled simulations can be used to understand its impact on the signal
+ .I will then describe my recent work on gravitational-wave-induced weak le
+ nsing\, focusing on how the sensitivity of shear measurements is determine
+ d by survey characteristics and source properties\, including the distribu
+ tion of galaxy angular sizes. Finally\, I will outline how combining timin
+ g\, astrometry\, and lensing measurements can enable a multi-probe approac
+ h to gravitational-wave detection.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-325
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stacy Kim: EDGE:  Constraining dark matter with the smallest dwarf
+  galaxies
+DTSTART;TZID=America/Los_Angeles:20260501T140000
+DTEND;TZID=America/Los_Angeles:20260501T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri May  1 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Stacy Kim\, Nashman/CTAC Postdoctoral Fellow\, Carnegie Observ
+ atories\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442Abstract: D
+ warf galaxies are powerful probes of the identity of dark matter---one of 
+ the biggest outstanding questions in astrophysics today---as they are comp
+ osed predominantly of dark matter. I present a new suite of EDGE simulatio
+ ns of dwarf galaxies in warm dark matter (WDM)\, and show how their observ
+ able properties are impacted by the slower growth histories halos experien
+ ce in WDM. In particular\, dwarf galaxies are not only less abundant in WD
+ M but are also fainter\, implying that constraints based on abundance or l
+ uminosity functions may need to be revised to include these baryonic effec
+ ts. Ultimately\, the most powerful constraints may come from jointly const
+ raining multiple dwarf properties affected by dark matter growth histories
+ . I also show how the abundance of the smallest dwarfs that form in EDGE\,
+  globular cluster-like dwarf galaxies (GCDs)\, which are hosted by ~10^7 M
+ sun halos\, are impacted by WDM\, and how they may provide some of the tig
+ htest constraints on dark matter in the era of deep\, wide-field surveys.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-327
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chiara Anselmo: Two complementary approaches to gravitational-wave
+  data analysis
+DTSTART;TZID=America/Los_Angeles:20260508T140000
+DTEND;TZID=America/Los_Angeles:20260508T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri May  8 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Chiara Anselmo\, Graduate Student\, Department of Physics\, Un
+ iversity of Milano-Bicocca (TAPIR VSR - 4/13/26-7/13/26)\nIn person: 370 C
+ ahill. To Join via Zoom: 851 0756 7442Abstract: Gravitational-wave (GW) ob
+ servations of black-hole binaries provide access to both the properties of
+  individual events and the statistical behavior of their populations. In t
+ his talk\, I present two complementary approaches to GW data analysis that
+  adopt distinct physical assumptions and methodologies.First\, I discuss a
+  recent analysis of the ringdown signal from the event GW190521 using wave
+ form models that incorporate spin-induced precession. Within a neural-netw
+ ork-based inference framework\, I show that modeling precession in the pro
+ genitor binary yields modest yet systematic shifts in the recovered binary
+  parameters compared with non-precessing analyses.I then turn to ongoing w
+ ork on population-level inference of black-hole binaries formulated at pas
+ t-time infinity. Using synthetic catalogs\, this approach addresses the ch
+ allenge of consistently incorporating orbital eccentricity in this limit. 
+ I outline the current limitations of inference in this regime\, and a poss
+ ible resolution based on the role of orbital angular momentum.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-330
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bindesh Tripathi: Beyond Parker: The Origin of Cosmic Magnetic Fie
+ lds
+DTSTART;TZID=America/Los_Angeles:20260515T140000
+DTEND;TZID=America/Los_Angeles:20260515T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri May 15 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Bindesh Tripathi\, Postdoctoral Research Scientist\, Departmen
+ t of Physics\, Columbia University\nONLINE ONLY -- To Join via Zoom: 851 0
+ 756 7442Abstract: Magnetic fields are ubiquitous in nature\, yet their ori
+ gin remains a fundamental puzzle.&nbsp\; Eugene Parker's 1955 paradigm—t
+ he ⍺-dynamo—attributed these fields to helical fluid motions.&nbsp\; H
+ owever\, this framework faced a significant challenge in the 1990s:&nbsp\;
+  Alfvénization\, the alignment of turbulent flows and magnetic fields\, w
+ as found to suppress helical dynamos.In this talk\, I demonstrate that Alf
+ vénization actually drives large-scale magnetic field generation in the p
+ resence of a non-uniform shear flow.&nbsp\; This robust mechanism requires
+  no rotation or helical driving and applies universally\, from laboratory 
+ plasmas and stellar interiors to black hole accretion flows and neutron st
+ ar mergers. (Reference: https://www.nature.com/articles/s41586-025-09912-0
+  )
+LOCATION:Online Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-331
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semih Tuna: Magnetic Relaxation and the Landscape of Stable Magnet
+ ic Equilibria in Stellar Interiors
+DTSTART;TZID=America/Los_Angeles:20260522T140000
+DTEND;TZID=America/Los_Angeles:20260522T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri May 22 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Semih Tuna\, Graduate Student\, Metzger Group\, Department of 
+ Physics\, Columbia University\nIn person: 370 Cahill. To Join via Zoom: 85
+ 1 0756 7442Abstract: Magnetic fields can persist as long-lived\, stable co
+ nfigurations in stellar interiors. In non-degenerate stars\, internal fiel
+ ds are promising agents of angular momentum redistribution\; in neutron st
+ ars\, they can heat the interior\, power quiescent luminosity\, and couple
+  to the crust to drive surface activity. At the same time\, astroseismolog
+ y is beginning to provide indirect probes of these hidden fields. Despite 
+ this growing observational relevance\, we still lack a systematic theory f
+ or the space of magnetic equilibria in stellar interiors and how these equ
+ ilibria depend on their dynamo-generated initial conditions.In this talk\,
+  I frame the formation of stable magnetic configurations as a relaxation p
+ roblem constrained by magnetic helicity and stable stratification of the s
+ tar. This motivates a compact ‘phase space' of magnetic equilibria descr
+ ibed by four quantities: (i) the fractional helicity\, (ii) the ratio of B
+ runt–Väisälä to Alfvén frequencies\, (iii) the toroidal-to-poloidal 
+ magnetic energy ratio\, and (iv) a characteristic length scale of the magn
+ etic field. I discuss candidate theories for stratified MHD relaxation tha
+ t predict how these quantities evolve from initial to final states. I then
+  present results from numerical experiments where I test these theories by
+  solving the equations of MHD in global\, three-dimensional geometry of th
+ e star using Dedalus. Our preliminary results&nbsp\;highlight the necessit
+ y of net magnetic helicity for stable equilibria\, suggest&nbsp\;different
+  evolutionary tracks for predominantly poloidal vs. toroidal fields\, and 
+ roughly confirm existing stability bounds on toroidal-to-poloidal ratio\, 
+ extending them to non-axisymmetric\, small scale equilibria. By independen
+ t control over all four parameters characterizing the initial conditions o
+ f magnetic relaxation\, including magnetic helicity\, our numerical setup 
+ enables a systematic study of stable magnetic structures in stars\, and th
+ eir implications for stellar evolution and astroseismic observations.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-328
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jayana Saes: Universal Relations with Dynamical Tides
+DTSTART;TZID=America/Los_Angeles:20260529T140000
+DTEND;TZID=America/Los_Angeles:20260529T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri May 29 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Jayana Saes\, Graduate Student\, Physics Department\, UIUC\nIn
+  person: 370 Cahill. To Join via Zoom: 851 0756 7442Abstract: Observations
+  of neutron stars and the precise measurement of their macroscopic propert
+ ies have provided valuable insights into fundamental physics\, both by con
+ straining the behavior of nuclear matter under extreme conditions and by e
+ nabling tests of general relativity in the strong-field regime. In this co
+ ntext\, equation-of-state-insensitive or "quasi-universal"&nbsp\;relations
+  between key observables\, such as the compactness\, dimensionless static 
+ tidal deformability\, and moment of inertia\, play a crucial role in conne
+ cting different measurable observables while minimizing uncertainties due 
+ to the yet unknown equation-of-state. In this talk\, I will present a new 
+ quasi-universal relations between the static\, dimensionless tidal deforma
+ bility (\\Lambda^(0)) and its leading-order dynamical correction (\\Lambda
+ ^(2))\, as well as between \\Lambda^(0) and a combination of these paramet
+ ers (\\sqrt(\\Lambda^(0)/\\Lambda^(2)))\, obtained from the small-frequenc
+ y expansion of the relativistic tidal response. We test these relations ac
+ ross a representative set of 59 equations of state\, finding that the equa
+ tion-of-state dependence does not exceed ~5% for the \\Lambda^(0)--\\Lambd
+ a^(2) relation and ~2.8% for the \\Lambda^(0)--\\sqrt(\\Lambda^(0)/\\Lambd
+ a^(2))&nbsp\;relation. This indicates a high degree of universality and of
+ fers a simplified framework for incorporating dynamical tidal effects into
+  gravitational-wave modeling. Furthermore\, we compare the dynamical tidal
+  response against different recent strategies (a Taylor expansion and a on
+ e-mode approximation) to model the dynamical tide. We find that both model
+ s are capable of capturing the frequency-dependent behavior of the dynamic
+ al tidal deformability\, with the one-mode approximation agreeing better w
+ ith the dynamical response than the Taylor expansion in most of the parame
+ ter space.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-333
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Adrian Fraser: Thermohaline mixing in oceans and stars\, and 3D si
+ mulations in extreme regimes
+DTSTART;TZID=America/Los_Angeles:20260605T140000
+DTEND;TZID=America/Los_Angeles:20260605T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Jun  5 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Adrian Fraser\, NSF Postdoctoral Fellow\, Applied Math Departm
+ ent\, University of Colorado\, Boulder\nIn person: 370 Cahill. To Join via
+  Zoom: 851 0756 7442Abstract: The same kinds of double-diffusive convectio
+ n (DDC) that occur in the oceans also occur in stellar interiors\, where t
+ hey provide key forms of chemical mixing in radiation zones and are though
+ t to explain some discrepancies between observations and standard stellar 
+ models. I will discuss how the salt finger branch of DDC\, which occurs in
+  tropical ocean waters\, can explain a particular discrepancy in red giant
+  branch stars\, and how its likely occurrence in polluted WDs raises conce
+ rns with inferred rates of accretion from these WDs' debris disks. I will 
+ also show that the dynamics of salt fingers in these stars are often surpr
+ isingly similar to oceans (despite the enormous difference in fluid proper
+ ties between stellar plasmas and salt water)\, and that the large body of 
+ work studying salt fingers at large Prandtl numbers can indeed be used to 
+ understand their dynamics inside stars.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-332
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucy McNeill: Some New Ideas in Stellar Explosions
+DTSTART;TZID=America/Los_Angeles:20260911T140000
+DTEND;TZID=America/Los_Angeles:20260911T150000
+DTSTAMP:20261214T102128Z
+UID:Special TAPIR Seminar@Fri Sep 11 14:00:00 2026@physics.divisions.calte
+ ch.edu
+CATEGORIES:
+DESCRIPTION:Lucy McNeill\, Assistant Professor\, Department of Astronomy\,
+  Kyoto University\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442W
+ hite dwarf stars are the most common remnant of stars after they die. Unli
+ ke our Sun\, most stars are born orbiting with a companion star in a binar
+ y. White dwarfs in binary star systems can explode as Type Ia supernova ex
+ plosions\, which are frequently observed in distant Galaxies (Nobel Prize 
+ in Physics 2011).&nbsp\;In the past few years\, the Zwicky Transient Facil
+ ity (ZTF) has&nbsp\;detected dozens of nearby double white dwarf binaries 
+ which should merge&nbsp\;in the next thousands of years. To our surprise\,
+  all of these white dwarfs are hot and large. In this talk I will summaris
+ e our recently published work (McNeill and Hirai 2025). Inspired by the su
+ ccess of tidal heating theory in explaining temperatures of hot-Jupiter ex
+ oplanets\, we generalised the theory of tidal heating to white dwarf stars
+ . Tidal forces inevitably heat up\, and inflate white dwarfs in short peri
+ od binaries (orbiting faster than ~ once per hour)\, consistent with the e
+ merging observational context from ZTF. This restricts the kinds of binary
+  star systems which make Type Ia supernovae\, disfavouring the double dege
+ nerate scenario for type Ia supernovae progenitors.Time permitting\, I wil
+ l also introduce some recent work related to exploding massive stars. Whil
+ e these rare stars only make up ~1% of the population\, their terminal exp
+ losions at the collapse of their iron cores power the most energetic explo
+ sions in the Universe. For example\, the core collapse of rapidly rotating
+  massive stars are thought to produce&nbsp\;the long&nbsp\;gamma ray burst
+ s which&nbsp\;accompany Type Ic supernova explosions. I will present a new
+  3D simulation of a rapidly rotating Wolf-Rayet star during the final oxyg
+ en (O) shell burning phase. Rather than well-defined rigidly rotating conv
+ ective regions\, specific angular momentum prefers to be mixed across the 
+ whole star. This dynamical state should be realised for any massive star w
+ hich undergoes a convective "shell merger"\, which are thought to occur be
+ tween O/Ne/C shells in at least 40% of core-collapse progenitors. I will s
+ how that pre-collapse shell mergers can provide initial conditions require
+ d for the most energetic magnetar-driven explosions ~10^52 erg\, currently
+  unattainable&nbsp\;in 3D core-collapse explosion simulations.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/special-tapir-semi
+ nar-24
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hannalore Gerling-Dunsmore: Self-Gravity and In-Situ Object Format
+ ion in AGN Disks
+DTSTART;TZID=America/Los_Angeles:20260918T140000
+DTEND;TZID=America/Los_Angeles:20260918T150000
+DTSTAMP:20261214T102128Z
+UID:Special TAPIR Seminar@Fri Sep 18 14:00:00 2026@physics.divisions.calte
+ ch.edu
+CATEGORIES:
+DESCRIPTION:Hannalore Gerling-Dunsmore\, Graduate Student\, Astrophysical 
+ & Planetary Sciences 391 UCB\, University of Colorado\, Boulder\nIn person
+ : 370 Cahill. To Join via Zoom: 851 0756 7442ABSTRACT: Simple hydrodynamic
+ al models predict that the accretion disks of active galactic nuclei (AGN)
+  become unstable against gravitational instability (GI) at large radii and
+  thus fragment into stars. However\, as observations fail to find the expe
+ cted stellar populations\, it has long been assumed that AGN disks stabili
+ ze through some undetermined mechanism. Using 3D shearing box simulations
+ \, we investigate the ability of MRI to stabilize an AGN accretion disk ag
+ ainst GI by driving magnetic pressure dominance within the disk. We find t
+ hat the magnetic pressure generated by MRI in the magnetically dominated r
+ egime is sufficient to stabilize an AGN disk against GI\, even if the disk
+  experiences a period of extreme instability against GI. Conversely\, we f
+ ind that gas dominated disks do not stabilize against GI and in the strong
+ ly self-gravitating case\, fragment as MRI saturates. Further\, we find th
+ at in disks that do not undergo catastrophic fragmentation\, MRI appears t
+ o evolve normally\, regardless of presence or strength of self-gravity. Fi
+ nally\, we show that the significant metal enrichment of Mrk 573 can be ex
+ plained by a highly conservative model for in situ\, embedded star formati
+ on in the outer regions of the accretion disk of Mrk 573's central superma
+ ssive black hole. Further\, we show that only a thick disk can produce a s
+ ufficiently large population of massive stars to explain the observed enri
+ chment\, while also showing that only a thick disk could successfully trap
+  the supernova ejecta required to enrich the AGN's outflows. We also show 
+ that said disk likely extends to the edge of the SMBH's sphere of influenc
+ e.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/special-tapir-semi
+ nar-25
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Devin Becker: Ringdown from Eccentric Binary Black Hole Coalescenc
+ es in the Extreme Mass Ratio Regime
+DTSTART;TZID=America/Los_Angeles:20260925T140000
+DTEND;TZID=America/Los_Angeles:20260925T150000
+DTSTAMP:20261214T102128Z
+UID:Special TAPIR Seminar@Fri Sep 25 14:00:00 2026@physics.divisions.calte
+ ch.edu
+CATEGORIES:
+DESCRIPTION:Devin Becker\, Graduate Student\, Kavli Institute\, MIT\nIn pe
+ rson: 370 Cahill. To Join via Zoom: 851 0756 7442ABSTRACT: Black hole bina
+ ries with extreme mass ratios will be critical targets for the forthcoming
+  Laser Interferometer Space Antenna (LISA) mission. The extreme-mass-ratio
+  limit also provides useful tools for studying the dynamics of compact bin
+ ary systems and the gravitational waves they emit. Using an eccentric Ori
+ –Thorne procedure\, we build worldlines that describe the full inspiral 
+ and plunge of a small body on an initially eccentric orbit of a Kerr black
+  hole. We then calculate the gravitational waves associated with these tra
+ jectories with a code that solves the Teukolsky equation in the time domai
+ n. The ringdown from such a waveform consists of a spectrum of Kerr quasin
+ ormal modes (QNMs)\, followed by a power-law tail.In this work\, we examin
+ e the impact of orbital eccentricity and its associated phase parameter\, 
+ the radial anomaly angle\, on the excitation of QNMs and power-law tails. 
+ For some anomaly angles\, the relative excitations of QNMs are essentially
+  indistinguishable from those excited in quasi-circular coalescences. Cons
+ istent with other recent studies\, we find that eccentricity tends to ampl
+ ify the late-time power-law tail\, though the amount of this amplification
+  varies significantly with orbital anomaly. We thus find that eccentricity
+  can have a distinct impact on the late-time coalescence waveform\, but th
+ e interplay of eccentricity and orbital anomaly complicates this impact.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/special-tapir-semi
+ nar-26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zachary Gelles: Signatures of Black Hole Spin and Plasma Accelerat
+ ion in Jet Polarimetry
+DTSTART;TZID=America/Los_Angeles:20261002T140000
+DTEND;TZID=America/Los_Angeles:20261002T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Oct  2 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Zachary Gelles\, Graduate Student\, Department of Physics\, Pr
+ inceton University\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442
+ ABSTRACT: Supermassive black holes launch luminous\, relativistic jets tha
+ t are observed at parsec-level scales. While black hole spin is believed t
+ o play an important role in powering these jets\, the spin parameter has p
+ roven difficult to measure directly. In this talk\, I will discuss how bla
+ ck hole spin imprints itself on surrounding magnetic fields\, yielding a n
+ ew observable signature of spin. Specifically\, I will show how black hole
+  spin "winds up" the magnetic field at critical surfaces called light cyli
+ nders\, where plasma begins to accelerate into an inflow or an outflow. Us
+ ing a combination of semi-analytic models and numerical simulations\, I wi
+ ll then demonstrate that this wind-up translates into spatial polarization
+  swings in the emission\, which can be observed through radio interferomet
+ ry. This technique would allow us to constrain supermassive black hole spi
+ ns and jet Lorentz factors with forthcoming observations of several nearby
+  AGN.Based on arXiv:2410.00954\, arXiv:2601.13307\, arXiv:2606.12518
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-334
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Abhishek Hegade: Importance of accretion disk-driven torques on ex
+ treme mass ratio inspirals
+DTSTART;TZID=America/Los_Angeles:20261009T140000
+DTEND;TZID=America/Los_Angeles:20261009T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Oct  9 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Abhishek Hegade\, Associate Research Scholar\, Department of P
+ hysics\, Princeton\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442
+ ABSTRACT:   Extreme-mass-ratio inspirals (EMRIs) are among the primary tar
+ gets of space-based gravitational-wave detectors such as the Laser Interfe
+ rometer Space Antenna (LISA). If the secondary orbits an actively accretin
+ g supermassive black hole (SMBH)\, torques exerted by the accretion disk o
+ n the EMRI can play an important role in both its formation and subsequent
+  evolution. In this talk\, I will describe a framework for modeling relati
+ vistic disk–EMRI interactions and show that relativistic effects become 
+ important for EMRIs in the LISA band. For circular EMRIs\, the energy exch
+ anged through disk–EMRI interactions are typically subdominant to gravit
+ ational-wave energy loss and primarily acts to accelerate the inspiral. Fo
+ r eccentric EMRIs\, however\, disk–EMRI interactions primarily slow the 
+ inspiral and can dominate over gravitational-wave energy loss during the e
+ arly stages of evolution. These results highlight the importance of incorp
+ orating disk–EMRI interactions when modeling the formation and evolution
+  of EMRIs around accreting SMBHs.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-335
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aldana Grichener: The Evolution and Fates of Massive Stars and Bin
+ aries: From Nuclear Burning to Explosive Outcomes
+DTSTART;TZID=America/Los_Angeles:20261016T140000
+DTEND;TZID=America/Los_Angeles:20261016T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Oct 16 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Aldana Grichener\, Prize Postdoctoral Fellow\, Department of A
+ stronomy and Steward Observatory\, University of Arizona\nIn person: 370 C
+ ahill. To Join via Zoom: 851 0756 7442ABSTRACT: Understanding the evolutio
+ n of massive stars\, from advanced nuclear burning through compact-object 
+ formation and subsequent binary interactions\, is key to explaining energe
+ tic transients and the origin of heavy elements. However\, modeling these 
+ stages presents major challenges due to computational limitations and theo
+ retical uncertainties. In this talk\, I will present a nuclear neural-netw
+ ork framework that emulates detailed nucleosynthesis after core oxygen dep
+ letion\, opening a path toward efficient\, high-fidelity supernova progeni
+ tor models and\, ultimately\, toward a better understanding of the explosi
+ on mechanism and compact-object formation. These remnants then become the 
+ starting point for the subsequent evolution of massive binaries. I will sh
+ ow how circumbinary disks formed after common-envelope evolution can alter
+  double-neutron-star merger rates and properties probed by LVK by driving 
+ the neutron stars to merge prematurely with the stripped cores of their co
+ mpanions\, before a second compact object can form. Such mergers can power
+  luminous fast blue optical transients and provide an additional site for 
+ r-process nucleosynthesis\, with implications for the heavy-element enrich
+ ment of the Milky Way.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-342
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Joheen Chakraborty: Quasi-periodic eruptions: new transient probes
+  of stars near supermassive black holes
+DTSTART;TZID=America/Los_Angeles:20261023T140000
+DTEND;TZID=America/Los_Angeles:20261023T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Oct 23 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Joheen Chakraborty\, Graduate Student\, Department of Physics
+ \, MIT\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442ABSTRACT: Qu
+ asi-periodic eruptions (QPEs) are a newly discovered class of repeating X-
+ ray transients originating from supermassive black holes (SMBHs) in nearby
+ \, low-mass galaxy nuclei. Their regularity\, timescales\, and energetics 
+ suggest they are driven by stellar companions orbiting the SMBH at ~100 Rg
+ \, providing the closest-yet dynamical probe and the first observed counte
+ rparts to extreme mass-ratio inspirals (EMRIs)\, long anticipated gravitat
+ ional wave sources for upcoming space-based detectors (e.g. LISA).&nbsp\; 
+ Thirteen QPEs are known\, and in an unexpected twist\, several have emerge
+ d from the accretion disks formed in tidal disruption events. I will give 
+ an overview of the surprising discoveries\, observational properties\, and
+  theoretical progress in QPEs\, including spectroscopic constraints on the
+ ir emission mechanisms\, prospects for probing orbital dynamics in the SMB
+ H vicinity with QPE timings\, and estimates of the QPE rate and its implic
+ ations for EMRI formation.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-336
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hengrui Zhu: Black Hole Encounters Near the Speed of Light
+DTSTART;TZID=America/Los_Angeles:20261030T140000
+DTEND;TZID=America/Los_Angeles:20261030T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Oct 30 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Hengrui Zhu\, Graduate Student\, Department of Physics\, Princ
+ eton University\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442ABS
+ TRACT:  I will present numerical-relativity simulations of equal-mass\, no
+ n-spinning black hole encounters at highly relativistic velocities\, reach
+ ing center-of-mass Lorentz factors of 5\, corresponding to approximately 9
+ 5%&nbsp\;of the speed of light. Near the threshold separating merger from 
+ scattering\, the dynamics exhibit prolonged and "irregular" gravitational-
+ wave emission that differs substantially from the familiar inspiral-merger
+ -ringdown behavior of astrophysical binary black holes. We find that this 
+ emission is associated with transient trapping and repeated lensing of gra
+ vitational radiation in the highly dynamical spacetime between the black h
+ oles. The individual horizons can also absorb a substantial amount of radi
+ ation during close encounters\, including in cases where the black holes u
+ ltimately scatter rather than merge. At the largest boosts considered\, mo
+ re than 65%&nbsp\;of the initial ADM energy is radiated away as gravitatio
+ nal waves\, substantially exceeding extrapolations from previous simulatio
+ ns at lower velocities. These results characterize a qualitatively distinc
+ t regime of the relativistic two-body problem and provide new insight into
+  black hole dynamics in the high-energy limit.&nbsp\;
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-337
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dang Pham: White Dwarf Physics Across Ten Orders of Magnitude
+DTSTART;TZID=America/Los_Angeles:20261106T140000
+DTEND;TZID=America/Los_Angeles:20261106T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Nov  6 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Dang Pham\, McCray Postdoctoral Fellow\, Department of Astroph
+ ysical and Planetary Sciences and JILA\, University of Colorado\, Boulder
+ \nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442ABSTRACT: White dw
+ arfs (WDs) are powerful astrophysical laboratories\, capable of probing ph
+ ysics spanning ten orders of magnitude in spatial scale. In this talk\, I 
+ will first discuss how wide binaries containing WDs provide a pathway to e
+ xploring post-main-sequence natal kicks associated with asymmetric mass lo
+ ss. Through developing a Fokker-Planck theory for orbital evolution and ap
+ plying a binary population synthesis model on observed Gaia separation and
+  eccentricity of wide WD binaries\, new constraints on the nature of WD ki
+ cks are inferred. Next\, I will present simulations of sustained exo-Oort 
+ cloud pollution over Gyr timescales and discuss the rich\, modified loss-c
+ one dynamics involved. Finally\, I will present a model of metal accretion
+  around magnetic WDs\, explaining how magnetic fields restrict pollution g
+ eometry to create the recently observed "spotty" metal patches. These patc
+ hes imply suppressed convective mixing and can alter inferred accretion ra
+ tes by several orders of magnitude. By connecting orbital dynamics to micr
+ oscopic surface accretion\, these diverse phenomena highlight how WDs can 
+ probe physics across vastly different regimes.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-338
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Valentin Skoutnev: Angular Momentum Transport and Magnetic Fields 
+ in Evolving Stars
+DTSTART;TZID=America/Los_Angeles:20261113T140000
+DTEND;TZID=America/Los_Angeles:20261113T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Nov 13 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Valentin Skoutnev\, Postdoctoral Research Scientist\, Departme
+ nt of Physics\, Columbia University\nIn person: 370 Cahill. To Join via Zo
+ om: 851 0756 7442ABSTRACT: The core rotation and magnetization of massive 
+ stars and red giants (probed by asteroseismology) remain poorly understood
+  aspects of stellar evolution. This talk presents recent progress on a new
+  framework for angular momentum transport involving ``magnetic webs'' and 
+ the Tayler-Spruit dynamo. Magnetic webs are corotating mass shells coupled
+  by long-lived\, stable magnetic configurations that can live in extinguis
+ hed convective zones. Outside magnetic webs\, differential rotation can de
+ velop and drive turbulent transport processes such as the Tayler-Spruit dy
+ namo. I will show that magnetic webs can partially account for the slow co
+ re rotation rates inferred for red giants\, and describe ongoing efforts t
+ o understand their formation and properties. I will then turn to the Tayle
+ r-Spruit dynamo\, presenting global simulations of the Tayler instability 
+ with applications to red giants and protoneutron stars.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-341
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daniel Brethauer: Rocking Out to Heavy Metals: Improving Radiative
+  Transfer Modeling of R-Process Transients
+DTSTART;TZID=America/Los_Angeles:20261120T140000
+DTEND;TZID=America/Los_Angeles:20261120T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Nov 20 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Daniel Brethauer\, Graduate Student\, Department of Astronomy
+ \, U.C. Berkeley\nIn person: 370 Cahill. To Join via Zoom: 851 0756 7442AB
+ STRACT: The iodine mixed in with table salt\, the metals in a car engine\,
+  the uranium that powered nuclear power plants\, and the gold in a wedding
+  ring: what do they all have in common? These are all elements created via
+  rapid neutron capture\, or r-process. Astronomers witnessed the creation 
+ of r-process elements for the first time in 2017 with the multi-messenger 
+ detection of a binary neutron star merger in both EM radiation and gravita
+ tional waves. The emission\, powered by the radioactive decay of the fresh
+ ly synthesized r-process elements\, is known as a kilonova. Encoded in the
+  radiation of kilonovae is information that can help answer fundamental as
+ trophysical questions such as what is the equation of state of neutron sta
+ rs\, how much do binary neutron star mergers contribute to the r-process e
+ nrichment of the universe\, and what is the final fate of the merger remna
+ nt. Thus\, accurate modeling of their light curves is critical to extracti
+ ng the answers to these fundamental questions\, which in turn requires mor
+ e complicated models. I will discuss the improvements I made to the radiat
+ ive transfer code Sedona to better model r-process transients and make pro
+ gress towards solving these long-standing mysteries. Specifically\, I will
+  focus on my work to estimate systematic modeling uncertainties of kilonov
+ a parameter fitting\, to include non-thermal effects that alter the light 
+ curve and better agree with current data\, and predicting UV signals from 
+ free neutron decay for upcoming missions like UVEX and ULTRASAT.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-339
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yuri Shprits: Understanding Ultra-relativistic Electrons in the pl
+ anetary Radiation Belts
+DTSTART;TZID=America/Los_Angeles:20261204T140000
+DTEND;TZID=America/Los_Angeles:20261204T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Dec  4 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Yuri Shprits\, Professor\, Space Weather and Space Physics\, U
+ niversity of Potsdam\nIn person: 370 Cahill. To Join via Zoom: 851 0756 74
+ 42ABSTRACT: The discovery of Earth's radiation belts was the first major s
+ cientific discovery of the space age. Yet\, nearly seven decades later\, o
+ ur understanding of the near-Earth radiation environment remains incomplet
+ e.Historically\, the acceleration of radiation-belt particles was explaine
+ d by radial diffusion\, during which electrons are transported into region
+ s of stronger magnetic field and gain energy due to the conservation of ad
+ iabatic invariants associated with their gyration and bounce motion. Over 
+ the past two decades\, another important acceleration mechanism has been e
+ stablished: resonant interactions with very-low-frequency plasma waves\, w
+ hich can transfer energy to electrons and accelerate them to relativistic 
+ energies. Together\, these mechanisms appeared to provide a relatively com
+ plete picture of radiation-belt acceleration.However\, observations from N
+ ASA's Van Allen Probes revealed the acceleration of electrons to ultrarela
+ tivistic energies exceeding 7 MeV. Moreover\, they showed unusually narrow
+  rings of energetic electrons\, whose formation and evolution challenged o
+ ur existing understanding of radiation-belt dynamics.In this seminar\, I w
+ ill first review the historical development of our understanding of radiat
+ ion-belt acceleration mechanisms and then discuss the striking differences
+  between the bulk population of radiation-belt electrons and electrons at 
+ ultra-relativistic energies. Particular attention will be given to the phy
+ sical processes and conditions that allow electrons to be accelerated to e
+ nergies exceeding 7 MeV within Earth's magnetosphere.These findings have i
+ mplications beyond Earth. Similar physical processes operate in the magnet
+ ospheres of Jupiter and Saturn and may also play an important role in part
+ icle acceleration in other astrophysical environments.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-340
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brian Seymour: Gravitational waves in hierarchical triples with le
+ nsing and relativistic orbits
+DTSTART;TZID=America/Los_Angeles:20261210T143000
+DTEND;TZID=America/Los_Angeles:20261210T153000
+DTSTAMP:20261214T102128Z
+UID:Special TAPIR Seminar@Thu Dec 10 14:30:00 2026@physics.divisions.calte
+ ch.edu
+CATEGORIES:
+DESCRIPTION:Brian Seymour\, Postdoctoral Fellow\, Niels Bohr Institute\, U
+ niversity of Copenhagen\nIn person: 304 Cahill. To Join via Zoom: 851 0756
+  7442ABSTRACT: Binary black holes (BBH) may be formed near galactic nuclei
+ . If such BBH systems exist\, modulations to the gravitational waveform th
+ rough time delays\, lensing\, and angular momentum precession could allow 
+ the presence of the third body to be measured in this system. In this lett
+ er\, we advance the modeling for hierarchical triples by carefully includi
+ ng new relativistic lensing\, aberration\, and polarization terms. We show
+  that the gravitational waves from this system can be computed exactly in 
+ the geometric optics limit by ray tracing the null geodesics and parallel 
+ transporting their polarization without a weak-field expansion. Our constr
+ uction evolves the inner binary as if it were a post-Newtonian signal\, an
+ d computes the environmental modulations efficiently with elliptic integra
+ ls. We find that this method improves the accuracy of such a triple wavefo
+ rm significantly compared to previous post-Newtonian approximations\, and 
+ allows numerically efficient computation of the modulations. This lays the
+  groundwork for future hierarchical triple waveform codebases\, which can 
+ be used in LISA parameter estimation and detectability.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/special-tapir-semi
+ nar-28
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hao-Jui Kuan: Heavy scalar field confinement in neutron star inter
+ iors
+DTSTART;TZID=America/Los_Angeles:20261211T140000
+DTEND;TZID=America/Los_Angeles:20261211T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Dec 11 14:00:00 2026@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Hao-Jui Kuan\, Postdoctoral Researcher\, Department of Physics
+ \, University of Illinois\, Urbana-Champaign\nIn person: 370 Cahill. To Jo
+ in via Zoom: 851 0756 7442ABSTRACT: Heavy scalar fields (mϕ ≳10-9eV) in
+  scalar-tensor gravity are widely considered astrophysically irrelevant fo
+ r neutron stars\, as their Compton wavelength is far smaller than the stel
+ lar radius. In this talk\, we introduce a novel picture of the non-perturb
+ ative scalarization mechanism\, coined "donutization." Instead of populati
+ ng the core\, scalar fields can spontaneously condense into a localized in
+ terior shell. This internal scalar shell radically restructures the effect
+ ive equation of state in a way that we find that donutized neutron stars c
+ an mimic quark-star mass-radius relations\, and emerge metastable equilibr
+ ia. Furthermore\, this mechanism breaks the standard I--Q universal relati
+ on while remaining stealthy to current binary pulsar observations. We disc
+ uss how the shell-localized fields form and their implications for future 
+ astrophysical probes.
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-345
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tim Hallatt: Title to be announced
+DTSTART;TZID=America/Los_Angeles:20270219T140000
+DTEND;TZID=America/Los_Angeles:20270219T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Feb 19 14:00:00 2027@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Tim Hallatt\, Postdoctoral Associate\, Kavli Institute for Ast
+ rophysics and Space Research\, MIT\n\nIn person: 370 Cahill. To Join via Z
+ oom: 851 0756 7442Abstract: To be announced
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-344
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Thomas Tauris: Title to be announced
+DTSTART;TZID=America/Los_Angeles:20270312T140000
+DTEND;TZID=America/Los_Angeles:20270312T150000
+DTSTAMP:20261214T102128Z
+UID:TAPIR Seminar@Fri Mar 12 14:00:00 2027@physics.divisions.caltech.edu
+CATEGORIES:
+DESCRIPTION:Thomas Tauris\, Professor\, Dept of Materials and Production\,
+  Aalborg Universitet\nIn person: 370 Cahill. To Join via Zoom: 851 0756 74
+ 42ABSTRACT:  To be announced
+LOCATION:Online and In-Person Event
+URL:https://physics.caltech.edu/events/seminar-calendar/tapir-seminar-343
+END:VEVENT
+END:VCALENDAR

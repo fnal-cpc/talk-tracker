@@ -1,0 +1,66 @@
+# Survey 2026-10-07 (web search); probed live 2026-10-07.
+id: fnal
+name: Fermi National Accelerator Laboratory
+country: US
+timezone: America/Chicago
+series:
+  - id: fnal-colloquium
+    name: Fermilab Colloquium
+    type: colloquium
+    url: https://events.fnal.gov/colloquium/
+    adapter: html
+    params:
+      list_url: https://events.fnal.gov/colloquium/
+      item: article.fnal-article
+      fields:
+        date: .fnal-program-date
+        title: h3
+        speaker: .fnal-program-meta
+        link: h3 a@href
+        abstract: .fnal-program-desc
+    domains: [events.fnal.gov]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      WordPress. Yearly archives at /colloquium/fermilab-colloquium-calendar-archive-<YEAR>/
+      (2015-2026) plus older archive pages. Probe for a WordPress events REST API (tribe)
+      before writing selectors.
+      Probe 2026-10-07: WordPress without an events API; /colloquium/feed/ is the site posts
+      feed (1 item), not events. html confirmed.
+      M2 2026-11-30: the page lists only upcoming colloquia (3); past ones are on the yearly
+      archive pages.
+  - id: fnal-jetp-seminar
+    name: Joint Experimental-Theoretical Physics Seminar (Wine & Cheese)
+    type: seminar
+    url: https://theory.fnal.gov/jetp/
+    adapter: indico
+    params:
+      base_url: https://indico.fnal.gov
+      category: 1432
+    domains: [indico.fnal.gov]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      theory.fnal.gov/jetp links Indico category 1432 and its events.ics. Also mirrored on
+      researchseminars.org (series FERMILABJET, has /ics). Older years (2006-2020) on
+      theory.fnal.gov/jetp-seminar/jetp<YEAR>.
+      Probe 2026-10-07: Indico export OK (241 events); category events.ics OK (39 events).
+      M2 2026-12-14: the HTTP 403 of the 2026-11-30 capture did not recur from another
+      machine: export OK, 13 events in 2026-09-01..12-01.
+  - id: fnal-cpc-seminar
+    name: Cosmic Physics Center Seminar
+    type: seminar
+    url: https://astro.fnal.gov/events/seminars/
+    adapter: indico
+    params:
+      base_url: https://indico.fnal.gov
+      category: 1639
+    domains: [indico.fnal.gov]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      Mondays 2 pm. Schedule maintained on Indico category 1639 (linked from the page).
+      Older years on astro.fnal.gov/events/event-archive/seminar-archive-<YEAR>/ (2013-2019).
+      Probe 2026-10-07: Indico export OK (55 events).
+      M2 2026-12-14: the HTTP 403 of the 2026-11-30 capture did not recur from another
+      machine: export OK, 7 events in 2026-09-01..12-01.

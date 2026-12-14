@@ -5,6 +5,8 @@ roster*
 members*
 known_talks*
 *.known.*
+# Local directory for rosters, known-talk lists and other private inputs
+/private/
 
 # --- Python ---
 __pycache__/
@@ -19,3 +21,7 @@ dist/
 
 # --- Local fetch cache (scrape --cache) ---
 .cache/
+
+# --- Claude Code: personal settings and notes stay local ---
+.claude/settings.local.json
+CLAUDE.local.md

@@ -56,7 +56,16 @@ def test_no_real_orcids():
 
 
 @pytest.mark.parametrize(
-    "name", ["roster.txt", "roster-2026.yaml", "group.roster.json", "members.md", "known_talks.csv"]
+    "name",
+    [
+        "roster.txt",
+        "roster-2026.yaml",
+        "group.roster.json",
+        "members.md",
+        "known_talks.csv",
+        "private/group.txt",
+        "private/any/file.yaml",
+    ],
 )
 def test_roster_files_are_ignored(name):
     r = subprocess.run(["git", "check-ignore", "-q", name], cwd=REPO)

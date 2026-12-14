@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<planitpurple>
+		<event>
+		<title>Colloquium: Adam Miller: "Don't Be Dense: Using Supernovae to Understand When and How White Dwarfs Explode"</title>
+		<date>September 25, 2026</date>
+				  <time>4:00 PM - 5:00 PM</time>
+				<isodate format="YYYY-MM-DD HH24:MI">2026-09-25 16:00</isodate>
+		<start_datetime>1790370000</start_datetime>
+		<end_datetime>1790373600</end_datetime>
+		<time_zone>CT</time_zone>
+		<location>Evanston</location>
+					<locationurl>https://maps.northwestern.edu/facility/132</locationurl>
+			<address>
+				<building_name>Technological Institute</building_name>
+				<address_1>2145 Sheridan Road</address_1>
+				<address_2>L211</address_2>
+				<city>Evanston</city>
+				<state>IL</state>
+				<zip>60208</zip>
+			</address>
+				<is_hybrid>0</is_hybrid>
+		<webcast_link></webcast_link>
+		<contact>
+			<name>Joan West</name>
+			<email>joan.west@northwestern.edu</email>
+			<phone>(847) 491-3645</phone>
+		</contact>
+		<group>
+			<name>Physics and Astronomy Colloquia</name>
+			<url>https://planitpurple.northwestern.edu/calendar/3758</url>
+			<id>3758</id>
+		</group>		
+		<shared_groups></shared_groups>
+		<image_sm></image_sm>
+		<image_sm_alt></image_sm_alt>
+		<image_med></image_med>
+		<image_med_alt></image_med_alt>
+		<externalurl></externalurl>
+		<registration_link></registration_link>
+		<ppurl>https://planitpurple.northwestern.edu/event/646237</ppurl>
+		<event_category_id>1</event_category_id>
+		<category-name>Academic (general)</category-name>
+									<last_modified>September 18, 2026</last_modified>
+		<cost></cost>
+					<audience>Faculty/Staff</audience><audience>Student</audience><audience>Post Docs/Docs</audience><audience>Graduate Students</audience>				<cosponsors></cosponsors>
+        <sponsor></sponsor>
+        <sponsor_link></sponsor_link>
+				<description>In this talk I will discuss open questions in our quest to understand the stellar systems that punctuate the end of their lives via supernova explosions. Solving the puzzle to connect stellar systems to their final fate has important ramifications for understanding the chemical enrichment of the Universe and galaxy evolution and feedback, and these explosions will be discovered in the millions by the upcoming Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST). I will highlight Type Ia supernovae and discuss recent discoveries and an exquisite set of observations obtained by the Zwicky Transient Facility (ZTF) and the James Webb Space Telescope (JWST). My group recently identified a new subclass of peculiar Type Ia supernovae that provides strong evidence that white dwarfs below the Chandrasekhar mass can explode as thermonuclear supernovae. As part of this work, my group built an artificial intelligence (AI) framework, BTSbot, to find supernovae, and we made the first-ever, AI-enabled observation, identification, spectroscopic classification, and discovery of a new supernova, which was automatically announced to the astronomical community. To close I will discuss my work as the Director of the La Silla Schmidt Southern Survey (LS4), a new experiment that has been designed to complement some of the shortcomings of LSST &#8211; in particular, LS4 will capture the bright and fast transients, which currently sit in "blind spots" of the LSST observing strategy.
+Adam Miller, Assistant Professor, Northwestern University
+&#160;
+&#160;</description>
+		<description_html><![CDATA[
+		<p>In this talk I will discuss open questions in our quest to understand the stellar systems that punctuate the end of their lives via supernova explosions. Solving the puzzle to connect stellar systems to their final fate has important ramifications for understanding the chemical enrichment of the Universe and galaxy evolution and feedback, and these explosions will be discovered in the millions by the upcoming Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST). I will highlight Type Ia supernovae and discuss recent discoveries and an exquisite set of observations obtained by the Zwicky Transient Facility (ZTF) and the James Webb Space Telescope (JWST). My group recently identified a new subclass of peculiar Type Ia supernovae that provides strong evidence that white dwarfs below the Chandrasekhar mass can explode as thermonuclear supernovae. As part of this work, my group built an artificial intelligence (AI) framework, BTSbot, to find supernovae, and we made the first-ever, AI-enabled observation, identification, spectroscopic classification, and discovery of a new supernova, which was automatically announced to the astronomical community. To close I will discuss my work as the Director of the La Silla Schmidt Southern Survey (LS4), a new experiment that has been designed to complement some of the shortcomings of LSST &#8211; in particular, LS4 will capture the bright and fast transients, which currently sit in "blind spots" of the LSST observing strategy.</p>
+<p>Adam Miller, Assistant Professor, Northwestern University</p>
+<p>&#160;</p>
+<p>&#160;</p>		]]></description_html>
+		<recurring>0</recurring>
+						<hide_homepage>0</hide_homepage>
+	</event>
+		<event>
+		<title>Colloquium: John Joseph Carrasco: "Double Copy: An Effective Approach to Quantum Gravity"</title>
+		<date>October 2, 2026</date>
+				  <time>4:00 PM - 5:00 PM</time>
+				<isodate format="YYYY-MM-DD HH24:MI">2026-10-02 16:00</isodate>
+		<start_datetime>1790974800</start_datetime>
+		<end_datetime>1790978400</end_datetime>
+		<time_zone>CT</time_zone>
+		<location>Evanston</location>
+					<locationurl>https://maps.northwestern.edu/facility/132</locationurl>
+			<address>
+				<building_name>Technological Institute</building_name>
+				<address_1>2145 Sheridan Road</address_1>
+				<address_2>L211</address_2>
+				<city>Evanston</city>
+				<state>IL</state>
+				<zip>60208</zip>
+			</address>
+				<is_hybrid>0</is_hybrid>
+		<webcast_link></webcast_link>
+		<contact>
+			<name>Joan West</name>
+			<email>joan.west@northwestern.edu</email>
+			<phone>(847) 491-3645</phone>
+		</contact>
+		<group>
+			<name>Physics and Astronomy Colloquia</name>
+			<url>https://planitpurple.northwestern.edu/calendar/3758</url>
+			<id>3758</id>
+		</group>		
+		<shared_groups></shared_groups>
+		<image_sm></image_sm>
+		<image_sm_alt></image_sm_alt>
+		<image_med></image_med>
+		<image_med_alt></image_med_alt>
+		<externalurl></externalurl>
+		<registration_link></registration_link>
+		<ppurl>https://planitpurple.northwestern.edu/event/646858</ppurl>
+		<event_category_id>1</event_category_id>
+		<category-name>Academic (general)</category-name>
+									<last_modified>September 24, 2026</last_modified>
+		<cost></cost>
+					<audience>Faculty/Staff</audience><audience>Student</audience><audience>Post Docs/Docs</audience><audience>Graduate Students</audience>				<cosponsors></cosponsors>
+        <sponsor></sponsor>
+        <sponsor_link></sponsor_link>
+				<description>Gravity and gauge theory seem spectacularly different, yet their physical predictions reveal a remarkable structural relationship known as the double copy. &#160;I will discuss how this connection has evolved from a tool for calculating quantum scattering amplitudes into an organizing principle for gravitational effective field theories, with recent applications ranging from precision gravitational-wave physics to a novel window into puzzling aspects of black holes emit radiation and decay. I will close with some open questions about how far this might go, taking recent lessons from black hole studies to collective and cosmological spacetime.
+John Joseph Carrasco, Associate Professor, Northwestern University
+Host: Andre de Gouvea</description>
+		<description_html><![CDATA[
+		<p>Gravity and gauge theory seem spectacularly different, yet their physical predictions reveal a remarkable structural relationship known as the double copy. &#160;I will discuss how this connection has evolved from a tool for calculating quantum scattering amplitudes into an organizing principle for gravitational effective field theories, with recent applications ranging from precision gravitational-wave physics to a novel window into puzzling aspects of black holes emit radiation and decay. I will close with some open questions about how far this might go, taking recent lessons from black hole studies to collective and cosmological spacetime.</p>
+<p>John Joseph Carrasco, Associate Professor, Northwestern University</p>
+<p>Host: Andre de Gouvea</p>		]]></description_html>
+		<recurring>0</recurring>
+						<hide_homepage>0</hide_homepage>
+	</event>
+		<event>
+		<title>Colloquium: David Caratelli: "Exploring Nature with Neutrinos"</title>
+		<date>October 9, 2026</date>
+				  <time>4:00 PM - 5:00 PM</time>
+				<isodate format="YYYY-MM-DD HH24:MI">2026-10-09 16:00</isodate>
+		<start_datetime>1791579600</start_datetime>
+		<end_datetime>1791583200</end_datetime>
+		<time_zone>CT</time_zone>
+		<location>Evanston</location>
+					<locationurl>https://maps.northwestern.edu/facility/132</locationurl>
+			<address>
+				<building_name>Technological Institute</building_name>
+				<address_1>2145 Sheridan Road</address_1>
+				<address_2>Room: TBA</address_2>
+				<city>Evanston</city>
+				<state>IL</state>
+				<zip>60208</zip>
+			</address>
+				<is_hybrid>0</is_hybrid>
+		<webcast_link></webcast_link>
+		<contact>
+			<name>Joan West</name>
+			<email>joan.west@northwestern.edu</email>
+			<phone>(847) 491-3645</phone>
+		</contact>
+		<group>
+			<name>Physics and Astronomy Colloquia</name>
+			<url>https://planitpurple.northwestern.edu/calendar/3758</url>
+			<id>3758</id>
+		</group>		
+		<shared_groups></shared_groups>
+		<image_sm></image_sm>
+		<image_sm_alt></image_sm_alt>
+		<image_med></image_med>
+		<image_med_alt></image_med_alt>
+		<externalurl></externalurl>
+		<registration_link></registration_link>
+		<ppurl>https://planitpurple.northwestern.edu/event/646776</ppurl>
+		<event_category_id>1</event_category_id>
+		<category-name>Academic (general)</category-name>
+									<last_modified>September 24, 2026</last_modified>
+		<cost></cost>
+					<audience>Faculty/Staff</audience><audience>Student</audience><audience>Post Docs/Docs</audience><audience>Graduate Students</audience>				<cosponsors></cosponsors>
+        <sponsor></sponsor>
+        <sponsor_link></sponsor_link>
+				<description>Neutrinos are elementary particles that can help shed light on open questions in fundamental physics and probe astrophysical phenomena. This talk will present the experimental neutrino physics program leveraging powerful neutrino beams to make precision measurements of neutrino properties and search for new physics. I will discuss how we detect neutrinos, recent results searching for new particles in the neutrino sector, and what lies ahead for the field.
+David Caratelli, Assistant Professor, University of California-Santa Barbara
+Host: Andre de Gouvea</description>
+		<description_html><![CDATA[
+		<p>Neutrinos are elementary particles that can help shed light on open questions in fundamental physics and probe astrophysical phenomena. This talk will present the experimental neutrino physics program leveraging powerful neutrino beams to make precision measurements of neutrino properties and search for new physics. I will discuss how we detect neutrinos, recent results searching for new particles in the neutrino sector, and what lies ahead for the field.</p>
+<p>David Caratelli, Assistant Professor, University of California-Santa Barbara</p>
+<p>Host: Andre de Gouvea</p>		]]></description_html>
+		<recurring>0</recurring>
+						<hide_homepage>0</hide_homepage>
+	</event>
+		<event>
+		<title>Colloquium: Danielle Speller: “From Darkness to Light”</title>
+		<date>October 16, 2026</date>
+				  <time>4:00 PM - 5:00 PM</time>
+				<isodate format="YYYY-MM-DD HH24:MI">2026-10-16 16:00</isodate>
+		<start_datetime>1792184400</start_datetime>
+		<end_datetime>1792188000</end_datetime>
+		<time_zone>CT</time_zone>
+		<location>Evanston</location>
+					<locationurl>https://maps.northwestern.edu/facility/132</locationurl>
+			<address>
+				<building_name>Technological Institute</building_name>
+				<address_1>2145 Sheridan Road</address_1>
+				<address_2>L211</address_2>
+				<city>Evanston</city>
+				<state>IL</state>
+				<zip>60208</zip>
+			</address>
+				<is_hybrid>0</is_hybrid>
+		<webcast_link></webcast_link>
+		<contact>
+			<name>Joan West</name>
+			<email>joan.west@northwestern.edu</email>
+			<phone>(847) 491-3645</phone>
+		</contact>
+		<group>
+			<name>Physics and Astronomy Colloquia</name>
+			<url>https://planitpurple.northwestern.edu/calendar/3758</url>
+			<id>3758</id>
+		</group>		
+		<shared_groups></shared_groups>
+		<image_sm></image_sm>
+		<image_sm_alt></image_sm_alt>
+		<image_med></image_med>
+		<image_med_alt></image_med_alt>
+		<externalurl></externalurl>
+		<registration_link></registration_link>
+		<ppurl>https://planitpurple.northwestern.edu/event/642591</ppurl>
+		<event_category_id>1</event_category_id>
+		<category-name>Academic (general)</category-name>
+									<last_modified>October 9, 2026</last_modified>
+		<cost></cost>
+					<audience>Faculty/Staff</audience><audience>Student</audience><audience>Post Docs/Docs</audience><audience>Graduate Students</audience>				<cosponsors></cosponsors>
+        <sponsor></sponsor>
+        <sponsor_link></sponsor_link>
+				<description>One of the most prominent goals of particle physics is to understand the fundamental composition and behavior of matter. &#160;Large-scale experiments have been constructed to search for tiny depositions of energy that would signal faint couplings to new families of particles. &#160;Particularly of interest is the nature of dark matter, the invisible mass density surrounding most of the observable galaxies. &#160;Many particle or wave-like candidates for the composition of dark matter have been proposed over a wide range of possible mass scales, generally with compelling origins that also address other open questions in the field. The Axion Longitudinal Plasma Haloscope (ALPHA) is an experiment designed to search for axion and axion-like populations in the Milky Way&#8217;s galactic halo. &#160;Building on the foundation of microwave cavity experiments searching for ueV scale axions, ALPHA represents a different way of approaching the traditional format of the haloscope. &#160;We discuss the search for axions and the commissioning of the experiment.&#160;
+Danielle Speller, Assistant Professor, Johns Hopkins University&#160;
+Host: John Carrasco</description>
+		<description_html><![CDATA[
+		<p>One of the most prominent goals of particle physics is to understand the fundamental composition and behavior of matter. &#160;Large-scale experiments have been constructed to search for tiny depositions of energy that would signal faint couplings to new families of particles. &#160;Particularly of interest is the nature of dark matter, the invisible mass density surrounding most of the observable galaxies. &#160;Many particle or wave-like candidates for the composition of dark matter have been proposed over a wide range of possible mass scales, generally with compelling origins that also address other open questions in the field. The Axion Longitudinal Plasma Haloscope (ALPHA) is an experiment designed to search for axion and axion-like populations in the Milky Way&#8217;s galactic halo. &#160;Building on the foundation of microwave cavity experiments searching for ueV scale axions, ALPHA represents a different way of approaching the traditional format of the haloscope. &#160;We discuss the search for axions and the commissioning of the experiment.&#160;</p>
+<p>Danielle Speller, Assistant Professor, Johns Hopkins University&#160;</p>
+<p>Host: John Carrasco</p>		]]></description_html>
+		<recurring>0</recurring>
+						<hide_homepage>0</hide_homepage>
+	</event>
+		<event>
+		<title>Colloquium: Arthur Montanari: “Disorder as a Resource for Network Systems and Physics-Based Learning”</title>
+		<date>October 23, 2026</date>
+				  <time>4:00 PM - 5:00 PM</time>
+				<isodate format="YYYY-MM-DD HH24:MI">2026-10-23 16:00</isodate>
+		<start_datetime>1792789200</start_datetime>
+		<end_datetime>1792792800</end_datetime>
+		<time_zone>CT</time_zone>
+		<location>Evanston</location>
+					<locationurl>https://maps.northwestern.edu/facility/132</locationurl>
+			<address>
+				<building_name>Technological Institute</building_name>
+				<address_1>2145 Sheridan Road</address_1>
+				<address_2>L211</address_2>
+				<city>Evanston</city>
+				<state>IL</state>
+				<zip>60208</zip>
+			</address>
+				<is_hybrid>0</is_hybrid>
+		<webcast_link></webcast_link>
+		<contact>
+			<name>Joan West</name>
+			<email>joan.west@northwestern.edu</email>
+			<phone>(847) 491-3645</phone>
+		</contact>
+		<group>
+			<name>Physics and Astronomy Colloquia</name>
+			<url>https://planitpurple.northwestern.edu/calendar/3758</url>
+			<id>3758</id>
+		</group>		
+		<shared_groups></shared_groups>
+		<image_sm></image_sm>
+		<image_sm_alt></image_sm_alt>
+		<image_med></image_med>
+		<image_med_alt></image_med_alt>
+		<externalurl></externalurl>
+		<registration_link></registration_link>
+		<ppurl>https://planitpurple.northwestern.edu/event/647663</ppurl>
+		<event_category_id>1</event_category_id>
+		<category-name>Academic (general)</category-name>
+									<last_modified>October 19, 2026</last_modified>
+		<cost></cost>
+					<audience>Faculty/Staff</audience><audience>Student</audience><audience>Post Docs/Docs</audience><audience>Graduate Students</audience>				<cosponsors></cosponsors>
+        <sponsor></sponsor>
+        <sponsor_link></sponsor_link>
+				<description>Understanding how networked dynamical systems coordinate, adapt, and compute is a fundamental challenge in the study of complex systems, covering phenomena such as pattern formation, coupled-laser synchronization, and neural information processing. In this talk, I extend this line of research to show that random heterogeneity in nodal parameters, often treated as disorder, can be exploited as a mechanism for stability and collective decision-making in complex networks. I first derive conditions under which the stability of desirable network-level states is promoted by disorder, revealing a direct link to the dimensionality of the underlying nodal dynamics. I then turn to oscillator-based computing architectures, where I demonstrate that introducing disorder can also significantly bias the system convergence toward (near-)global minimizers in large-scale optimization problem. These findings are supported through a combination of analytical results, numerical simulations, and experimental validation. The talk concludes by outlining future directions on neuro-inspired dynamical models, with applications in associative memory and neuromorphic computing.
+Arthur Montanari, Postdoctoral Scholar, Northwestern University
+Host: Tim Kovachy</description>
+		<description_html><![CDATA[
+		<p>Understanding how networked dynamical systems coordinate, adapt, and compute is a fundamental challenge in the study of complex systems, covering phenomena such as pattern formation, coupled-laser synchronization, and neural information processing. In this talk, I extend this line of research to show that random heterogeneity in nodal parameters, often treated as disorder, can be exploited as a mechanism for stability and collective decision-making in complex networks. I first derive conditions under which the stability of desirable network-level states is promoted by disorder, revealing a direct link to the dimensionality of the underlying nodal dynamics. I then turn to oscillator-based computing architectures, where I demonstrate that introducing disorder can also significantly bias the system convergence toward (near-)global minimizers in large-scale optimization problem. These findings are supported through a combination of analytical results, numerical simulations, and experimental validation. The talk concludes by outlining future directions on neuro-inspired dynamical models, with applications in associative memory and neuromorphic computing.</p>
+<p>Arthur Montanari, Postdoctoral Scholar, Northwestern University</p>
+<p>Host: Tim Kovachy</p>		]]></description_html>
+		<recurring>0</recurring>
+						<hide_homepage>0</hide_homepage>
+	</event>
+		<event>
+		<title>Colloquium: Ella King: "Designing Dynamics of Biologically-Inspired Materials"</title>
+		<date>October 30, 2026</date>
+				  <time>4:00 PM - 5:00 PM</time>
+				<isodate format="YYYY-MM-DD HH24:MI">2026-10-30 16:00</isodate>
+		<start_datetime>1793394000</start_datetime>
+		<end_datetime>1793397600</end_datetime>
+		<time_zone>CT</time_zone>
+		<location>Evanston</location>
+					<locationurl>https://maps.northwestern.edu/facility/132</locationurl>
+			<address>
+				<building_name>Technological Institute</building_name>
+				<address_1>2145 Sheridan Road</address_1>
+				<address_2>L211</address_2>
+				<city>Evanston</city>
+				<state>IL</state>
+				<zip>60208</zip>
+			</address>
+				<is_hybrid>0</is_hybrid>
+		<webcast_link></webcast_link>
+		<contact>
+			<name>Joan West</name>
+			<email>joan.west@northwestern.edu</email>
+			<phone>(847) 491-3645</phone>
+		</contact>
+		<group>
+			<name>Physics and Astronomy Colloquia</name>
+			<url>https://planitpurple.northwestern.edu/calendar/3758</url>
+			<id>3758</id>
+		</group>		
+		<shared_groups></shared_groups>
+		<image_sm></image_sm>
+		<image_sm_alt></image_sm_alt>
+		<image_med></image_med>
+		<image_med_alt></image_med_alt>
+		<externalurl></externalurl>
+		<registration_link></registration_link>
+		<ppurl>https://planitpurple.northwestern.edu/event/647309</ppurl>
+		<event_category_id>1</event_category_id>
+		<category-name>Academic (general)</category-name>
+									<last_modified>October 22, 2026</last_modified>
+		<cost></cost>
+					<audience>Faculty/Staff</audience><audience>Student</audience><audience>Post Docs/Docs</audience><audience>Graduate Students</audience>				<cosponsors></cosponsors>
+        <sponsor></sponsor>
+        <sponsor_link></sponsor_link>
+				<description>Despite significant advances in synthetic materials design, the complexity of living matter dwarfs what is presently achievable in artificial materials. Biological systems achieve these feats by precisely controlling dynamic properties, suggesting that it should be possible to achieve the same, or possibly better, control in synthetic materials. But how do we design complex functional materials without the luxury of billions of years of evolution? Here, we introduce a method for materials design that directly targets dynamic functions in self-assembled materials. We then apply the method to discover the design rules for a common error-correcting mechanism in biological systems, kinetic proofreading. While canonical models of kinetic proofreading assume an unlimited supply of energy, we find that the optimal proofreading mechanism fundamentally changes in energy-scarce environments. This optimal mechanism leads to orders of magnitude improvement in both product formation and error reduction simultaneously.
+Ella M. King, Assistant Professor of Chemical and Biological Engineering, Northwestern University
+Host: Istvan Kovacs</description>
+		<description_html><![CDATA[
+		<p>Despite significant advances in synthetic materials design, the complexity of living matter dwarfs what is presently achievable in artificial materials. Biological systems achieve these feats by precisely controlling dynamic properties, suggesting that it should be possible to achieve the same, or possibly better, control in synthetic materials. But how do we design complex functional materials without the luxury of billions of years of evolution? Here, we introduce a method for materials design that directly targets dynamic functions in self-assembled materials. We then apply the method to discover the design rules for a common error-correcting mechanism in biological systems, kinetic proofreading. While canonical models of kinetic proofreading assume an unlimited supply of energy, we find that the optimal proofreading mechanism fundamentally changes in energy-scarce environments. This optimal mechanism leads to orders of magnitude improvement in both product formation and error reduction simultaneously.</p>
+<p>Ella M. King, Assistant Professor of Chemical and Biological Engineering, Northwestern University</p>
+<p>Host: Istvan Kovacs</p>		]]></description_html>
+		<recurring>0</recurring>
+						<hide_homepage>0</hide_homepage>
+	</event>
+		<event>
+		<title>Colloquium: Shep Doeleman: "Taking Pictures and making Movies of Supermassive Black Holes"</title>
+		<date>November 6, 2026</date>
+				  <time>4:00 PM - 5:00 PM</time>
+				<isodate format="YYYY-MM-DD HH24:MI">2026-11-06 16:00</isodate>
+		<start_datetime>1794002400</start_datetime>
+		<end_datetime>1794006000</end_datetime>
+		<time_zone>CT</time_zone>
+		<location>Evanston</location>
+					<locationurl>https://maps.northwestern.edu/facility/132</locationurl>
+			<address>
+				<building_name>Technological Institute</building_name>
+				<address_1>2145 Sheridan Road</address_1>
+				<address_2>L211</address_2>
+				<city>Evanston</city>
+				<state>IL</state>
+				<zip>60208</zip>
+			</address>
+				<is_hybrid>0</is_hybrid>
+		<webcast_link></webcast_link>
+		<contact>
+			<name>Joan West</name>
+			<email>joan.west@northwestern.edu</email>
+			<phone>(847) 491-3645</phone>
+		</contact>
+		<group>
+			<name>Physics and Astronomy Colloquia</name>
+			<url>https://planitpurple.northwestern.edu/calendar/3758</url>
+			<id>3758</id>
+		</group>		
+		<shared_groups></shared_groups>
+		<image_sm></image_sm>
+		<image_sm_alt></image_sm_alt>
+		<image_med></image_med>
+		<image_med_alt></image_med_alt>
+		<externalurl></externalurl>
+		<registration_link></registration_link>
+		<ppurl>https://planitpurple.northwestern.edu/event/643623</ppurl>
+		<event_category_id>1</event_category_id>
+		<category-name>Academic (general)</category-name>
+									<last_modified>October 29, 2026</last_modified>
+		<cost></cost>
+					<audience>Faculty/Staff</audience><audience>Student</audience><audience>Post Docs/Docs</audience><audience>Graduate Students</audience>				<cosponsors></cosponsors>
+        <sponsor></sponsor>
+        <sponsor_link></sponsor_link>
+				<description>The next-generation Event Horizon Telescope (ngEHT) project will enhance the global EHT array so that it is possible to make real-time and time-lapse movies of supermassive black holes. It will do this by constructing radio dishes in new geographical locations, increasing the bandwidth of Very Long Baseline Interferometry (VLBI) instrumentation, expanding the frequency coverage to three observing bands, and enabling flexible scheduling and long-duration observing campaigns. &#160;These improvements will transform the EHT, allowing measurement of black hole spin, provide access to many more black holes for demographic studies, reveal the fundamental processes for relativistic jet launch, and further observations of strong gravitational lensing predictions. &#160;The talk will cover the science, instrumental development and status of the ngEHT.
+Shep Doeleman, Senior Research Fellow, Harvard University&#160;
+Host: Lena Murchikova</description>
+		<description_html><![CDATA[
+		<p>The next-generation Event Horizon Telescope (ngEHT) project will enhance the global EHT array so that it is possible to make real-time and time-lapse movies of supermassive black holes. It will do this by constructing radio dishes in new geographical locations, increasing the bandwidth of Very Long Baseline Interferometry (VLBI) instrumentation, expanding the frequency coverage to three observing bands, and enabling flexible scheduling and long-duration observing campaigns. &#160;These improvements will transform the EHT, allowing measurement of black hole spin, provide access to many more black holes for demographic studies, reveal the fundamental processes for relativistic jet launch, and further observations of strong gravitational lensing predictions. &#160;The talk will cover the science, instrumental development and status of the ngEHT.</p>
+<p>Shep Doeleman, Senior Research Fellow, Harvard University&#160;</p>
+<p>Host: Lena Murchikova</p>		]]></description_html>
+		<recurring>0</recurring>
+						<hide_homepage>0</hide_homepage>
+	</event>
+		<event>
+		<title>Colloquium: Sherwood Richers: "Quantum Neutrino Plasmas in Exploding Stars"</title>
+		<date>November 13, 2026</date>
+				  <time>4:00 PM - 5:00 PM</time>
+				<isodate format="YYYY-MM-DD HH24:MI">2026-11-13 16:00</isodate>
+		<start_datetime>1794607200</start_datetime>
+		<end_datetime>1794610800</end_datetime>
+		<time_zone>CT</time_zone>
+		<location>Evanston</location>
+					<locationurl>https://maps.northwestern.edu/facility/132</locationurl>
+			<address>
+				<building_name>Technological Institute</building_name>
+				<address_1>2145 Sheridan Road</address_1>
+				<address_2>L211</address_2>
+				<city>Evanston</city>
+				<state>IL</state>
+				<zip>60208</zip>
+			</address>
+				<is_hybrid>0</is_hybrid>
+		<webcast_link></webcast_link>
+		<contact>
+			<name>Joan West</name>
+			<email>joan.west@northwestern.edu</email>
+			<phone>(847) 491-3645</phone>
+		</contact>
+		<group>
+			<name>Physics and Astronomy Colloquia</name>
+			<url>https://planitpurple.northwestern.edu/calendar/3758</url>
+			<id>3758</id>
+		</group>		
+		<shared_groups></shared_groups>
+		<image_sm></image_sm>
+		<image_sm_alt></image_sm_alt>
+		<image_med></image_med>
+		<image_med_alt></image_med_alt>
+		<externalurl></externalurl>
+		<registration_link></registration_link>
+		<ppurl>https://planitpurple.northwestern.edu/event/647944</ppurl>
+		<event_category_id>1</event_category_id>
+		<category-name>Academic (general)</category-name>
+									<last_modified>October 26, 2026</last_modified>
+		<cost></cost>
+					<audience>Faculty/Staff</audience><audience>Student</audience><audience>Post Docs/Docs</audience><audience>Graduate Students</audience>				<cosponsors></cosponsors>
+        <sponsor></sponsor>
+        <sponsor_link></sponsor_link>
+				<description>Neutrinos carry away a huge fraction of the energy released when a massive star collapses or two neutron stars merge. Along the way they help power the explosion, set the neutron richness of the ejecta that forges heavy elements like gold and platinum, shape the color of kilonova light, and produce a burst that detectors on Earth can catch from a nearby event. But in these environments neutrinos are so dense that they interact with one another, coupling their quantum &#8220;flavor&#8221; states (the electron, muon, or tau type a neutrino has at any moment) into a nonlinear quantum many-body system. Much like a plasma, this neutrino gas supports fast-growing instabilities that can scramble flavor on scales of centimeters inside objects thousands of kilometers across, muddying the connection between theory and observation. I will present results from a campaign to bridge this enormous range of scales, from quantum many-body calculations of interacting neutrinos to global simulations of stellar explosions, and to determine how these flavor instabilities reshape what we ultimately observe.
+Sherwood Richers, Assistant Professor, University of Tennessee, Knoxville&#160;
+Host: Lena Murchikova</description>
+		<description_html><![CDATA[
+		<p>Neutrinos carry away a huge fraction of the energy released when a massive star collapses or two neutron stars merge. Along the way they help power the explosion, set the neutron richness of the ejecta that forges heavy elements like gold and platinum, shape the color of kilonova light, and produce a burst that detectors on Earth can catch from a nearby event. But in these environments neutrinos are so dense that they interact with one another, coupling their quantum &#8220;flavor&#8221; states (the electron, muon, or tau type a neutrino has at any moment) into a nonlinear quantum many-body system. Much like a plasma, this neutrino gas supports fast-growing instabilities that can scramble flavor on scales of centimeters inside objects thousands of kilometers across, muddying the connection between theory and observation. I will present results from a campaign to bridge this enormous range of scales, from quantum many-body calculations of interacting neutrinos to global simulations of stellar explosions, and to determine how these flavor instabilities reshape what we ultimately observe.</p>
+<p>Sherwood Richers, Assistant Professor, University of Tennessee, Knoxville&#160;</p>
+<p>Host: Lena Murchikova</p>		]]></description_html>
+		<recurring>0</recurring>
+						<hide_homepage>0</hide_homepage>
+	</event>
+		<event>
+		<title>Colloquium: Kathryn Zurek: “Hidden Sectors: Theoretical Framework and Signatures”</title>
+		<date>November 20, 2026</date>
+				  <time>4:00 PM - 5:00 PM</time>
+				<isodate format="YYYY-MM-DD HH24:MI">2026-11-20 16:00</isodate>
+		<start_datetime>1795212000</start_datetime>
+		<end_datetime>1795215600</end_datetime>
+		<time_zone>CT</time_zone>
+		<location>Evanston</location>
+					<locationurl>https://maps.northwestern.edu/facility/132</locationurl>
+			<address>
+				<building_name>Technological Institute</building_name>
+				<address_1>2145 Sheridan Road</address_1>
+				<address_2>L211</address_2>
+				<city>Evanston</city>
+				<state>IL</state>
+				<zip>60208</zip>
+			</address>
+				<is_hybrid>0</is_hybrid>
+		<webcast_link></webcast_link>
+		<contact>
+			<name>Joan West</name>
+			<email>joan.west@northwestern.edu</email>
+			<phone>(847) 491-3645</phone>
+		</contact>
+		<group>
+			<name>Physics and Astronomy Colloquia</name>
+			<url>https://planitpurple.northwestern.edu/calendar/3758</url>
+			<id>3758</id>
+		</group>		
+		<shared_groups></shared_groups>
+		<image_sm></image_sm>
+		<image_sm_alt></image_sm_alt>
+		<image_med></image_med>
+		<image_med_alt></image_med_alt>
+		<externalurl></externalurl>
+		<registration_link></registration_link>
+		<ppurl>https://planitpurple.northwestern.edu/event/644278</ppurl>
+		<event_category_id>1</event_category_id>
+		<category-name>Academic (general)</category-name>
+									<last_modified>November 16, 2026</last_modified>
+		<cost></cost>
+					<audience>Faculty/Staff</audience><audience>Student</audience><audience>Post Docs/Docs</audience><audience>Graduate Students</audience>				<cosponsors></cosponsors>
+        <sponsor></sponsor>
+        <sponsor_link></sponsor_link>
+				<description>Hidden sectors, and their connection to dark matter, are a central part of the experimental high energy physics program. &#160;We review the theoretical framework and motivation for hidden sectors and describe how the framework motivates a broad range of searches, including high energy colliders and low energy intensity experiments. &#160;We anchor the search for dark sectors in observations of dark matter and connect to direct detection experiments. &#160;Lastly, we consider the search for hidden sectors through gravity.
+Kathryn Zurek, Professor, Caltech
+Host: Andy Geraci</description>
+		<description_html><![CDATA[
+		<p>Hidden sectors, and their connection to dark matter, are a central part of the experimental high energy physics program. &#160;We review the theoretical framework and motivation for hidden sectors and describe how the framework motivates a broad range of searches, including high energy colliders and low energy intensity experiments. &#160;We anchor the search for dark sectors in observations of dark matter and connect to direct detection experiments. &#160;Lastly, we consider the search for hidden sectors through gravity.</p>
+<p>Kathryn Zurek, Professor, Caltech</p>
+<p>Host: Andy Geraci</p>		]]></description_html>
+		<recurring>0</recurring>
+						<hide_homepage>0</hide_homepage>
+	</event>
+	</planitpurple>

@@ -1,0 +1,83 @@
+# Survey 2026-10-07 (web search); probed live 2026-10-07. Includes LBNL.
+id: berkeley
+name: UC Berkeley / Lawrence Berkeley National Laboratory
+country: US
+timezone: America/Los_Angeles
+series:
+  - id: berkeley-physics-colloquium
+    name: Physics Colloquium
+    type: colloquium
+    url: https://events.berkeley.edu/physics/all/search/Colloquia
+    adapter: ical
+    params:
+      ics_url: https://events.berkeley.edu/live/ical/events/group/Physics/start_date/{start}/end_date/{end}
+      include_pattern: colloqui
+    domains: [events.berkeley.edu]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      Linked from physics.berkeley.edu (Open Berkeley). events.berkeley.edu platform not
+      identified (LiveWhale or Localist); probe for its feed before writing selectors.
+      Probe 2026-10-07: generator LiveWhale Calendar (confirmed). No feed linked from the
+      page; LiveWhale serves /live/ical/... and /live/json/... feeds, to be tried in M2.
+      M2 2026-11-30: the listing is rendered by JavaScript (no events in the HTML). Switched
+      to the LiveWhale iCal feed of the Physics group, filtered to colloquia (URL not yet
+      fetched; verify with probe).
+      M2 2026-12-14: probe OK (Physics group feed, 10 events). Without dates the feed lists
+      only upcoming events (1 on 2026-12-14), so the capture was empty. With LiveWhale's
+      /start_date/{start}/end_date/{end} segments it serves the requested window (26
+      events in 2026-09-01..11-30), so past events are retrievable.
+  - id: berkeley-astronomy-colloquium
+    name: Astronomy Colloquium
+    type: colloquium
+    url: https://astro.berkeley.edu/astronomy-colloquium
+    adapter: html
+    params:
+      list_url: https://astro.berkeley.edu/astronomy-colloquium
+      item: table tbody tr
+      fields:
+        date: td.col_0
+        speaker: td.col_1
+        title: td.col_2
+      default_time: '15:30'
+    domains: [astro.berkeley.edu]
+    keeps_past_events: true
+    verified: true
+    notes: Open Berkeley; term schedule table. Department events archive at /news/events/archive/.
+  - id: berkeley-cosmology-seminar
+    name: BCCP / Berkeley Cosmology Seminar
+    type: seminar
+    url: https://cosmology.lbl.gov/sem_bcg_future.html
+    adapter: html
+    params:
+      list_url: https://cosmology.lbl.gov/sem_bcg_future.html
+      item: blockquote
+      fields:
+        date: .
+        speaker: b:nth-of-type(2)
+        title: i
+        link: i a@href
+      patterns:
+        date: ^\s*([A-Z][a-z]{2,8}\.? \d{1,2},?\s+[A-Za-z]+(?:\s+\d{1,2}(?::\d\d)?\s*[ap]\.?m)?)
+    domains: [cosmology.lbl.gov]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      Static hand-edited HTML (Tuesdays 1:10 pm). Yearly pages bcg_seminars_YY_YY.html and
+      bcg_pastsems.html.
+  - id: berkeley-lbnl-rpm
+    name: LBNL Physics Division Research Progress Meeting (RPM)
+    type: seminar
+    url: https://rpm.physics.lbl.gov/
+    adapter: tribe
+    params:
+      base_url: https://rpm.physics.lbl.gov
+    domains: [rpm.physics.lbl.gov]
+    keeps_past_events: true
+    verified: true
+    notes: >-
+      WordPress with The Events Calendar (tribe-bar seen). Also Indico category 58 at
+      indico.physics.lbl.gov and a Google Calendar subscription.
+      Probe 2026-10-07: tribe API OK (3 upcoming), events/?ical=1 OK; Indico category 58
+      export OK (19 items, alternative with history); the Google Calendar is disallowed by
+      robots.txt.
