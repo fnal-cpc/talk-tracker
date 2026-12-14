@@ -1,6 +1,6 @@
 # talk-tracker — Build Plan
 
-Status: v1.10 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0, M1 and M2 complete: 25 supported series (24 active, all with live fixtures), 10 unsupported, including all of Michigan and Princeton/IAS (Cloudflare challenges) (see §12). Next: M3. Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
+Status: v1.11 (2026-12-14) — development moved to Claude Code (§9); decisions in §0; M0–M3 complete: 25 supported series (24 active, all with live fixtures), 10 unsupported (all of Michigan and Princeton/IAS: Cloudflare challenges); archive, speaker parsing and roster matching in place (see §12). Next: M4. Owner: Fermilab DM & DE group (`fnal-cpc/talk-tracker`).
 
 ## 0. Resolved decisions (2026-10-06)
 
@@ -152,6 +152,8 @@ Typical use: export the "Group Members" doc to `private/group.txt` and pass it w
 
 ### 4.3 Event (archive record)
 
+Amended in M3 (see §12): `speakers` (list of name + affiliation) replaces `speaker_name`/`speaker_affiliation`; the id uses the source uid when there is one; `first_seen`/`last_seen` are dates and `last_changed` is added. `src/talk_tracker/models.py` is authoritative.
+
 | Field | Notes |
 |---|---|
 | `event_id` | sha1(series_id + start date + normalized title) — stable across scrapes |
@@ -224,8 +226,9 @@ talk-tracker validate [--roster PATH]      # schema-check registry (and a roster
 talk-tracker domains                       # print allowlist domains
 talk-tracker list                          # registry as a markdown table
 talk-tracker probe [--series ID] [--json PATH]   # survey: detect platform/feeds of series pages
-talk-tracker scrape [--series ID] [--from DATE --to DATE] [--cache] [--events PATH]   # M2: fetch + run log; archive in M3
+talk-tracker scrape [--series ID] [--from DATE --to DATE] [--cache] [--events PATH] [--no-archive] [--no-log]   # fetch, update data/events, run log
 talk-tracker capture [--series ID] [--from DATE --to DATE] [--out DIR]   # record live fixtures
+talk-tracker match --roster PATH [--from DATE --to DATE] [--min-confidence low]   # M3: roster matches (terminal only)
 talk-tracker report --month YYYY-MM --roster PATH [--min-confidence medium]
 talk-tracker check                         # feed health
 talk-tracker backfill --from DATE          # one-off: pull archives where available
@@ -414,3 +417,30 @@ Princeton/IAS decision (2026-12-14, same rule): web.astro.princeton.edu and www.
 Notes for M3/M4:
 - Two pilot institutions (Michigan, Princeton/IAS) now contribute nothing; recall at those venues will be zero until their challenges are lifted. Re-check them with `talk-tracker probe --series ID` from time to time, and consider replacing them in the pilot set (§6).
 - The Cloudflare challenges appeared between the M1 probe (2026-10-07) and the 2026-11-30 capture; other campus sites may follow. `check` (M4) should report a challenge page as its own failure kind.
+
+### M3 — archive + matching (complete 2026-12-14, Claude Code)
+Delivered on `m3-archive-matching`:
+- `parse.py`: speakers (name + affiliation) from the speaker field, or from the title when the field names nobody. Seven title shapes seen live (`Name: Title`, `… Colloquium with Name: …`, `Speaker: Name (Aff) – Title: …`, `Colloquium: Name: "…"`, `Colloquium: Prof. Name, Aff`, `… Seminar - Name (Aff)`, `Talk by Name`), several speakers per talk, and an optional per-series `params.speaker_pattern`. A candidate must look like a personal name (no stop, event, topic or institution words). Live fixtures: speakers for 207/217 events; the other 10 are placeholders (holidays, panels, "rescheduled").
+- `archive.py`: `data/events/YYYY-MM.jsonl` (local month, sorted), upsert with `first_seen`/`last_seen`/`last_changed`; vanished events are kept; files are rewritten only when their text changes. `scrape` writes to it (`--archive-dir`, `--no-archive`).
+- `match.py` and `talk-tracker match`: confidence levels and collisions as in §5.5 (details in the module docstring). The output names group members and is never committed.
+- `roster.py`: reads the "Name variants seen in databases" section into `variants`; people in the variants and conflicts sections may be written without middle initials. The group's current roster did not parse before this (a conflict entry without the middle initial).
+- `indico`: speakers from contributions for "meeting" events (`detail: contributions`, set for Fermilab Wine & Cheese, which had no speakers at all), and names in given-name order.
+- Tests: 253 (from 159), all on fictional names.
+
+Exit criterion met:
+- Re-running scrape is idempotent: `tests/test_archive.py::test_rescrape_is_idempotent` archives all 24 live fixtures twice; 162 events, no duplicates, byte-identical files; a later date only advances `last_seen`.
+- The matcher passes collision tests on the fictional roster (`tests/test_match.py`): variants, accents, hyphens, initials, database order, same surname, initials inside a longer name, `not:` collisions.
+
+Decisions and deviations:
+- Event model (§4.3 amended): `speakers` list instead of `speaker_name`/`speaker_affiliation` (multi-speaker talks are common); event id from the source uid plus date when available, so "TBA" → real title is an edit, not a new event (the date is included because recurring iCal events share a UID); `first_seen`/`last_seen` as dates for same-day idempotency (git history of `data/` keeps the detailed edit record).
+- Matching: the surname alone counts only as a parsed speaker's surname (low), never in title/abstract text, to keep the review list short. A `not:` entry that is just the person's own initials form is an ordinary collision (low unless the affiliation is plausible); only a distinct full name blocks a match.
+- Plausible affiliations: Fermilab/FNAL, UChicago/KICP, Northwestern/CIERA, plus the person's roster institution (`match.DEFAULT_AFFILIATIONS`).
+
+Checked against the real roster in the session (not committed; counts only):
+- The archive built from the live fixtures (Sep–Nov 2026, 162 events) has **no** matches of any confidence. Plausible for three months at these venues, and consistent with §11.2: the known September talks were at non-pilot venues.
+- Each roster person run through synthetic events (speaker field, title only, database order, initials + Fermilab, abstract mention): all 130 cases at the expected confidence, no cross-matches. This check found and fixed three gaps (database order with a leading initial, initials-form collisions, middle initial "A." read as the article).
+
+Notes for M4:
+- The repository's archive is still empty. The first live scrape and the 12-month backfill fill it; `keeps_past_events` and the date-window URLs (Berkeley, Indico, Localist) make backfill possible for most series.
+- Recall can only be measured on known talks at the 8 working pilot institutions; with Michigan and Princeton/IAS unsupported, the validation sample may be very small (§11.2).
+- `check` should flag Cloudflare challenge pages as their own failure kind (§12 M2 notes).

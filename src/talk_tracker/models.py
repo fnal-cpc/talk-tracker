@@ -130,6 +130,15 @@ class RawEvent(BaseModel):
         return v
 
 
+class Speaker(BaseModel):
+    """One person giving a talk, as parsed from a listing (``parse.py``)."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    name: str
+    affiliation: str | None = None
+
+
 ABSTRACT_MAX = 2000
 
 
@@ -137,14 +146,25 @@ def normalize_title(title: str) -> str:
     return " ".join(title.casefold().split())
 
 
-def make_event_id(series_id: str, start_date: date, title: str) -> str:
-    """sha1(series_id + start date + normalized title) — PLAN.md §4.3."""
-    key = f"{series_id}|{start_date.isoformat()}|{normalize_title(title)}"
+def make_event_id(
+    series_id: str, start_date: date, title: str, source_uid: str | None = None
+) -> str:
+    """Stable id of one occurrence of a talk (PLAN.md §4.3, as amended in M3).
+
+    With a source uid (Indico id, iCal UID, Localist id): sha1(series_id + uid + start
+    date), so that a title edit ("TBA" -> the real title) keeps the id. The date is part
+    of the key because recurring iCal events share one UID. Without a uid:
+    sha1(series_id + start date + normalized title).
+    """
+    if source_uid:
+        key = f"{series_id}|uid:{source_uid}|{start_date.isoformat()}"
+    else:
+        key = f"{series_id}|{start_date.isoformat()}|{normalize_title(title)}"
     return hashlib.sha1(key.encode("utf-8")).hexdigest()
 
 
 class Event(BaseModel):
-    """Archive record (PLAN.md §4.3)."""
+    """Archive record (PLAN.md §4.3), one JSON line in ``data/events/YYYY-MM.jsonl``."""
 
     model_config = ConfigDict(extra="forbid")
 
@@ -152,27 +172,39 @@ class Event(BaseModel):
     series_id: str
     institution_id: str
     start: datetime
-    speaker_raw: str | None = None
-    speaker_name: str | None = None
-    speaker_affiliation: str | None = None
+    end: datetime | None = None
+    all_day: bool = False
     title: str
+    #: as listed by the source; kept for audit and searched by the matcher
+    speaker_raw: str | None = None
+    #: parsed from ``speaker_raw`` or the title (``parse.py``); may be empty
+    speakers: list[Speaker] = Field(default_factory=list)
     abstract: str | None = Field(default=None, max_length=ABSTRACT_MAX)
     url: str
+    location: str | None = None
+    label: str | None = None
     adapter: AdapterName
-    first_seen: datetime
-    last_seen: datetime
-    content_hash: str
+    source_uid: str | None = None
     cancelled: bool = False
+    #: dates of the first and latest scrape that listed the event
+    first_seen: date
+    last_seen: date
+    #: date of the latest scrape that saw a change in a content field
+    last_changed: date | None = None
+    content_hash: str
 
     #: Fields whose change counts as an edit of the listing.
     CONTENT_FIELDS: ClassVar[tuple[str, ...]] = (
         "start",
-        "speaker_raw",
-        "speaker_name",
-        "speaker_affiliation",
+        "end",
+        "all_day",
         "title",
+        "speaker_raw",
+        "speakers",
         "abstract",
         "url",
+        "location",
+        "label",
         "cancelled",
     )
 
@@ -251,6 +283,6 @@ class Match(BaseModel):
     person: str
     role: Role
     confidence: Confidence
-    matched_field: Literal["speaker_name", "speaker_raw", "title", "abstract"]
+    matched_field: Literal["speakers", "speaker_raw", "title", "abstract"]
     matched_text: str
     reason: str

@@ -191,10 +191,15 @@ def test_scrape_and_capture(make_registry, monkeypatch, tmp_path, capsys):
             str(events),
             "--log-dir",
             str(tmp_path / "runs"),
+            "--archive-dir",
+            str(tmp_path / "events"),
         ]
     )
     out = capsys.readouterr()
     assert rc == 1  # one series errored
+    assert "archive: 1 new, 0 changed, 0 unchanged (1 file(s) written)" in out.err
+    (month,) = (tmp_path / "events").glob("*.jsonl")
+    assert month.name == "2026-09.jsonl"
     assert "| demo-ical | ical | ok | 1 |" in out.out
     assert "| demo-html | html | not_configured | 0 |" in out.out
     assert "| demo-broken | ical | error | 0 | HTTP 500" in out.out
@@ -244,3 +249,34 @@ def test_scrape_bad_arguments(make_registry, capsys):
     assert (
         main(["--registry", str(root), "scrape", "--from", "2026-10-01", "--to", "2026-09-01"]) == 1
     )
+
+
+def test_match_command(tmp_path, capsys):
+    from datetime import date, datetime
+    from zoneinfo import ZoneInfo
+
+    from talk_tracker.archive import Archive, to_event
+    from talk_tracker.models import RawEvent
+    from talk_tracker.registry import load_registry
+
+    reg = load_registry(REPO / "registry")
+    inst, series = reg.series_by_id("fnal-colloquium")
+    raw = RawEvent(
+        series_id=series.id,
+        start=datetime(2026, 9, 16, 16, tzinfo=ZoneInfo("America/Chicago")),
+        title="Dark matter",
+        speaker_raw="Jane Example (Fermilab)",
+    )
+    Archive(tmp_path, {inst.id: inst.timezone}).upsert(
+        [to_event(raw, series, inst, date(2026, 12, 1))]
+    )
+    roster = str(FIXTURES / "people" / "fictional_group.txt")
+    args = ["match", "--roster", roster, "--archive-dir", str(tmp_path), "--from", "2026-09-01"]
+    assert main(args) == 0
+    out = capsys.readouterr()
+    assert (
+        "| 2026-09-16 | Fermilab Colloquium | Jane Q. Example | member | high | speakers |"
+        in out.out
+    )
+    assert "1 archived event(s) searched; matches: 1 high, 0 medium, 0 low" in out.err
+    assert main(["match", "--roster", str(tmp_path / "missing.txt")]) == 1

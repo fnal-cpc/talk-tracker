@@ -21,8 +21,11 @@ deviations, what is still open). Keep README.md's status line in step with it.
    - `private/` is gitignored as a whole: nothing in it is ever tracked or committed.
      Never un-ignore it, `git add -f` anything in it, or copy its files elsewhere in
      the repo. `tests/test_no_people_data.py` checks that it stays ignored.
-   - Exception: live fixtures (`tests/fixtures/live/`) are verbatim public event
-     listings (§0.4) and may name speakers.
+   - Exception: live fixtures (`tests/fixtures/live/`) and the event archive
+     (`data/events/`) are public event listings (§0.4) and may name speakers.
+   - What links group members to talks is people data: `talk-tracker match` (and later
+     `report`/`evaluate`) output stays in the terminal or `private/`. When checking code
+     against the real roster, print counts or masked name shapes, not names.
 2. **Fetch etiquette (§0.7, §0.8, §5.1).** All network access goes through
    `talk_tracker.fetch.Fetcher`:
    - one request per host every 2 s or slower, the project user agent, retries only on
@@ -92,13 +95,20 @@ deviations, what is still open). Keep README.md's status line in step with it.
 ```sh
 talk-tracker list                                  # registry table
 talk-tracker probe --unverified                     # check unverified sources (network)
-talk-tracker scrape --series ID --from D --to D --events -   # fetch and print events
+talk-tracker scrape --series ID --from D --to D --events - --no-archive --no-log
+                                                    # fetch and print events, change nothing
+talk-tracker scrape --from D --to D                 # fetch and update data/events (+ run log)
 talk-tracker capture --series ID --from D --to D    # record fixtures
+talk-tracker match --roster private/group.txt       # roster matches (terminal only)
 ```
+
+`scrape` without `--no-archive` writes to `data/events/`; use the flags above when only
+diagnosing a source.
 
 ## Where things stand
 
-See the end of PLAN.md §12. M2 was completed on 2026-12-14: 25 supported series (24 active,
-all with live fixtures) and 10 unsupported, including all of Michigan and Princeton/IAS
-(Cloudflare challenges; URLs to restore are in the notes). Next is M3 (archive + matching)
-on a new branch `m3-archive-matching`, after the `m2-adapters` PR is merged.
+See the end of PLAN.md §12. M3 (archive + matching) was completed on 2026-12-14 on
+`m3-archive-matching`: `parse.py`, `archive.py`, `match.py`, `scrape` writing to
+`data/events/`, and `match`. Next is M4 (report, backfill, check, evaluate) on
+`m4-report-validation`, after the M3 PR is merged. The archive in the repository is still
+empty: the first real scrape/backfill happens in M4.

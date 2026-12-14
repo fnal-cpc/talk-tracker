@@ -1,8 +1,8 @@
 """Command-line interface (PLAN.md §5.8).
 
 Implemented: ``validate``, ``domains`` (M0); ``list``, ``probe`` (M1); ``scrape``,
-``capture`` (M2). Other commands are registered with their final options and exit with
-status 2 until their milestone lands.
+``capture`` (M2); archive updates in ``scrape`` and ``match`` (M3). Other commands are
+registered with their final options and exit with status 2 until their milestone lands.
 """
 
 from __future__ import annotations
@@ -150,7 +150,7 @@ def _select(reg, ids: list[str] | None) -> set[str] | None:
 
 def cmd_scrape(args: argparse.Namespace) -> int:
     from .fetch import Fetcher
-    from .scrape import render_summary, run, write_events_jsonl, write_run_log
+    from .scrape import archive_events, render_summary, run, write_events_jsonl, write_run_log
 
     try:
         reg = load_registry(args.registry)
@@ -174,6 +174,8 @@ def cmd_scrape(args: argparse.Namespace) -> int:
         write_events_jsonl(events, None if args.events == "-" else Path(args.events))
         if args.events == "-":
             print(write_events_jsonl(events, None), end="")
+    if not args.no_archive:
+        _err(str(archive_events(reg, events, Path(args.archive_dir))))
     if not args.no_log:
         _err(f"run log: {write_run_log(rr, Path(args.log_dir))}")
     return EXIT_INVALID if rr.counts().get("error") else EXIT_OK
@@ -227,6 +229,39 @@ def cmd_capture(args: argparse.Namespace) -> int:
     return EXIT_OK
 
 
+def cmd_match(args: argparse.Namespace) -> int:
+    """Match archived events against a roster. Prints people data: never commit the output."""
+    from .archive import Archive
+    from .match import Matcher, render_matches
+    from .models import Confidence
+
+    try:
+        reg = load_registry(args.registry)
+        roster = load_roster(args.roster)
+        start = date.fromisoformat(args.date_from) if args.date_from else None
+        end = date.fromisoformat(args.date_to) if args.date_to else None
+    except RegistryError as exc:
+        _err(str(exc))
+        return EXIT_INVALID
+    except (RosterError, OSError) as exc:
+        _err(f"roster INVALID: {exc}")
+        return EXIT_INVALID
+    except ValueError as exc:
+        _err(f"invalid arguments: {exc}")
+        return EXIT_INVALID
+    archive = Archive(args.archive_dir, {i.id: i.timezone for i in reg.institutions})
+    events = list(archive.iter_events(start, end))
+    pairs = Matcher(roster).match(events, Confidence(args.min_confidence))
+    names = {s.id: s.name for _, s in reg.iter_series()}
+    print(render_matches(pairs, names), end="")
+    counts = {c: sum(m.confidence == c for _, m in pairs) for c in Confidence}
+    _err(
+        f"{len(events)} archived event(s) searched; matches: "
+        + ", ".join(f"{n} {c}" for c, n in counts.items())
+    )
+    return EXIT_OK
+
+
 def cmd_pending(args: argparse.Namespace) -> int:
     _err(f"talk-tracker {args.command}: not implemented yet (milestone {_PENDING[args.command]})")
     return EXIT_NOT_IMPLEMENTED
@@ -269,7 +304,7 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--json", metavar="PATH", help="also write full results as JSON")
     s.set_defaults(func=cmd_probe)
 
-    s = sub.add_parser("scrape", help="fetch registered series (archive arrives in M3)")
+    s = sub.add_parser("scrape", help="fetch registered series and update the event archive")
     s.add_argument("--series", metavar="ID", action="append", help="limit to series (repeatable)")
     s.add_argument("--from", dest="date_from", metavar="DATE", help="default: 14 days ago")
     s.add_argument("--to", dest="date_to", metavar="DATE", help="exclusive; default: +180 days")
@@ -278,6 +313,10 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--events", metavar="PATH", help="write raw events as JSON Lines ('-': stdout)")
     s.add_argument("--log-dir", default="data/runs", help="run log directory (default data/runs)")
     s.add_argument("--no-log", action="store_true", help="do not write a run log")
+    s.add_argument(
+        "--archive-dir", default="data/events", help="event archive (default data/events)"
+    )
+    s.add_argument("--no-archive", action="store_true", help="do not update the archive")
     s.set_defaults(func=cmd_scrape)
 
     s = sub.add_parser(
@@ -289,6 +328,16 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--delay", type=float, default=2.0)
     s.add_argument("--out", default="tests/fixtures/live", help="default tests/fixtures/live")
     s.set_defaults(func=cmd_capture)
+
+    s = sub.add_parser(
+        "match", help="match archived talks against a roster (output names people: do not commit)"
+    )
+    s.add_argument("--roster", metavar="PATH", required=True, help="roster file ('-' for stdin)")
+    s.add_argument("--from", dest="date_from", metavar="DATE", help="first event date")
+    s.add_argument("--to", dest="date_to", metavar="DATE", help="exclusive end date")
+    s.add_argument("--archive-dir", default="data/events", help="default data/events")
+    s.add_argument("--min-confidence", choices=["high", "medium", "low"], default="low")
+    s.set_defaults(func=cmd_match)
 
     s = sub.add_parser("report", help="monthly invited-talk report (markdown)")
     s.add_argument("--month", metavar="YYYY-MM", required=True)

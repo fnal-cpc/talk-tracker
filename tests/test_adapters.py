@@ -140,7 +140,14 @@ INDICO = {
             "endDate": {"date": "2026-09-11", "time": "16:30:00", "tz": "America/Chicago"},
             "url": "https://indico.example.com/event/101/",
             "description": "<p>Abstract</p>",
-            "chairs": [{"fullName": "Example, Jane", "affiliation": "Example U"}],
+            "chairs": [
+                {
+                    "fullName": "Example, Jane",
+                    "first_name": "Jane",
+                    "last_name": "Example",
+                    "affiliation": "Example U",
+                }
+            ],
             "roomFullname": "One West",
             "category": "JETP",
         },
@@ -158,9 +165,36 @@ def test_indico():
     )
     (e,) = evs
     assert e.title == "Wine & Cheese: Neutrinos"
-    assert e.speaker_raw == "Example, Jane (Example U)"
+    assert e.speaker_raw == "Jane Example (Example U)"
     assert e.start == datetime(2026, 9, 11, 15, 30, tzinfo=CHI)
     assert e.label == "JETP" and e.source_uid == "101" and e.abstract == "Abstract"
+
+
+def test_indico_meeting_contribution_speakers():
+    url = (
+        "https://indico.example.com/export/categ/7.json"
+        "?from=2026-09-01&to=2026-12-31&order=start&detail=contributions"
+    )
+    meeting = {
+        "id": 201,
+        "type": "meeting",
+        "title": "Measuring things",
+        "startDate": {"date": "2026-09-18", "time": "16:00:00", "tz": "America/Chicago"},
+        "chairs": [],
+        "contributions": [
+            {"speakers": [{"first_name": "Tom", "last_name": "Placeholder", "affiliation": ""}]},
+            {"speakers": [{"fullName": "Stub, Pat", "affiliation": "Example Lab"}]},
+            {"speakers": [{"first_name": "Tom", "last_name": "Placeholder", "affiliation": ""}]},
+        ],
+    }
+    evs, _ = run(
+        "indico",
+        {"base_url": "https://indico.example.com", "category": 7, "detail": "contributions"},
+        {url: json.dumps({"results": [meeting]}).encode()},
+    )
+    (e,) = evs
+    # given-name order; fullName only as a fallback; repeated speakers listed once
+    assert e.speaker_raw == "Tom Placeholder; Stub, Pat (Example Lab)"
 
 
 def test_indico_bad_payload():
