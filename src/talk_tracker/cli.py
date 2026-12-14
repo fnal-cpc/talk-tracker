@@ -150,7 +150,7 @@ def _select(reg, ids: list[str] | None) -> set[str] | None:
 
 def cmd_scrape(args: argparse.Namespace) -> int:
     from .fetch import Fetcher
-    from .scrape import render_summary, run, write_events_jsonl, write_run_log
+    from .scrape import archive_events, render_summary, run, write_events_jsonl, write_run_log
 
     try:
         reg = load_registry(args.registry)
@@ -174,6 +174,8 @@ def cmd_scrape(args: argparse.Namespace) -> int:
         write_events_jsonl(events, None if args.events == "-" else Path(args.events))
         if args.events == "-":
             print(write_events_jsonl(events, None), end="")
+    if not args.no_archive:
+        _err(str(archive_events(reg, events, Path(args.archive_dir))))
     if not args.no_log:
         _err(f"run log: {write_run_log(rr, Path(args.log_dir))}")
     return EXIT_INVALID if rr.counts().get("error") else EXIT_OK
@@ -269,7 +271,7 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--json", metavar="PATH", help="also write full results as JSON")
     s.set_defaults(func=cmd_probe)
 
-    s = sub.add_parser("scrape", help="fetch registered series (archive arrives in M3)")
+    s = sub.add_parser("scrape", help="fetch registered series and update the event archive")
     s.add_argument("--series", metavar="ID", action="append", help="limit to series (repeatable)")
     s.add_argument("--from", dest="date_from", metavar="DATE", help="default: 14 days ago")
     s.add_argument("--to", dest="date_to", metavar="DATE", help="exclusive; default: +180 days")
@@ -278,6 +280,10 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--events", metavar="PATH", help="write raw events as JSON Lines ('-': stdout)")
     s.add_argument("--log-dir", default="data/runs", help="run log directory (default data/runs)")
     s.add_argument("--no-log", action="store_true", help="do not write a run log")
+    s.add_argument(
+        "--archive-dir", default="data/events", help="event archive (default data/events)"
+    )
+    s.add_argument("--no-archive", action="store_true", help="do not update the archive")
     s.set_defaults(func=cmd_scrape)
 
     s = sub.add_parser(

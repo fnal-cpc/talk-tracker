@@ -1,7 +1,7 @@
 """Run adapters over registry series (``talk-tracker scrape`` / ``capture``).
 
-M2 scope: fetch and report. Archiving into ``data/events`` arrives in M3; until then
-``scrape`` can dump the raw events as JSON Lines.
+``scrape`` fetches, reports per series, and merges the events into the archive
+(``data/events``, see ``archive.py``); it can also dump the raw events as JSON Lines.
 """
 
 from __future__ import annotations
@@ -14,6 +14,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from .adapters import ADAPTERS, AdapterError, NotConfigured, get_adapter
+from .archive import Archive, UpsertStats, to_event
 from .models import RawEvent, Series
 from .registry import Registry
 
@@ -105,6 +106,19 @@ def run(
     return rr, events
 
 
+def archive_events(
+    registry: Registry, events: list[RawEvent], root: Path, seen: date | None = None
+) -> UpsertStats:
+    """Merge raw events into the archive under ``root`` as seen on ``seen`` (default today)."""
+    seen = seen or date.today()
+    archive = Archive(root, {inst.id: inst.timezone for inst in registry.institutions})
+    records = []
+    for raw in events:
+        inst, series = registry.series_by_id(raw.series_id)
+        records.append(to_event(raw, series, inst, seen))
+    return archive.upsert(records)
+
+
 def render_summary(rr: RunResult) -> str:
     lines = [
         f"window {rr.window[0]} .. {rr.window[1]} (end exclusive); "
@@ -144,6 +158,7 @@ def series_window_file(store_dir: Path, start: date, end: date, n_events: int) -
 __all__ = [
     "RunResult",
     "Series",
+    "archive_events",
     "SeriesResult",
     "default_window",
     "render_summary",

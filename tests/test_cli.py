@@ -191,10 +191,15 @@ def test_scrape_and_capture(make_registry, monkeypatch, tmp_path, capsys):
             str(events),
             "--log-dir",
             str(tmp_path / "runs"),
+            "--archive-dir",
+            str(tmp_path / "events"),
         ]
     )
     out = capsys.readouterr()
     assert rc == 1  # one series errored
+    assert "archive: 1 new, 0 changed, 0 unchanged (1 file(s) written)" in out.err
+    (month,) = (tmp_path / "events").glob("*.jsonl")
+    assert month.name == "2026-09.jsonl"
     assert "| demo-ical | ical | ok | 1 |" in out.out
     assert "| demo-html | html | not_configured | 0 |" in out.out
     assert "| demo-broken | ical | error | 0 | HTTP 500" in out.out
