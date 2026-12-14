@@ -60,6 +60,32 @@ def test_conflicts_parsed(group):
     assert _get(group, "Pat Stub").not_ == []  # free-text note, not a name
 
 
+def test_variants_section_parsed(group):
+    assert _get(group, "Rosa Núñez-Ríos").variants == ["Nunez-Rios, Rosa", "Rosa Nunez Rios"]
+    # written without the middle initial used in the member list
+    assert _get(group, "María J. Sample Fixture").variants == ["Sample-Fixture, María J."]
+    assert _get(group, "Tom Placeholder").variants == []  # note bullet without "=" ignored
+
+
+def test_conflict_without_middle_initial(group):
+    assert _get(group, "María J. Sample Fixture").not_ == ["Mario Sample"]
+
+
+def test_person_reference_ambiguous():
+    text = (
+        "Current Group Members:\n* Jane Q. Example\n* Jane R. Example\n"
+        "Known Name Conflicts:\n* Jane Example: Joan Example\n"
+    )
+    with pytest.raises(RosterError, match="ambiguous"):
+        parse_roster_text(text)
+
+
+def test_variants_for_unknown_person():
+    text = 'Current Group Members:\n* Jane Example\nName variants:\n* Nobody Here = "N. Here"\n'
+    with pytest.raises(RosterError, match="name variants listed for unknown person"):
+        parse_roster_text(text)
+
+
 def test_check_clean(group):
     assert check_roster(group) == []
 

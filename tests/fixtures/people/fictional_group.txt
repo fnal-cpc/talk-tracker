@@ -22,7 +22,13 @@ Former Members:
 
 Projects (fictional): Project A, Project B
 
+Name variants seen in databases (same person):
+* Rosa Núñez-Ríos = "Nunez-Rios, Rosa" (database A) = "Rosa Nunez Rios" (database B)
+* María Sample Fixture = "Sample-Fixture, María J." (database C).
+* Tom Placeholder (note): a free-text bullet without an equals sign is ignored.
+
 Known Name Conflicts (different people who matched searches; do not attribute):
 * Tom Placeholder: Tim Placeholder (botany); Thomas R. Placeholder (economics). Also "Placeholder, T." on unrelated papers (unverified).
 * Lee Dummy: Lea Dummy; Leon K. Dummy.
+* María Sample Fixture: Mario Sample (chemistry).
 * Pat Stub: not a conflict, but appears mid-list on many large-collaboration papers.

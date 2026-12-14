@@ -15,8 +15,15 @@ of two formats:
        * ...
        Former Members:
        * ...
+       Name variants seen in databases (same person):
+       * Firstname Lastname = "Lastname, F." (source) = "Firstname X. Lastname"
        Known Name Conflicts:
        * Firstname Lastname: Other Person (field); Another Person.
+
+   A person in the variants or conflicts sections may be written without the middle
+   initials used in the member list ("Firstname Lastname" for "Firstname X. Lastname").
+   In the variants section only bullets of the form ``Name = "variant" ...`` are read;
+   every double-quoted string after the first ``=`` becomes a variant.
 
    Lines outside recognised sections (preamble, "Projects ...", etc.) are ignored.
    Only bulleted entries (``*``, ``-`` or ``•``) are read.
@@ -116,7 +123,7 @@ def name_variants(name: str, extra: list[str] | tuple[str, ...] = ()) -> NameVar
     Generated forms:
 
     * the name as written;
-    * the name without initials (``"C. Eric Dahl"`` → ``"Eric Dahl"``;
+    * the name without initials (``"C. Robin Testcase"`` → ``"Robin Testcase"``;
       ``"Jane Q. Doe"`` → ``"Jane Doe"``);
     * ``"Surname, Given"`` order (normalises to ``"surname given"``);
     * initial forms: ``"J. Doe"``, ``"J. Q. Doe"`` (and ``"E. Doe"``, ``"C. E. Doe"`` when the
@@ -144,7 +151,7 @@ def name_variants(name: str, extra: list[str] | tuple[str, ...] = ()) -> NameVar
     initials.add(normalize_name(f"{letters[0]}. {surname}"))
     initials.add(normalize_name(" ".join(f"{c}." for c in letters) + f" {surname}"))
     if spelled and _is_initial(given[0]):
-        # goes by a middle name: "C. Eric Dahl" -> "E. Dahl"
+        # goes by a middle name: "C. Robin Testcase" -> "R. Testcase"
         initials.add(normalize_name(f"{spelled[0][0]}. {surname}"))
 
     for v in extra:
@@ -181,6 +188,8 @@ _HEADINGS: list[tuple[str, Role | str]] = [
     ("former group members", Role.former),
     ("known name conflicts", "conflicts"),
     ("name conflicts", "conflicts"),
+    ("name variants seen in databases", "variants"),
+    ("name variants", "variants"),
 ]
 
 _BULLET = re.compile(r"^\s*[*\-•]\s+(.*\S)\s*$")
@@ -231,11 +240,28 @@ class _Draft:
     institution: str | None = None
     line: int = 0
     not_: list[str] = field(default_factory=list)
+    variants: list[str] = field(default_factory=list)
+
+
+_QUOTED = re.compile(r'"([^"]+)"')
+
+
+def _resolve(drafts: list[_Draft], who: str, lineno: int, what: str) -> _Draft:
+    """Find the person ``who`` refers to: exact name first, then a full-name variant."""
+    key = normalize_name(who)
+    exact = [d for d in drafts if normalize_name(d.name) == key]
+    found = exact or [d for d in drafts if key in name_variants(d.name).full]
+    if not found:
+        raise RosterError(f"line {lineno}: {what} listed for unknown person {who!r}")
+    if len(found) > 1:
+        raise RosterError(f"line {lineno}: {what} for {who!r} is ambiguous ({len(found)} people)")
+    return found[0]
 
 
 def parse_group_members_text(text: str) -> Roster:
     drafts: list[_Draft] = []
     conflicts: list[tuple[int, str, list[str]]] = []
+    variants: list[tuple[int, str, list[str]]] = []
     section: Role | str | None = None
 
     for lineno, raw in enumerate(text.splitlines(), start=1):
@@ -255,6 +281,11 @@ def parse_group_members_text(text: str) -> Roster:
             who, sep, rest = body.partition(":")
             if sep:
                 conflicts.append((lineno, who.strip(), _parse_conflicts(rest)))
+            continue
+        if section == "variants":
+            who, sep, rest = body.partition("=")
+            if sep:  # other bullets in this section are free-text notes
+                variants.append((lineno, who.strip(), _QUOTED.findall(sep + rest)))
             continue
 
         m = _ENTRY.match(body)
@@ -276,12 +307,10 @@ def parse_group_members_text(text: str) -> Roster:
         assert isinstance(section, Role)
         drafts.append(_Draft(name, section, orcid, institution, lineno))
 
-    by_name = {normalize_name(d.name): d for d in drafts}
     for lineno, who, names in conflicts:
-        target = by_name.get(normalize_name(who))
-        if target is None:
-            raise RosterError(f"line {lineno}: name conflict listed for unknown person {who!r}")
-        target.not_.extend(names)
+        _resolve(drafts, who, lineno, "name conflict").not_.extend(names)
+    for lineno, who, names in variants:
+        _resolve(drafts, who, lineno, "name variants").variants.extend(names)
 
     entries = []
     for d in drafts:
@@ -292,6 +321,7 @@ def parse_group_members_text(text: str) -> Roster:
                     role=d.role,
                     orcid=d.orcid,
                     institution=d.institution,
+                    variants=d.variants,
                     **{"not": d.not_},
                 )
             )
