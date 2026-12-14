@@ -37,6 +37,7 @@ series:
     params:
       base_url: https://indico.fnal.gov
       category: 1432
+      detail: contributions
     domains: [indico.fnal.gov]
     keeps_past_events: true
     verified: true
@@ -47,6 +48,8 @@ series:
       Probe 2026-10-07: Indico export OK (241 events); category events.ics OK (39 events).
       M2 2026-12-14: the HTTP 403 of the 2026-11-30 capture did not recur from another
       machine: export OK, 13 events in 2026-09-01..12-01.
+      M3 2026-12-14: events are Indico "meetings" with no chairs; the speaker is on the
+      contribution, so the export now asks for detail=contributions.
   - id: fnal-cpc-seminar
     name: Cosmic Physics Center Seminar
     type: seminar
